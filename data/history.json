@@ -1,4 +1,121 @@
 {
-  "seen_news": [],
-  "learned_vocab": []
+  "seen_news": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DekEweGhDR09rMG1kS2xKNEYtVm45VjNJdy1OSEJvWHdRWENHU0hSUk1MdUg3eEsxSHhERG1Gc3l4ekhtcDlPc3B6b3Jxckt4OFRUR3lMN2hoQzdoMUE?oc=5",
+      "fp": "anthropic推出claudeship将ai辅助开发延伸至拉取请求审批",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtMnBMS0VHM0NieDBoVlEta18zc2Z0blFnRkhGekVwbHp4S3FOTTdyQS1mY3lyV3hFbXJMa1RadllUYVpTbFliNlJHVXRXSjZPcFhrNm5IZGpKYzlFN3dPRmZPd0lyeEE?oc=5",
+      "fp": "anthropicclaude四项服务故障已全部解决影响持续53分钟",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "fp": "openaiandanthropicjointstatementonrecentadvancesincryptography",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVNDeS1URlhYTmJNUmtBMW5qRXd5NDItUUFkYzhBcGVfeWNneEt5ck4ybnMxWTJKODhOMjVfa3ByZzZ3cF9SVGdYYzlyeHhYdHREZF95ZlNHdTV6cWFyeGY4Wi0xRXRQblNDVWdNYTNtcjQtTXZfN2FQMy1vQ1djRi1TSDJCcEZtM29CcHhMTU5PR2RkSmN1eVpXV0dFOGJFdFI4elVTc215RjJHRVZ3bVFLRGxkN2U4dXQ1cW5rN0VuYmhyWkdEOVNyT2ZFNmU1eE1LcWFUY3cwZ2ZWRWphTk40UlQ?oc=5",
+      "fp": "googlecutgeminineonscostto445from1129perbillioninputtokens",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16U3hqUlNXRDM4UWpLd0JBLU1ISnNOT0dlcHlhX01sak9Kby1ZTkhrN3M5OE5DUk5zRlFsNERqV3loWFVVR1JHWnlmSkd5dGx5XzljVWRB?oc=5",
+      "fp": "谷歌antigravity周活破500万全员重置gemini额度",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "fp": "expandingaiaccessforcaliforniaspublicservants",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nbnBDTWJKaHZfR2RLVDVGRDY0VUtScHZDVGdyR2EycTgxOEsxZU5BUXcxVWdaSHdENjdMR0Z6MF9TSjAzcFFzVDdGTkRwc01pTUI0X0FYdUpvektwOGMyUg?oc=5",
+      "fp": "openai将在首尔开设韩国首家chatgpt快闪店展示ai代理dots",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02S2ZfM1Z1SXFlYWRUcXBxZGhueWc0R01SZzl3YmtzQTNpTU5RN18waE5vTHdXQzhBaU1SYmgwZnJRN1NpUWlhMWdzWjk?oc=5",
+      "fp": "grokbot接入苹果健康数据可回答步数睡眠与锻炼问题",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
+      "fp": "grokbot用户吐槽额度提前耗尽马斯克坦言ai算力太烧钱",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hSzBuYXFIOTNWNUR5N0VwQmU3WnhJekt2NnZnb1JhaVhiaTZOcGpJZzNVbFFLaVFuQ1V0Z0hqQXdTcXhYQmloOV9RU3pVR3hKMkF5Q1I3NEs?oc=5",
+      "fp": "旗舰大模型还得熬着deepseek否认v4250版即将发布",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
+      "fp": "v4全系列模型上线后deepseekharness开发者预览版开放测试",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5eMEF4TEw1dmp0OVIxYmhyYjJ4ZUl1Mm5jWVpBOGNtcDFUd2d6V2F4LUs0aXE3NmhGRFRJYXp5NUlXMnNac25TNw?oc=5",
+      "fp": "deepseek悄悄投了一家机器人新公司",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://mistral.ai/products/vibe/",
+      "fp": "mistralvibethecodingagentforchonkycodebases",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FbTk3UXI3WVFtOUpkME0wQ3RpcG45cGNYaGRzY3VKNHg0cFJyMXVIQnZrM0NQTmF4VUlhTmdFcVh2bEhON3dEQ0VaMDYzOHRORzBUa01ZUXZVSkRKaThQbU5fQkk5T3hsLVVQd1FDNDFzSUVMTjNZ?oc=5",
+      "fp": "新华社消息丨中共中央政治局召开会议分析研究2027年经济工作研究部署党风廉政建设和反腐败工作中共中央总书记习近平主持会议新华网",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OWx5bHZDal9TQVFCdmI1MklRRGU4bUN1bG9pZkIzUFlsekY1cTM0cWpTaUdiWjdONzZtbzdSY054T2lqV1ZpWWRKZnpYTUFRel9YNE5GdVJsc24xTUJxVVBWT2hFRU9uTW1WTHR3TktvNjVyQXpZT3FR?oc=5",
+      "fp": "中共中央召开党外人士座谈会习近平主持并发表重要讲话国务院港澳事务办公室",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TOWQzUF9UTTBybzRuNHlIOHJNSDNsRlA2WVdvbTN0RkhMenNZRE9ueHpWa2NNR0JENGpFczJnYzVjRDVUMVF2d3A0djhTeE15aFlOVkxNTkxYaFpHYU0zU2JLQVhwa0JO?oc=5",
+      "fp": "法国外交部长巴罗将访华中方介绍此访期待中国新闻网",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XVEJ3OENvRTZnNGhjeDdENHR6YklKeDZtcFlaLU5mclVwMXlqWWpwZEFZNUZ0dGVYTEM3TGFvd19SQ1FZM01nRWZLWU9RYzk4a2gwTWFIamNLQkVtZTZKSWczOEdhW3R3b1lzN2IwNFJ4WVNsRlE?oc=5",
+      "fp": "从长征精神中汲取现代化建设力量习近平外交思想和新时代中国外交",
+      "date": "2026-12-07"
+    }
+  ],
+  "learned_vocab": [
+    "imperative",
+    "mitigate",
+    "deteriorate",
+    "pivot",
+    "preclude",
+    "feasible",
+    "hurdle",
+    "substantial",
+    "compromise",
+    "subsidize",
+    "spearhead",
+    "viability",
+    "stringent",
+    "incorporate",
+    "unprecedented",
+    "incentivize",
+    "subsequent",
+    "stagnate",
+    "optimism",
+    "paramount",
+    "carbon neutrality",
+    "carbon capture, utilization and storage",
+    "flue gas",
+    "ultra-supercritical power plant",
+    "thermal efficiency",
+    "oxy-fuel combustion",
+    "post-combustion capture",
+    "amine-based solvent",
+    "supercritical carbon dioxide",
+    "geological sequestration"
+  ]
 }
