@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>{{ date_display }} · 每日晨报封面</title>
+  <script>
+    (function () {
+      try {
+        var m = localStorage.getItem("db_night_mode");
+        if (m === "night") document.documentElement.setAttribute("data-mode", "night");
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --pair-a: {{ palette.pair_a }};
+      --pair-b: {{ palette.pair_b }};
+      --bg: {{ palette.bg }};
+      --surface: {{ palette.surface }};
+      --surface-alt: {{ palette.surface_alt }};
+      --border: {{ palette.border }};
+      --text: {{ palette.text }};
+      --text-muted: {{ palette.text_muted }};
+      --hero-bg: {{ palette.hero_bg }};
+      --hero-fg: {{ palette.hero_fg }};
+      --hero-accent: {{ palette.hero_accent }};
+      --accent: {{ palette.accent }};
+      --accent-soft: {{ palette.accent_soft }};
+      --accent-2: {{ palette.accent_2 }};
+      --accent-2-soft: {{ palette.accent_2_soft }};
+      --shadow: 0 12px 30px rgba(24, 18, 12, 0.10);
+      --font-body: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: Georgia, "Noto Serif SC", "Songti SC", "SimSun", serif;
+    }
+    html[data-mode="night"] {
+      --bg: #0e1116;
+      --surface: #171c24;
+      --surface-alt: #1f2631;
+      --border: #2e3848;
+      --text: #e6ebf2;
+      --text-muted: #9aa6b8;
+      --accent: #7aa2f7;
+      --accent-soft: rgba(122, 162, 247, 0.16);
+      --accent-2: #73daca;
+      --accent-2-soft: rgba(115, 218, 202, 0.14);
+      --shadow: 0 14px 34px rgba(0, 0, 0, 0.44);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px 16px;
+      background-color: var(--bg);
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.14'/%3E%3C/svg%3E"),
+        radial-gradient(rgba(0, 0, 0, 0.055) 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 0);
+      background-size: 180px 180px, 6px 6px, 6px 6px;
+      background-position: 0 0, 0 0, 3px 3px;
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.7;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .shell {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .top-util {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 0 4px;
+    }
+    .mode-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .card {
+      background-color: var(--surface);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='0.045'/%3E%3C/svg%3E");
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), var(--shadow);
+      overflow: hidden;
+    }
+    .hero {
+      background: var(--hero-bg);
+      color: var(--hero-fg);
+      padding: 30px 28px 26px 28px;
+      border-bottom: 3px solid var(--hero-accent);
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--hero-accent);
+      font-weight: 700;
+    }
+    .hero-title {
+      margin: 6px 0 0 0;
+      font-family: var(--font-display);
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+    .weather-strip {
+      margin-top: 18px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .weather-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .weather-advice {
+      margin-top: 8px;
+      font-size: 13px;
+      opacity: 0.94;
+    }
+    .quote-card {
+      padding: 24px 28px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .quote-text {
+      font-family: var(--font-display);
+      font-size: 20px;
+      line-height: 1.65;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0;
+    }
+    .quote-author {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 700;
+      text-align: right;
+    }
+    .countdown-area {
+      padding: 18px 24px 22px 24px;
+      background: var(--surface-alt);
+    }
+    .greeting-banner {
+      background: var(--accent-2-soft);
+      border: 1px solid var(--accent-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .cd-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cd-card.festival { border-left-color: var(--accent-2); }
+    .cd-num { font-size: 28px; font-weight: 800; color: var(--accent); line-height: 1; }
+    .cd-card.festival .cd-num { color: var(--accent-2); }
+
+    .preview-pad { padding: 24px 28px; }
+    .brief-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .enter-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      margin-top: 20px;
+      background: var(--hero-bg);
+      color: var(--hero-fg);
+      border: 1px solid var(--border);
+      font-size: 16px;
+      font-weight: 800;
+      padding: 14px 20px;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+    }
+    .enter-btn:hover { opacity: 0.94; text-decoration: none; }
+
+    .archive-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .archive-chip {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .archive-chip.current {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .countdown-grid { grid-template-columns: 1fr; }
+      .hero { padding: 24px 18px 20px 18px; }
+      .quote-card, .preview-pad { padding: 18px; }
+      .countdown-area { padding: 14px 18px 18px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="top-util">
+      <button id="night-toggle" class="mode-btn" type="button">🌙 夜间模式</button>
+    </div>
+
+    <section class="card">
+      <div class="hero">
+        <div class="hero-eyebrow">DAILY BRIEFING · {{ date_str }}</div>
+        <h1 class="hero-title">☀️ 早安！{{ date_display }} · {{ weekday_cn }}</h1>
+        <div class="weather-strip">
+          {% if weather.available %}
+          <div class="weather-top">
+            <div>
+              <span style="font-size:18px;font-weight:800;">{{ weather.city }} · {{ weather.condition_label }}</span>
+              <span style="font-size:16px;font-weight:700;margin-left:10px;">{{ weather.temp_min }}°C ~ {{ weather.temp_max }}°C</span>
+            </div>
+            <div style="font-size:12.5px;opacity:0.9;">
+              ☔ {{ weather.precip_prob }}% &nbsp;·&nbsp; 🌬️ {{ weather.wind_max }} km/h &nbsp;·&nbsp; ☀️ UV {{ weather.uv_max }}
+            </div>
+          </div>
+          <div class="weather-advice">💡 {{ weather.advice }}</div>
+          {% else %}
+          <div>{{ weather.city }}天气：{{ weather.advice }}</div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">“{{ daily_quote.text }}”</p>
+        <div class="quote-author">—— {{ daily_quote.author }}</div>
+      </div>
+
+      <div class="countdown-area">
+        {% if countdowns.today_greetings %}
+        <div class="greeting-banner">
+          {% for g in countdowns.today_greetings %}<div>{{ g }}</div>{% endfor %}
+        </div>
+        {% endif %}
+        <div class="countdown-grid">
+          {% for item in countdowns.ordered_countdowns %}
+          <div class="cd-card {{ item.kind }}">
+            <div>
+              <div style="font-size:11px;font-weight:700;color:var(--text-muted);">
+                {% if item.kind == 'kaoyan' %}🎯 目标倒计时{% else %}🗓️ 最近节日{% endif %}
+              </div>
+              <div style="font-size:15.5px;font-weight:800;">{{ item.label }}</div>
+              <div style="font-size:12px;color:var(--text-muted);">{{ item.date }}</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap;">
+              <span class="cd-num">{{ item.days }}</span>
+              <span style="font-size:12px;color:var(--text-muted);font-weight:600;"> 天</span>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="card preview-pad">
+      <div style="font-size:16px;font-weight:800;margin-bottom:10px;">今日导读</div>
+      <div class="brief-list">
+        <div><strong>🤖 AI 前沿：</strong>{{ ai_frontline.headline_summary }}</div>
+        <div><strong>📐 考研数学：</strong>武忠祥高等数学每日一题</div>
+        <div><strong>🗞️ 考研政治：</strong>《人民日报》（{{ politics.rmrb_date }}）精选与国内外时政</div>
+        <div><strong>🇬🇧 考研英语：</strong>{{ kaoyan_english.energy_topic }}</div>
+      </div>
+
+      <a class="enter-btn" href="{{ root_prefix }}reports/{{ date_str }}.html">
+        开启今日晨报全文 →
+      </a>
+    </section>
+
+    {% if manifest_entries %}
+    <section class="card preview-pad">
+      <div style="font-size:14.5px;font-weight:800;">📅 往期归档</div>
+      <div id="archive-list" class="archive-list">
+        {% for entry in manifest_entries[:14] %}
+        <a class="archive-chip {% if entry.date == date_str %}current{% endif %}" href="{{ root_prefix }}{{ entry.path }}">
+          {{ entry.date }}
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("night-toggle");
+      function syncNight() {
+        var isNight = document.documentElement.getAttribute("data-mode") === "night";
+        btn.textContent = isNight ? "☀️ 日间主题" : "🌙 夜间模式";
+      }
+      syncNight();
+      btn.addEventListener("click", function () {
+        var next = document.documentElement.getAttribute("data-mode") === "night" ? "day" : "night";
+        document.documentElement.setAttribute("data-mode", next);
+        try { localStorage.setItem("db_night_mode", next); } catch (e) {}
+        syncNight();
+      });
+
+      if (window.location.protocol.indexOf("http") === 0) {
+        fetch("{{ root_prefix }}manifest.json")
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (items) {
+            if (!Array.isArray(items) || !items.length) return;
+            var box = document.getElementById("archive-list");
+            if (!box) return;
+            box.innerHTML = "";
+            items.slice(0, 14).forEach(function (it) {
+              var a = document.createElement("a");
+              a.className = "archive-chip" + (it.date === "{{ date_str }}" ? " current" : "");
+              a.href = "{{ root_prefix }}" + it.path;
+              a.textContent = it.date;
+              box.appendChild(a);
+            });
+          })
+          .catch(function () {});
+      }
+    })();
+  </script>
+</body>
+</html>

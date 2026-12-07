@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ subject }}</title>
+</head>
+<body style="margin:0;padding:0;background-color:{{ palette.bg }};background-image:radial-gradient(rgba(0,0,0,0.06) 1px,transparent 0);background-size:6px 6px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:{{ palette.text }};">
+  <!-- pair: {{ palette.pair_a }} / {{ palette.pair_b }} -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:{{ palette.bg }};background-image:radial-gradient(rgba(0,0,0,0.05) 1px,transparent 0);background-size:6px 6px;padding:24px 10px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;background-color:{{ palette.surface }};border-radius:18px;overflow:hidden;border:1px solid {{ palette.border }};">
+
+          <!-- 顶部早安横幅 + 青岛天气 -->
+          <tr>
+            <td style="background:{{ palette.hero_bg }};padding:24px 24px 20px 24px;color:{{ palette.hero_fg }};border-bottom:3px solid {{ palette.hero_accent }};">
+              <div style="font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:{{ palette.hero_accent }};font-weight:700;margin-bottom:6px;">
+                MORNING EDITION · {{ date_str }}
+              </div>
+              <h1 style="margin:0;font-size:21px;line-height:1.35;font-weight:800;color:{{ palette.hero_fg }};">
+                ☀️ 早安！{{ date_display }} · {{ weekday_cn }}
+              </h1>
+              <div style="margin-top:14px;background-color:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.22);border-radius:12px;padding:12px 14px;">
+                {% if weather.available %}
+                <div style="font-size:15px;font-weight:700;color:{{ palette.hero_fg }};">
+                  {{ weather.city }}今日：{{ weather.condition_label }} &nbsp;|&nbsp; {{ weather.temp_min }}°C ~ {{ weather.temp_max }}°C
+                  {% if weather.temp_now is not none %}（当前 {{ weather.temp_now }}°C）{% endif %}
+                </div>
+                <div style="font-size:12.5px;opacity:0.92;margin-top:4px;">
+                  ☔ 降水 {{ weather.precip_prob }}% · 🌬️ 风速 {{ weather.wind_max }} km/h · ☀️ UV {{ weather.uv_max }}
+                </div>
+                <div style="font-size:12.5px;color:#fef3c7;margin-top:5px;">
+                  💡 {{ weather.advice }}
+                </div>
+                {% else %}
+                <div style="font-size:13.5px;color:#fef3c7;">
+                  {{ weather.city }}天气：{{ weather.advice }}
+                </div>
+                {% endif %}
+              </div>
+            </td>
+          </tr>
+
+          <!-- 每日励志语录 -->
+          <tr>
+            <td style="padding:18px 22px;background-color:{{ palette.surface }};border-bottom:1px solid {{ palette.border }};">
+              <div style="font-family:Georgia,'Noto Serif SC','Songti SC',serif;font-size:17px;line-height:1.6;font-weight:700;color:{{ palette.text }};">
+                “{{ daily_quote.text }}”
+              </div>
+              <div style="font-size:12.5px;color:{{ palette.accent }};font-weight:700;text-align:right;margin-top:4px;">
+                —— {{ daily_quote.author }}
+              </div>
+            </td>
+          </tr>
+
+          <!-- 2列排序倒计时 -->
+          <tr>
+            <td style="padding:16px 22px;background-color:{{ palette.surface_alt }};border-bottom:1px solid {{ palette.border }};">
+              {% if countdowns.today_greetings %}
+              <div style="background-color:{{ palette.accent_2_soft }};border:1px solid {{ palette.accent_2 }};border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:13.5px;font-weight:700;color:{{ palette.text }};">
+                {% for g in countdowns.today_greetings %}
+                <div>{{ g }}</div>
+                {% endfor %}
+              </div>
+              {% endif %}
+
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                <tr>
+                  {% for item in countdowns.ordered_countdowns %}
+                  <td width="50%" style="padding:{% if loop.first %}0 6px 0 0{% else %}0 0 0 6px{% endif %};vertical-align:top;">
+                    <div style="background-color:{{ palette.surface }};border:1px solid {{ palette.border }};border-left:4px solid {% if item.kind == 'kaoyan' %}{{ palette.accent }}{% else %}{{ palette.accent_2 }}{% endif %};border-radius:10px;padding:10px 12px;">
+                      <div style="font-size:11px;font-weight:700;color:{{ palette.text_muted }};">
+                        {% if item.kind == 'kaoyan' %}🎯 目标倒计时{% else %}🗓️ 最近节日{% endif %}
+                      </div>
+                      <div style="font-size:14px;font-weight:800;color:{{ palette.text }};margin-top:2px;">{{ item.label }}</div>
+                      <div style="margin-top:4px;">
+                        <span style="font-size:22px;font-weight:800;color:{% if item.kind == 'kaoyan' %}{{ palette.accent }}{% else %}{{ palette.accent_2 }}{% endif %};">{{ item.days }}</span>
+                        <span style="font-size:12px;color:{{ palette.text_muted }};font-weight:600;"> 天 ({{ item.date }})</span>
+                      </div>
+                    </div>
+                  </td>
+                  {% endfor %}
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 导读 + 主按钮 -->
+          <tr>
+            <td style="padding:20px 22px;">
+              <div style="background-color:{{ palette.surface_alt }};border:1px solid {{ palette.border }};border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.7;color:{{ palette.text }};">
+                <div style="margin-bottom:6px;">
+                  <strong>🤖 AI 前沿：</strong>{{ ai_frontline.headline_summary }}
+                </div>
+                <div style="margin-bottom:6px;">
+                  <strong>📐 考研数学：</strong>武忠祥高等数学每日一题
+                </div>
+                <div style="margin-bottom:6px;">
+                  <strong>🗞️ 考研政治：</strong>《人民日报》（{{ politics.rmrb_date }}）精选与国内外时政
+                </div>
+                <div>
+                  <strong>🇬🇧 考研英语：</strong>{{ kaoyan_english.energy_topic }}
+                </div>
+              </div>
+
+              <div style="text-align:center;margin-top:20px;">
+                <a href="{{ site_urls.home_url }}" style="display:inline-block;background:{{ palette.hero_bg }};color:{{ palette.hero_fg }};border:1px solid {{ palette.border }};font-size:15px;font-weight:800;padding:13px 30px;border-radius:12px;text-decoration:none;">
+                  进入今日晨报 →
+                </a>
+              </div>
+
+              <div style="text-align:center;margin-top:10px;font-size:12px;color:{{ palette.text_muted }};">
+                <a href="{{ site_urls.report_url }}" style="color:{{ palette.accent }};text-decoration:underline;">直达今日正文</a>
+              </div>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

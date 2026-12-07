@@ -1,0 +1,14 @@
+# Local secrets & deployment templates (NEVER commit)
+.deploy.env
+.env
+*.env
+
+# Local preview & runtime caches
+output/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ subject }}</title>
+</head>
+<body style="margin:0;padding:0;background-color:#e8eef6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#1e293b;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#e8eef6;padding:24px 10px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:680px;">
+
+          <!-- Card 0: 顶部杂志风 Hero 与 Bento 生活仪表盘 -->
+          <tr>
+            <td style="padding-bottom:16px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d8e1ee;">
+                <tr>
+                  <td style="background:linear-gradient(135deg,#0b1120 0%,#1e3a8a 58%,#312e81 100%);padding:26px 24px 22px 24px;color:#ffffff;">
+                    <div style="font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#93c5fd;font-weight:700;margin-bottom:6px;">
+                      PERSONAL DAILY EDITION · {{ date_str }}
+                    </div>
+                    <h1 style="margin:0;font-size:23px;line-height:1.35;font-weight:800;color:#ffffff;">
+                      ☀️ 早安！{{ date_display }} · {{ weekday_cn }}
+                    </h1>
+
+                    <!-- 青岛天气嵌入式玻璃卡片 -->
+                    <div style="margin-top:16px;background-color:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.18);border-radius:12px;padding:14px 16px;">
+                      {% if weather.available %}
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td style="vertical-align:middle;">
+                            <div style="font-size:13px;color:#bfdbfe;font-weight:600;">{{ weather.city }}今日气象</div>
+                            <div style="font-size:20px;font-weight:800;color:#ffffff;margin-top:2px;">
+                              {{ weather.condition_label }} &nbsp; {{ weather.temp_min }}°C ~ {{ weather.temp_max }}°C
+                            </div>
+                          </td>
+                          {% if weather.temp_now is not none %}
+                          <td align="right" style="vertical-align:middle;">
+                            <div style="display:inline-block;background-color:rgba(15,23,42,0.45);border:1px solid rgba(147,197,253,0.35);border-radius:10px;padding:6px 12px;text-align:center;">
+                              <div style="font-size:11px;color:#93c5fd;">当前体感</div>
+                              <div style="font-size:18px;font-weight:800;color:#ffffff;">{{ weather.temp_now }}°C</div>
+                            </div>
+                          </td>
+                          {% endif %}
+                        </tr>
+                      </table>
+                      <div style="margin-top:10px;">
+                        <span style="display:inline-block;background-color:rgba(255,255,255,0.16);color:#e0f2fe;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:2px 4px 2px 0;">
+                          ☔ 降水 {{ weather.precip_prob }}%
+                        </span>
+                        <span style="display:inline-block;background-color:rgba(255,255,255,0.16);color:#e0f2fe;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:2px 4px 2px 0;">
+                          🌬️ 风速 {{ weather.wind_max }} km/h
+                        </span>
+                        <span style="display:inline-block;background-color:rgba(255,255,255,0.16);color:#e0f2fe;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin:2px 4px 2px 0;">
+                          ☀️ UV {{ weather.uv_max }}
+                        </span>
+                      </div>
+                      <div style="margin-top:10px;background-color:rgba(254,243,199,0.15);border-left:3px solid #fbbf24;padding:6px 10px;border-radius:4px;font-size:12px;color:#fef3c7;line-height:1.5;">
+                        💡 {{ weather.advice }}
+                      </div>
+                      {% else %}
+                      <div style="font-size:14px;color:#fef3c7;">
+                        {{ weather.city }}天气：{{ weather.advice }}
+                      </div>
+                      {% endif %}
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 2列 Bento 倒计时面板（仅保留最近节日与考研，按时间升序） -->
+                <tr>
+                  <td style="padding:16px 20px;background-color:#f8fafc;">
+                    {% if countdowns.today_greetings %}
+                    <div style="background-color:#fef3c7;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:14px;font-weight:700;color:#92400e;">
+                      {% for g in countdowns.today_greetings %}
+                      <div>{{ g }}</div>
+                      {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                      <tr>
+                        {% for item in countdowns.ordered_countdowns %}
+                        <td width="50%" style="padding:{% if loop.first %}0 6px 0 0{% else %}0 0 0 6px{% endif %};vertical-align:top;">
+                          {% if item.kind == 'kaoyan' %}
+                          <div style="background:linear-gradient(135deg,#eef2ff 0%,#e0e7ff 100%);border:1px solid #c7d2fe;border-radius:12px;padding:12px 14px;">
+                            <div style="font-size:11px;font-weight:700;color:#4338ca;letter-spacing:0.5px;">🎯 目标倒计时</div>
+                            <div style="font-size:15px;font-weight:800;color:#1e1b4b;margin-top:2px;">{{ item.label }}</div>
+                            <div style="margin-top:6px;">
+                              <span style="font-size:26px;font-weight:800;color:#312e81;">{{ item.days }}</span>
+                              <span style="font-size:13px;font-weight:600;color:#4338ca;"> 天</span>
+                              <span style="font-size:11px;color:#6366f1;margin-left:6px;">({{ item.date }})</span>
+                            </div>
+                          </div>
+                          {% else %}
+                          <div style="background:linear-gradient(135deg,#ecfdf5 0%,#d1fae5 100%);border:1px solid #a7f3d0;border-radius:12px;padding:12px 14px;">
+                            <div style="font-size:11px;font-weight:700;color:#047857;letter-spacing:0.5px;">🗓️ 最近节日</div>
+                            <div style="font-size:15px;font-weight:800;color:#064e3b;margin-top:2px;">{{ item.label }}</div>
+                            <div style="margin-top:6px;">
+                              <span style="font-size:26px;font-weight:800;color:#065f46;">{{ item.days }}</span>
+                              <span style="font-size:13px;font-weight:600;color:#047857;"> 天</span>
+                              <span style="font-size:11px;color:#059669;margin-left:6px;">({{ item.date }})</span>
+                            </div>
+                          </div>
+                          {% endif %}
+                        </td>
+                        {% endfor %}
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Card 1: 板块一 AI 前沿日报 -->
+          <tr>
+            <td style="padding-bottom:16px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d8e1ee;">
+                <tr>
+                  <td style="padding:22px 24px;">
+                    <div style="font-size:11px;font-weight:800;letter-spacing:1.4px;color:#2563eb;text-transform:uppercase;">
+                      SECTION 01 · AI FRONTLINE
+                    </div>
+                    <h2 style="margin:4px 0 12px 0;font-size:19px;font-weight:800;color:#0f172a;">
+                      🤖 AI 前沿日报与 GitHub 热门
+                    </h2>
+                    <div style="margin:0 0 16px 0;font-size:13px;color:#334155;line-height:1.65;background-color:#f1f5f9;border-left:4px solid #3b82f6;padding:10px 14px;border-radius:8px;">
+                      {{ ai_frontline.headline_summary }}
+                    </div>
+
+                    {% if ai_frontline.models %}
+                    {% for m in ai_frontline.models %}
+                    {% set theme = model_themes.get(m.name, {"accent": "#2563eb", "bg": "#f8fafc", "badge_bg": "#dbeafe", "badge_fg": "#1e40af"}) %}
+                    <div style="border:1px solid #e2e8f0;border-left:4px solid {{ theme.accent }};border-radius:12px;padding:14px 16px;margin-bottom:12px;background-color:{{ theme.bg }};">
+                      <div style="margin-bottom:8px;">
+                        <span style="display:inline-block;background-color:{{ theme.badge_bg }};color:{{ theme.badge_fg }};font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px;">
+                          {{ m.name }}
+                        </span>
+                        <span style="font-size:12px;color:#64748b;margin-left:8px;">{{ m.companion_agents }}</span>
+                      </div>
+                      <p style="margin:0;font-size:13.5px;line-height:1.78;color:#1e293b;">
+                        {{ m.paragraph }}
+                      </p>
+                      {% if m.links %}
+                      <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #cbd5e1;font-size:12px;">
+                        {% for lnk in m.links %}
+                        <div style="margin-top:3px;">🔗 <a href="{{ lnk.url }}" style="color:{{ theme.accent }};font-weight:600;text-decoration:none;">{{ lnk.title }}</a></div>
+                        {% endfor %}
+                      </div>
+                      {% endif %}
+                    </div>
+                    {% endfor %}
+                    {% else %}
+                    <div style="border:1px dashed #cbd5e1;border-radius:10px;padding:14px;margin-bottom:12px;font-size:13px;color:#64748b;">
+                      今日六大主流模型与配套 Agent 暂无重要新进展。
+                    </div>
+                    {% endif %}
+
+                    {% if ai_frontline.github_projects %}
+                    <div style="margin-top:16px;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden;">
+                      <div style="background-color:#0f172a;padding:10px 16px;font-size:14px;font-weight:700;color:#ffffff;">
+                        ⭐ GitHub 每日热门开源项目
+                      </div>
+                      <div style="padding:12px 16px;background-color:#f8fafc;">
+                        {% for repo in ai_frontline.github_projects %}
+                        <div style="{% if not loop.last %}margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #e2e8f0;{% endif %}">
+                          <div>
+                            <a href="{{ repo.url }}" style="font-size:14px;font-weight:800;color:#1d4ed8;text-decoration:none;">{{ repo.name }}</a>
+                            <span style="display:inline-block;background-color:#e2e8f0;color:#334155;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;margin-left:6px;">{{ repo.language }}</span>
+                            {% if repo.stars_info %}
+                            <span style="display:inline-block;background-color:#fef3c7;color:#92400e;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:4px;">★ {{ repo.stars_info }}</span>
+                            {% endif %}
+                          </div>
+                          <div style="font-size:13px;color:#334155;line-height:1.65;margin-top:4px;">
+                            {{ repo.summary_zh }}
+                            {% if repo.why_notable %}
+                            <span style="color:#0f766e;font-weight:600;">{{ repo.why_notable }}</span>
+                            {% endif %}
+                          </div>
+                        </div>
+                        {% endfor %}
+                      </div>
+                    </div>
+                    {% endif %}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Card 2: 板块二（上）考研数学一 & 考研政治 -->
+          <tr>
+            <td style="padding-bottom:16px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d8e1ee;">
+                <tr>
+                  <td style="padding:22px 24px;">
+                    <div style="font-size:11px;font-weight:800;letter-spacing:1.4px;color:#059669;text-transform:uppercase;">
+                      SECTION 02 · KAOYAN MATH &amp; POLITICS
+                    </div>
+                    <h2 style="margin:4px 0 14px 0;font-size:19px;font-weight:800;color:#0f172a;">
+                      📚 板块二：考研数学一 &amp; 考研政治
+                    </h2>
+
+                    <!-- 2.1 数学一 -->
+                    <div style="background:linear-gradient(135deg,#ecfdf5 0%,#f0fdf4 100%);border:1px solid #a7f3d0;border-left:4px solid #059669;border-radius:12px;padding:14px 16px;margin-bottom:16px;">
+                      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+                        📐 1. 考研数学一｜武忠祥每日一题
+                      </div>
+                      <div style="font-size:13px;color:#064e3b;line-height:1.65;margin-bottom:10px;">
+                        {{ kaoyan_math.reminder }}
+                      </div>
+                      {% for lnk in kaoyan_math.links %}
+                      <div style="margin-top:6px;">
+                        <a href="{{ lnk.url }}" style="display:inline-block;background-color:#059669;color:#ffffff;font-size:12.5px;font-weight:700;padding:7px 14px;border-radius:8px;text-decoration:none;">
+                          {{ lnk.title }} →
+                        </a>
+                      </div>
+                      {% endfor %}
+                    </div>
+
+                    <!-- 2.2 考研政治 -->
+                    <div style="border:1px solid #fecaca;border-radius:12px;overflow:hidden;background-color:#fffaf9;">
+                      <div style="background:linear-gradient(135deg,#991b1b 0%,#b91c1c 100%);padding:11px 16px;color:#ffffff;">
+                        <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                          <tr>
+                            <td style="font-size:14.5px;font-weight:800;color:#ffffff;">
+                              🗞️ 2. 考研政治｜《人民日报》精选（{{ politics.rmrb_date }}）与央媒/国际时事
+                            </td>
+                            {% if politics.rmrb_layout_url %}
+                            <td align="right">
+                              <a href="{{ politics.rmrb_layout_url }}" style="font-size:11.5px;color:#fee2e2;text-decoration:underline;font-weight:600;">查看电子版头版 →</a>
+                            </td>
+                            {% endif %}
+                          </tr>
+                        </table>
+                      </div>
+
+                      <div style="padding:14px 16px;">
+                        {% if politics.degraded and politics.degraded_reason %}
+                        <div style="font-size:12px;color:#b45309;margin-bottom:8px;">
+                          提示：今日已自动降级为原始链接版（{{ politics.degraded_reason }}）。
+                        </div>
+                        {% endif %}
+
+                        {% if politics.rmrb_picks %}
+                        <div style="font-size:13px;font-weight:800;color:#991b1b;margin-bottom:8px;">
+                          前一天《人民日报》精选
+                        </div>
+                        {% for pick in politics.rmrb_picks %}
+                        <div style="background-color:#ffffff;border-radius:10px;padding:12px;margin-bottom:10px;border:1px solid #fee2e2;">
+                          <div style="font-size:13.5px;font-weight:700;">
+                            <span style="display:inline-block;background-color:#fef2f2;color:#b91c1c;font-size:11px;font-weight:800;padding:1px 6px;border-radius:4px;margin-right:4px;">0{{ loop.index }}</span>
+                            <a href="{{ pick.url }}" style="color:#991b1b;text-decoration:none;">{{ pick.title }}</a>
+                          </div>
+                          <div style="font-size:13px;color:#334155;line-height:1.65;margin-top:5px;">{{ pick.core_summary }}</div>
+                          <div style="font-size:12px;color:#9a3412;background-color:#fff7ed;padding:5px 9px;border-radius:6px;margin-top:6px;">
+                            🎯 <strong>考研视角：</strong>{{ pick.kaoyan_angle }}
+                          </div>
+                        </div>
+                        {% endfor %}
+                        {% endif %}
+
+                        {% if politics.current_affairs %}
+                        <div style="font-size:13px;font-weight:800;color:#991b1b;margin:12px 0 8px 0;">
+                          中央重要时政与国际要闻（1:1 等量精选）
+                        </div>
+                        {% for item in politics.current_affairs %}
+                        <div style="background-color:#ffffff;border-radius:10px;padding:12px;margin-bottom:8px;border:1px solid #e2e8f0;">
+                          <div style="font-size:13.5px;font-weight:700;">
+                            {% if '国际' in item.region %}
+                            <span style="display:inline-block;background-color:#e0e7ff;color:#3730a3;font-size:11px;font-weight:800;padding:2px 7px;border-radius:4px;margin-right:5px;">{{ item.region }}</span>
+                            {% else %}
+                            <span style="display:inline-block;background-color:#fee2e2;color:#991b1b;font-size:11px;font-weight:800;padding:2px 7px;border-radius:4px;margin-right:5px;">{{ item.region }}</span>
+                            {% endif %}
+                            <a href="{{ item.url }}" style="color:#0f172a;text-decoration:none;">{{ item.title }}</a>
+                          </div>
+                          <div style="font-size:13px;color:#334155;line-height:1.65;margin-top:5px;">{{ item.summary }}</div>
+                          <div style="font-size:12px;color:#475569;margin-top:5px;">💡 <strong>考研视角：</strong>{{ item.kaoyan_angle }}</div>
+                        </div>
+                        {% endfor %}
+                        {% endif %}
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Card 3: 板块二（下）考研英语一 30 词精学与加粗斜体造句 -->
+          <tr>
+            <td style="padding-bottom:16px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d8e1ee;">
+                <tr>
+                  <td style="padding:22px 24px;">
+                    <div style="font-size:11px;font-weight:800;letter-spacing:1.4px;color:#4f46e5;text-transform:uppercase;">
+                      SECTION 03 · KAOYAN ENGLISH 30
+                    </div>
+                    <h2 style="margin:4px 0 6px 0;font-size:19px;font-weight:800;color:#0f172a;">
+                      🇬🇧 3. 考研英语一｜每日 30 重难点词与造句精读
+                    </h2>
+                    <div style="margin-bottom:16px;">
+                      <span style="display:inline-block;background-color:#eef2ff;color:#3730a3;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-right:6px;">
+                        ⚡ 能源动力主题：{{ kaoyan_english.energy_topic }}
+                      </span>
+                      <span style="display:inline-block;background-color:#f1f5f9;color:#475569;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;">
+                        考研 {{ kaoyan_english.kaoyan_words|length }} 词 + 能源 {{ kaoyan_english.energy_words|length }} 词
+                      </span>
+                    </div>
+
+                    <!-- Part A: 20个考研重难点词 -->
+                    <div style="background-color:#eef2ff;border-left:4px solid #4f46e5;padding:8px 12px;border-radius:6px;font-size:14px;font-weight:800;color:#312e81;margin-bottom:10px;">
+                      Part A：考研英语一大纲 / 红宝书重难点词（20 词）
+                    </div>
+                    <div style="border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin-bottom:18px;">
+                      {% for w in kaoyan_english.kaoyan_words %}
+                      <div style="background-color:{% if loop.index is odd %}#ffffff{% else %}#f8fafc{% endif %};padding:10px 12px;{% if not loop.last %}border-bottom:1px solid #e2e8f0;{% endif %}font-size:13px;line-height:1.6;">
+                        <div>
+                          <span style="display:inline-block;background-color:#4f46e5;color:#ffffff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:5px;">{{ "%02d"|format(loop.index) }}</span>
+                          <strong style="font-size:14.5px;color:#0f172a;">{{ w.term }}</strong>
+                          <span style="display:inline-block;background-color:#eef2ff;color:#4338ca;font-family:Consolas,monospace;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
+                          {% if w.used_form and w.used_form.lower() != w.term.lower() %}
+                          <span style="font-size:11px;color:#64748b;margin-left:6px;">(文中形式: {{ w.used_form }})</span>
+                          {% endif %}
+                        </div>
+                        <div style="color:#334155;margin-top:4px;">
+                          <span style="font-weight:700;color:#475569;">常用：</span>{{ w.common_meaning }}
+                          &nbsp;|&nbsp;
+                          <span style="background-color:#dbeafe;color:#1e40af;font-weight:700;padding:1px 5px;border-radius:4px;">文中：{{ w.context_meaning }}</span>
+                        </div>
+                        <div style="color:#64748b;font-size:12px;margin-top:3px;">
+                          <strong>词源：</strong>{{ w.etymology }} &nbsp;·&nbsp; <strong>词根词缀：</strong>{{ w.morphology }}
+                        </div>
+                      </div>
+                      {% endfor %}
+                    </div>
+
+                    <!-- Part B: 10个能源动力词 -->
+                    <div style="background-color:#ecfdf5;border-left:4px solid #0d9488;padding:8px 12px;border-radius:6px;font-size:14px;font-weight:800;color:#115e59;margin-bottom:10px;">
+                      Part B：能源动力行业专业热门词（10 词）
+                    </div>
+                    <div style="border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin-bottom:18px;">
+                      {% for w in kaoyan_english.energy_words %}
+                      <div style="background-color:{% if loop.index is odd %}#ffffff{% else %}#f8fafc{% endif %};padding:10px 12px;{% if not loop.last %}border-bottom:1px solid #e2e8f0;{% endif %}font-size:13px;line-height:1.6;">
+                        <div>
+                          <span style="display:inline-block;background-color:#0d9488;color:#ffffff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:5px;">{{ "%02d"|format(loop.index) }}</span>
+                          <strong style="font-size:14.5px;color:#0f172a;">{{ w.term }}</strong>
+                          <span style="display:inline-block;background-color:#f0fdfa;color:#0f766e;font-family:Consolas,monospace;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
+                          {% if w.used_form and w.used_form.lower() != w.term.lower() %}
+                          <span style="font-size:11px;color:#64748b;margin-left:6px;">(文中形式: {{ w.used_form }})</span>
+                          {% endif %}
+                        </div>
+                        <div style="color:#334155;margin-top:4px;">
+                          <span style="font-weight:700;color:#475569;">常用：</span>{{ w.common_meaning }}
+                          &nbsp;|&nbsp;
+                          <span style="background-color:#ccfbf1;color:#115e59;font-weight:700;padding:1px 5px;border-radius:4px;">文中：{{ w.context_meaning }}</span>
+                        </div>
+                        <div style="color:#64748b;font-size:12px;margin-top:3px;">
+                          <strong>词源：</strong>{{ w.etymology }} &nbsp;·&nbsp; <strong>词根词缀：</strong>{{ w.morphology }}
+                        </div>
+                      </div>
+                      {% endfor %}
+                    </div>
+
+                    <!-- 30词全覆盖造句/短文巩固阅读卡（加粗+斜体高亮） -->
+                    <div style="background:linear-gradient(180deg,#f8fafc 0%,#eff6ff 100%);border:1px solid #bfdbfe;border-left:5px solid #2563eb;border-radius:12px;padding:16px 18px;">
+                      <div style="font-size:14px;font-weight:800;color:#1e3a8a;margin-bottom:10px;">
+                        ✍️ 今日 30 词全覆盖考研难度{% if kaoyan_english.passage_mode == 'sentences' %}造句巩固{% else %}短文巩固{% endif %}（词汇已加粗斜体高亮）
+                      </div>
+                      <div style="font-size:14.5px;color:#0f172a;line-height:1.85;">
+                        {{ kaoyan_english.passage_en | bold_highlight }}
+                      </div>
+                      <div style="margin-top:12px;padding-top:12px;border-top:1px dashed #93c5fd;font-size:13px;color:#475569;line-height:1.75;">
+                        <strong style="color:#1e3a8a;">参考译文：</strong>
+                        {{ kaoyan_english.passage_zh | bold_highlight }}
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 页脚 -->
+          <tr>
+            <td style="padding:6px 12px;font-size:12px;color:#64748b;text-align:center;">
+              由你的 GitHub Actions 云端日报自动生成并送达 · 28考研一战成硕！
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
