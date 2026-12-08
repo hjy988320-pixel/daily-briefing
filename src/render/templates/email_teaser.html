@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ subject }}</title>
 </head>
-<body style="margin:0;padding:0;background-color:{{ palette.bg }};background-image:radial-gradient(rgba(0,0,0,0.06) 1px,transparent 0);background-size:6px 6px;font-family:'Times New Roman',Times,'FangSong','仿宋','STFangsong','华文仿宋','FangSong_GB2312','仿宋_GB2312',serif;font-size:16px;line-height:1.5;color:{{ palette.text }};">
+<body style="margin:0;padding:0;background-color:{{ palette.bg }};background-image:radial-gradient(rgba(0,0,0,0.06) 1px,transparent 0);background-size:6px 6px;font-family:'Times New Roman',Times,'Noto Sans SC','Source Han Sans SC','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.5;color:{{ palette.text }};">
   <!-- pair: {{ palette.pair_a }} / {{ palette.pair_b }} -->
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:{{ palette.bg }};background-image:radial-gradient(rgba(0,0,0,0.05) 1px,transparent 0);background-size:6px 6px;padding:24px 10px;">
     <tr>
@@ -18,7 +18,7 @@
               <div style="font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:{{ palette.hero_accent }};font-weight:700;margin-bottom:6px;">
                 MORNING EDITION · {{ date_str }}
               </div>
-              <h1 style="margin:0;font-size:24px;line-height:1.5;font-weight:800;color:{{ palette.hero_fg }};">
+              <h1 style="margin:0;font-family:'Times New Roman',Times,'Noto Serif SC','Source Han Serif SC','Songti SC',Georgia,serif;font-size:24px;line-height:1.5;font-weight:700;color:{{ palette.hero_fg }};">
                 ☀️ 早安！{{ date_display }} · {{ weekday_cn }}
               </h1>
               <div style="margin-top:14px;background-color:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.22);border-radius:12px;padding:12px 14px;">
@@ -45,7 +45,7 @@
           <!-- 每日励志语录 -->
           <tr>
             <td style="padding:18px 22px;background-color:{{ palette.surface }};border-bottom:1px solid {{ palette.border }};">
-              <div style="font-family:'Times New Roman',Times,'FangSong','仿宋','STFangsong','华文仿宋','FangSong_GB2312','仿宋_GB2312',serif;font-size:19.5px;line-height:1.5;font-weight:700;color:{{ palette.text }};">
+              <div style="font-family:'Times New Roman',Times,'Noto Serif SC','Source Han Serif SC','Songti SC',Georgia,serif;font-size:19.5px;line-height:1.5;font-weight:600;color:{{ palette.text }};">
                 “{{ daily_quote.text }}”
               </div>
               <div style="font-size:14.5px;line-height:1.5;color:{{ palette.accent }};font-weight:700;text-align:right;margin-top:4px;">
