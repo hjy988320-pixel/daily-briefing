@@ -2,8 +2,10 @@ name: Daily Personal Briefing
 
 on:
   schedule:
-    # UTC 22:45 = 北京时间 (UTC+8) 06:45，避开整点队列高峰，确保 06:30-07:30 窗口内送达
-    - cron: "45 22 * * *"
+    # 北京时间 (UTC+8) 06:37、06:53、07:13 三重错峰触发（避开整点/整刻拥堵丢包，命中一次后自动跳过后续槽位）
+    - cron: "37 22 * * *"
+    - cron: "53 22 * * *"
+    - cron: "13 23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -18,21 +20,35 @@ permissions:
 jobs:
   send-briefing:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Skip backup cron slot if today's briefing is already published
+        id: check_done
+        run: |
+          TODAY_BJ=$(TZ=Asia/Shanghai date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/reports/${TODAY_BJ}.html" ]; then
+            echo "already_sent=true" >> "$GITHUB_OUTPUT"
+            echo "Briefing for ${TODAY_BJ} already published. Skipping backup cron slot."
+          else
+            echo "already_sent=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python 3.11
+        if: steps.check_done.outputs.already_sent != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: "pip"
 
       - name: Install dependencies
+        if: steps.check_done.outputs.already_sent != 'true'
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
       - name: Stage 1 - Build interactive web report and archives
+        if: steps.check_done.outputs.already_sent != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
@@ -44,7 +60,7 @@ jobs:
           fi
 
       - name: Upload preview artifacts on dry-run
-        if: ${{ inputs.dry_run == true }}
+        if: steps.check_done.outputs.already_sent != 'true' && inputs.dry_run == true
         uses: actions/upload-artifact@v4
         with:
           name: daily-briefing-preview
@@ -53,20 +69,20 @@ jobs:
             output/email_preview.html
 
       - name: Stage 2 - Publish docs to GitHub Pages and persist history
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_done.outputs.already_sent != 'true' && inputs.dry_run != true
         run: |
           git config user.name "daily-briefing-bot"
           git config user.email "daily-briefing-bot@users.noreply.github.com"
           git add docs/ data/history.json archives/
-          git diff --staged --quiet || git commit -m "chore: publish daily web briefing [skip ci]"
+          git diff --staged --quiet || git commit -m "chore: publish daily web briefing"
           git push
 
       - name: Wait for GitHub Pages deployment
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_done.outputs.already_sent != 'true' && inputs.dry_run != true
         run: sleep 20
 
       - name: Stage 3 - Send Gmail Morning Pass link email
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_done.outputs.already_sent != 'true' && inputs.dry_run != true
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
