@@ -103,7 +103,7 @@ def format_bold_markup(text: str) -> Markup:
     if len(lines) <= 1:
         return Markup(highlighted)
     paragraphs = "".join(
-        f'<p style="margin:0 0 10px 0;line-height:1.85;">{line}</p>' for line in lines
+        f'<p style="margin:0 0 10px 0;line-height:1.5;">{line}</p>' for line in lines
     )
     return Markup(paragraphs)
 
