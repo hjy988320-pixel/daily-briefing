@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ subject }}</title>
 </head>
-<body style="margin:0;padding:0;background-color:#e8eef6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#1e293b;">
+<body style="margin:0;padding:0;background-color:#e8eef6;font-family:'Times New Roman',Times,'FangSong','仿宋','STFangsong','华文仿宋','FangSong_GB2312','仿宋_GB2312',serif;font-size:16px;line-height:1.5;color:#1e293b;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#e8eef6;padding:24px 10px;">
     <tr>
       <td align="center">
@@ -126,7 +126,7 @@
                     <h2 style="margin:4px 0 12px 0;font-size:19px;font-weight:800;color:#0f172a;">
                       🤖 AI 前沿日报与 GitHub 热门
                     </h2>
-                    <div style="margin:0 0 16px 0;font-size:13px;color:#334155;line-height:1.65;background-color:#f1f5f9;border-left:4px solid #3b82f6;padding:10px 14px;border-radius:8px;">
+                    <div style="margin:0 0 16px 0;font-size:13px;color:#334155;line-height:1.5;background-color:#f1f5f9;border-left:4px solid #3b82f6;padding:10px 14px;border-radius:8px;">
                       {{ ai_frontline.headline_summary }}
                     </div>
 
@@ -140,7 +140,7 @@
                         </span>
                         <span style="font-size:12px;color:#64748b;margin-left:8px;">{{ m.companion_agents }}</span>
                       </div>
-                      <p style="margin:0;font-size:13.5px;line-height:1.78;color:#1e293b;">
+                      <p style="margin:0;font-size:13.5px;line-height:1.5;color:#1e293b;">
                         {{ m.paragraph }}
                       </p>
                       {% if m.links %}
@@ -173,7 +173,7 @@
                             <span style="display:inline-block;background-color:#fef3c7;color:#92400e;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:4px;">★ {{ repo.stars_info }}</span>
                             {% endif %}
                           </div>
-                          <div style="font-size:13px;color:#334155;line-height:1.65;margin-top:4px;">
+                          <div style="font-size:13px;color:#334155;line-height:1.5;margin-top:4px;">
                             {{ repo.summary_zh }}
                             {% if repo.why_notable %}
                             <span style="color:#0f766e;font-weight:600;">{{ repo.why_notable }}</span>
@@ -208,7 +208,7 @@
                       <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
                         📐 1. 考研数学一｜武忠祥每日一题
                       </div>
-                      <div style="font-size:13px;color:#064e3b;line-height:1.65;margin-bottom:10px;">
+                      <div style="font-size:13px;color:#064e3b;line-height:1.5;margin-bottom:10px;">
                         {{ kaoyan_math.reminder }}
                       </div>
                       {% for lnk in kaoyan_math.links %}
@@ -254,7 +254,7 @@
                             <span style="display:inline-block;background-color:#fef2f2;color:#b91c1c;font-size:11px;font-weight:800;padding:1px 6px;border-radius:4px;margin-right:4px;">0{{ loop.index }}</span>
                             <a href="{{ pick.url }}" style="color:#991b1b;text-decoration:none;">{{ pick.title }}</a>
                           </div>
-                          <div style="font-size:13px;color:#334155;line-height:1.65;margin-top:5px;">{{ pick.core_summary }}</div>
+                          <div style="font-size:13px;color:#334155;line-height:1.5;margin-top:5px;">{{ pick.core_summary }}</div>
                           <div style="font-size:12px;color:#9a3412;background-color:#fff7ed;padding:5px 9px;border-radius:6px;margin-top:6px;">
                             🎯 <strong>考研视角：</strong>{{ pick.kaoyan_angle }}
                           </div>
@@ -276,7 +276,7 @@
                             {% endif %}
                             <a href="{{ item.url }}" style="color:#0f172a;text-decoration:none;">{{ item.title }}</a>
                           </div>
-                          <div style="font-size:13px;color:#334155;line-height:1.65;margin-top:5px;">{{ item.summary }}</div>
+                          <div style="font-size:13px;color:#334155;line-height:1.5;margin-top:5px;">{{ item.summary }}</div>
                           <div style="font-size:12px;color:#475569;margin-top:5px;">💡 <strong>考研视角：</strong>{{ item.kaoyan_angle }}</div>
                         </div>
                         {% endfor %}
@@ -316,11 +316,11 @@
                     </div>
                     <div style="border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin-bottom:18px;">
                       {% for w in kaoyan_english.kaoyan_words %}
-                      <div style="background-color:{% if loop.index is odd %}#ffffff{% else %}#f8fafc{% endif %};padding:10px 12px;{% if not loop.last %}border-bottom:1px solid #e2e8f0;{% endif %}font-size:13px;line-height:1.6;">
+                      <div style="background-color:{% if loop.index is odd %}#ffffff{% else %}#f8fafc{% endif %};padding:10px 12px;{% if not loop.last %}border-bottom:1px solid #e2e8f0;{% endif %}font-size:13px;line-height:1.5;">
                         <div>
                           <span style="display:inline-block;background-color:#4f46e5;color:#ffffff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:5px;">{{ "%02d"|format(loop.index) }}</span>
                           <strong style="font-size:14.5px;color:#0f172a;">{{ w.term }}</strong>
-                          <span style="display:inline-block;background-color:#eef2ff;color:#4338ca;font-family:Consolas,monospace;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
+                          <span style="display:inline-block;background-color:#eef2ff;color:#4338ca;font-family:'Times New Roman',Times,'FangSong','仿宋',serif;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
                           {% if w.used_form and w.used_form.lower() != w.term.lower() %}
                           <span style="font-size:11px;color:#64748b;margin-left:6px;">(文中形式: {{ w.used_form }})</span>
                           {% endif %}
@@ -343,11 +343,11 @@
                     </div>
                     <div style="border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin-bottom:18px;">
                       {% for w in kaoyan_english.energy_words %}
-                      <div style="background-color:{% if loop.index is odd %}#ffffff{% else %}#f8fafc{% endif %};padding:10px 12px;{% if not loop.last %}border-bottom:1px solid #e2e8f0;{% endif %}font-size:13px;line-height:1.6;">
+                      <div style="background-color:{% if loop.index is odd %}#ffffff{% else %}#f8fafc{% endif %};padding:10px 12px;{% if not loop.last %}border-bottom:1px solid #e2e8f0;{% endif %}font-size:13px;line-height:1.5;">
                         <div>
                           <span style="display:inline-block;background-color:#0d9488;color:#ffffff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:5px;">{{ "%02d"|format(loop.index) }}</span>
                           <strong style="font-size:14.5px;color:#0f172a;">{{ w.term }}</strong>
-                          <span style="display:inline-block;background-color:#f0fdfa;color:#0f766e;font-family:Consolas,monospace;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
+                          <span style="display:inline-block;background-color:#f0fdfa;color:#0f766e;font-family:'Times New Roman',Times,'FangSong','仿宋',serif;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
                           {% if w.used_form and w.used_form.lower() != w.term.lower() %}
                           <span style="font-size:11px;color:#64748b;margin-left:6px;">(文中形式: {{ w.used_form }})</span>
                           {% endif %}
@@ -369,10 +369,10 @@
                       <div style="font-size:14px;font-weight:800;color:#1e3a8a;margin-bottom:10px;">
                         ✍️ 今日 30 词全覆盖考研难度{% if kaoyan_english.passage_mode == 'sentences' %}造句巩固{% else %}短文巩固{% endif %}（词汇已加粗斜体高亮）
                       </div>
-                      <div style="font-size:14.5px;color:#0f172a;line-height:1.85;">
+                      <div style="font-size:14.5px;color:#0f172a;line-height:1.5;">
                         {{ kaoyan_english.passage_en | bold_highlight }}
                       </div>
-                      <div style="margin-top:12px;padding-top:12px;border-top:1px dashed #93c5fd;font-size:13px;color:#475569;line-height:1.75;">
+                      <div style="margin-top:12px;padding-top:12px;border-top:1px dashed #93c5fd;font-size:13px;color:#475569;line-height:1.5;">
                         <strong style="color:#1e3a8a;">参考译文：</strong>
                         {{ kaoyan_english.passage_zh | bold_highlight }}
                       </div>
