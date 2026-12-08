@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex,nofollow" />
   <title>{{ date_display }} · 每日晨报封面</title>
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
   <script>
     (function () {
       try {
@@ -31,8 +32,10 @@
       --accent-2: {{ palette.accent_2 }};
       --accent-2-soft: {{ palette.accent_2_soft }};
       --shadow: 0 12px 30px rgba(24, 18, 12, 0.10);
-      --font-body: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
-      --font-display: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
+      --font-serif: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Times New Roman", Times, "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-body: var(--font-sans);
+      --font-display: var(--font-serif);
     }
     button, select, input, textarea { font-family: inherit; line-height: 1.5; }
     html[data-mode="night"] {
@@ -62,7 +65,11 @@
       color: var(--text);
       font-family: var(--font-body);
       font-size: 17px;
+      font-weight: 450;
       line-height: 1.5;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
     a { color: var(--accent); text-decoration: none; }
@@ -114,7 +121,8 @@
       margin: 6px 0 0 0;
       font-family: var(--font-display);
       font-size: 30px;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.015em;
       line-height: 1.5;
     }
     .weather-strip {
@@ -146,7 +154,8 @@
       font-family: var(--font-display);
       font-size: 22.5px;
       line-height: 1.5;
-      font-weight: 700;
+      font-weight: 600;
+      letter-spacing: 0.02em;
       color: var(--text);
       margin: 0;
     }
