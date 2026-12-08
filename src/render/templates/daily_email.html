@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ subject }}</title>
 </head>
-<body style="margin:0;padding:0;background-color:#e8eef6;font-family:'Times New Roman',Times,'FangSong','仿宋','STFangsong','华文仿宋','FangSong_GB2312','仿宋_GB2312',serif;font-size:16px;line-height:1.5;color:#1e293b;">
+<body style="margin:0;padding:0;background-color:#e8eef6;font-family:'Times New Roman',Times,'Noto Sans SC','Noto Serif SC','PingFang SC','Microsoft YaHei UI',sans-serif;font-size:16px;line-height:1.5;color:#1e293b;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#e8eef6;padding:24px 10px;">
     <tr>
       <td align="center">
@@ -320,7 +320,7 @@
                         <div>
                           <span style="display:inline-block;background-color:#4f46e5;color:#ffffff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:5px;">{{ "%02d"|format(loop.index) }}</span>
                           <strong style="font-size:14.5px;color:#0f172a;">{{ w.term }}</strong>
-                          <span style="display:inline-block;background-color:#eef2ff;color:#4338ca;font-family:'Times New Roman',Times,'FangSong','仿宋',serif;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
+                          <span style="display:inline-block;background-color:#eef2ff;color:#4338ca;font-family:'Times New Roman',Times,'Noto Sans SC',sans-serif;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
                           {% if w.used_form and w.used_form.lower() != w.term.lower() %}
                           <span style="font-size:11px;color:#64748b;margin-left:6px;">(文中形式: {{ w.used_form }})</span>
                           {% endif %}
@@ -347,7 +347,7 @@
                         <div>
                           <span style="display:inline-block;background-color:#0d9488;color:#ffffff;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:5px;">{{ "%02d"|format(loop.index) }}</span>
                           <strong style="font-size:14.5px;color:#0f172a;">{{ w.term }}</strong>
-                          <span style="display:inline-block;background-color:#f0fdfa;color:#0f766e;font-family:'Times New Roman',Times,'FangSong','仿宋',serif;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
+                          <span style="display:inline-block;background-color:#f0fdfa;color:#0f766e;font-family:'Times New Roman',Times,'Noto Sans SC',sans-serif;font-size:12px;padding:1px 6px;border-radius:4px;margin-left:6px;">{{ w.phonetic }}</span>
                           {% if w.used_form and w.used_form.lower() != w.term.lower() %}
                           <span style="font-size:11px;color:#64748b;margin-left:6px;">(文中形式: {{ w.used_form }})</span>
                           {% endif %}
