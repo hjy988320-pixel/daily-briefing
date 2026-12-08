@@ -391,6 +391,12 @@ class GitHubDeployer:
 
         self._request(
             "PUT",
+            f"/repos/{owner}/{repo}/actions/workflows/{workflow_file}/disable",
+            allow_statuses=(403, 404),
+        )
+        time.sleep(2.0)
+        self._request(
+            "PUT",
             f"/repos/{owner}/{repo}/actions/workflows/{workflow_file}/enable",
             allow_statuses=(403, 404),
         )
