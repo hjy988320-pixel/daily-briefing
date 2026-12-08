@@ -97,10 +97,12 @@ def test_end_to_end_sandpaper_duotone_and_no_images() -> None:
         assert palette["pair_b"] in doc
         # Zero scraped/embedded images
         assert "<img" not in doc
-        # English Times New Roman before Chinese FangSong, with 1.5x line-height
+        # English Times New Roman before Chinese Noto editorial pairing, with 1.5x line-height
         assert "Times New Roman" in doc
-        assert "FangSong" in doc
-        assert doc.index("Times New Roman") < doc.index("FangSong")
+        assert "Noto Serif SC" in doc
+        assert "Noto Sans SC" in doc
+        assert "FangSong" not in doc
+        assert doc.index("Times New Roman") < doc.index("Noto Serif SC")
         assert ("line-height: 1.5" in doc) or ("line-height:1.5" in doc)
 
     # Sandpaper SVG turbulence grain present on both entry and content pages
