@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex,nofollow" />
   <title>2026年12月8日 · 每日专属晨报</title>
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
   <script>
     (function () {
       try {
@@ -35,8 +36,10 @@
       --hero-fg: #F8F5F0;
       --hero-accent: #D9CAB7;
       --shadow: 0 10px 26px rgba(24, 18, 12, 0.09);
-      --font-body: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
-      --font-display: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
+      --font-serif: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Times New Roman", Times, "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-body: var(--font-sans);
+      --font-display: var(--font-serif);
     }
     button, select, input, textarea { font-family: inherit; line-height: 1.5; }
 
@@ -73,7 +76,11 @@
       color: var(--text);
       font-family: var(--font-body);
       font-size: 17px;
+      font-weight: 450;
       line-height: 1.5;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
     a { color: var(--accent); text-decoration: none; }
@@ -193,7 +200,8 @@
       font-family: var(--font-display);
       font-size: 28px;
       line-height: 1.5;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.015em;
     }
     .weather-box {
       margin-top: 16px;
@@ -287,7 +295,8 @@
       font-family: var(--font-display);
       font-size: 24px;
       line-height: 1.5;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.015em;
     }
     .callout {
       background: var(--surface-alt);
@@ -347,7 +356,7 @@
       border-radius: 999px;
     }
     .ai-agents { font-size: 14px; color: var(--text-muted); }
-    .ai-prose { margin: 0; font-size: 17px; line-height: 1.5; }
+    .ai-prose { margin: 0; font-family: var(--font-serif); font-weight: 470; font-size: 17px; line-height: 1.5; }
     .ai-links {
       margin-top: 10px;
       padding-top: 8px;
@@ -603,7 +612,7 @@
       margin-bottom: 12px;
     }
     .passage-title { font-size: 18px; font-weight: 800; }
-    .passage-en { font-size: 18px; line-height: 1.5; }
+    .passage-en { font-family: var(--font-serif); font-size: 18.5px; line-height: 1.5; }
     .passage-line { margin: 0 0 10px 0; }
     .vocab-hit {
       color: var(--hit-fg);
@@ -619,6 +628,8 @@
       margin-top: 12px;
       padding-top: 12px;
       border-top: 1px dashed var(--border);
+      font-family: var(--font-serif);
+      font-weight: 460;
       font-size: 16.5px;
       color: var(--text-muted);
       line-height: 1.5;
@@ -714,16 +725,16 @@
             
             <div class="weather-now">
               <div style="font-size:13px;opacity:0.8;">当前体感</div>
-              <div style="font-size:20px;font-weight:800;">2.7°C</div>
+              <div style="font-size:20px;font-weight:800;">2.9°C</div>
             </div>
             
           </div>
           <div class="weather-pills">
-            <span class="weather-pill">☔ 降水 49%</span>
+            <span class="weather-pill">☔ 降水 71%</span>
             <span class="weather-pill">🌬️ 风速 32.9 km/h</span>
             <span class="weather-pill">☀️ UV 2.9</span>
           </div>
-          <div class="weather-advice">💡 气温偏低，注意穿羽绒服或厚外套保暖；降水概率较高(49%)，出门记得带伞；海风较大(33 km/h)，注意防风。</div>
+          <div class="weather-advice">💡 气温偏低，注意穿羽绒服或厚外套保暖；降水概率较高(71%)，出门记得带伞；海风较大(33 km/h)，注意防风。</div>
           
         </div>
       </div>
@@ -762,7 +773,7 @@
 
     <section class="section-card sec-pad" id="sec-ai">
       <h2 class="sec-title">🤖 AI 前沿动态</h2>
-      <div class="callout">全球大模型竞争进入新阶段：Anthropic与OpenAI遭遇蒸馏封堵反弹与用户留存考验，开发者正向Gemini迁移；同时字节扣子更名为TRAE轻量版，DeepSeek则在国产算力适配与具身智能布局上取得新突破。</div>
+      <div class="callout">全球 AI 阵营加速围绕常驻智能体（Resident Agent）与底层算力优化展开竞争。OpenAI 扩大智能体 Dots 覆盖并升级移动端交互，谷歌泄露常驻 Agent 布局，而 DeepSeek 与 MiniMax 等国产大模型也在算力芯片适配与显存优化技术上取得显著进展。</div>
 
       
       <div class="chip-row" id="ai-filter-row">
@@ -778,7 +789,7 @@
         
         <button class="chip-btn" data-ai-filter="DeepSeek" type="button">DeepSeek</button>
         
-        <button class="chip-btn" data-ai-filter="MiniMax / Kimi" type="button">MiniMax / Kimi</button>
+        <button class="chip-btn" data-ai-filter="MiniMax" type="button">MiniMax</button>
         
       </div>
 
@@ -786,17 +797,15 @@
       <article class="ai-card" data-ai-eco="Claude">
         <div class="ai-card-head">
           <span class="ai-badge">Claude</span>
-          <span class="ai-agents">Claude Code, Tripo Studio MCP</span>
+          <span class="ai-agents">Claude Code / Computer Use / Anthropic API</span>
         </div>
-        <p class="ai-prose">Anthropic近期业绩爆发，二季度营收达115亿美元，同比暴涨14倍。虽然前不久Claude多个服务遭遇短暂错误率升高，但目前已被查明并解决。旗下的Claude Code显著提升了项目启动效率；在学术与跨界应用上，有数学家借Claude连破数十道数论难题，同时Tripo Studio MCP的接入让开发者能够直接通过Claude Code等对话界面聊天生成3D模型。</p>
+        <p class="ai-prose">Anthropic 近期因在用户提交 Bug 报告时偷偷消耗用户自身 Token 的机制引爆社区争议。在生态策略上，Anthropic 联合 OpenAI 加大了对模型蒸馏行为的封堵力度，促使部分开发者流向竞品平台。</p>
         
         <div class="ai-links">
           
-          <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TQmI4dFp2Wl9qQmo2R25VaVpIbjdaQWFfd1d6d080LUVaNjc3clAtQnZ4ZTFWV3BrMEpQMDFvdDZxdm5oTDlVSQ?oc=5" target="_blank" rel="noopener">🔗 太炸裂！Anthropic二季度营收达逾115亿美元 同比实现14倍暴涨 - 财联社</a>
+          <a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noopener">🔗 Claude now burns your own tokens preparing bug reports for Anthropic</a>
           
-          <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmo5RHktdUZxY1U5V0FhVGJYMUlNZDRqWkpScmRJRENUNDdLYkNGOU9ZWU5kLXpHUnJ4RUhwQnpjU000NlpXY0tBdHdDamRqSlZjaV9LdjU3MTJ3QmxoZkJXMk0yRFkwT2JvZnFhMnVBcVI3TG9zZjBSQlllenA2RGtDVHZvZ0M0Q0o3Ql94RzJrRlJZa00ybWp3?oc=5" target="_blank" rel="noopener">🔗 Claude Code 访问权限提升了项目启动数量，但论文成果未见明确增长 - Unite.AI</a>
-          
-          <a href="https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTkpDVFhLQ2w5M2VUZ0NFU196MHUwdEtkc0xqMS02QnZ5bTNhWXh5dlhJMG92Z3BiQlhCRllla2xxYkozV1otd25GcDVCVXJLZ2pVbWVWZnoyUVprSEJOZUd0bkJwUjRYak1oQ3AzRl9lWlNOOWpKa0RTaThDNWZacFNHU0w2LTlOYldsb2JsbkZrUmNFdW9hLUQ3N3FDemlqWjdLejg5dzFIU0I3UFdfSWF3Qjc5VzBUSWhfcUM5cUhUbHQzUndleU0tMVBIcnJFbHlZRmp5NHRWeWlqcGhIeHRzbXlBVTZMQ2YzOTFPR0VtellIM2U4T2Z4Y0p4ak9DWElLY2hwNmNfcWM?oc=5" target="_blank" rel="noopener">🔗 Tripo Studio MCP：Claude Code、Codex 和 Cursor 通过聊天生成 3D 模型 - 3Druck.com</a>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nT0s2X0t2aHVhTlBDdHpxanFMQXhFT2QxZkVIT0R1WXFlQng5bjBWRDhFNGhMNXZyaW9KZE1PeWFKQjdHbEhKbEctQ19lX1BhOUdzT1h3?oc=5" target="_blank" rel="noopener">🔗 Anthropic与OpenAI封堵蒸馏</a>
           
         </div>
         
@@ -805,17 +814,15 @@
       <article class="ai-card" data-ai-eco="Gemini">
         <div class="ai-card-head">
           <span class="ai-badge">Gemini</span>
-          <span class="ai-agents">Antigravity, Gemini Bots</span>
+          <span class="ai-agents">Gemini Bots</span>
         </div>
-        <p class="ai-prose">随着OpenAI和Anthropic严查模型蒸馏，大量开发者开始将技术栈转向谷歌Gemini平台。谷歌正积极利用Gemini重构UI设计工作流，其远程智能体平台Antigravity日活大幅增加超六成，并传出常驻智能体Gemini Bots即将在Antigravity上线的消息。此外，原Gemini负责人Noam Shazeer在回归谷歌不到两年后再次跳槽加盟OpenAI。</p>
+        <p class="ai-prose">谷歌常驻智能体 Gemini Bots 消息泄露，或将登陆 Antigravity 平台。随着 Anthropic 和 OpenAI 严密封堵蒸馏通道，部分开发者开始将技术链转向 Gemini 4，Gemini 4 Neon 也获得了 Epic CEO 的高度称赞。但人事方面，Gemini 核心负责人 Noam Shazeer 在回归谷歌不到两年后再次离职跳槽至 OpenAI。</p>
         
         <div class="ai-links">
           
-          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nT0s2X0t2aHVhTlBDdHpxanFMQXhFT2QxZkVIT0R1WXFlQng5bjBWRDhFNGhMNXZyaW9KZE1PeWFKQjdHbEhKbEctQ19lX1BhOUdzT1h3?oc=5" target="_blank" rel="noopener">🔗 Anthropic与OpenAI封堵蒸馏 开发者转向谷歌Gemini 4 - 亿邦动力</a>
+          <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVFRbWY3QmVHdHQ1bGFNOEtZV2liT0lOa2dqYlNqSjlCQndNSXZjckZRZFRIdFVodTc5WkVOLXQ2MVpiUVVpY2dhOWR3NElkLWRPYkt4ODBrc18zMDJ3WXc3VXBWNnBpQ0REdGhEUTJaMDNtUVVzcnlvQl9JdkNFRDMzS1JFMFNIemlka3pMZ0dRMlpNZ1hNZzFCS1ROWFpnS1E?oc=5" target="_blank" rel="noopener">🔗 Gemini Bots 或登陆 Antigravity，Google 常驻智能体泄露</a>
           
-          <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZYlgydnRMVnNhZnYwdWFSSmhrQmdtakdwM1FqalJvc2RZWDdueUU2cHNQZkttekZpYXZqaTBJLVRMZi1xUTVqcHpLN1g?oc=5" target="_blank" rel="noopener">🔗 谷歌Antigravity日活增超六成 远程智能体能力升级 - www.itsdw.cn</a>
-          
-          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE43M1FOZTZEd19meWx1NjQzTlBuM25sZ2RmY1k2bEFMOFYtNjRvY053UnlhXzZrMmxPRUp6em50S2JuRi1HYUxzc1N0aVg5TXVKam9wbXVJTE5qTjJZTHZ3SjZLckpMWXlabFE?oc=5" target="_blank" rel="noopener">🔗 Gemini负责人Noam Shazeer“回归”谷歌不到两年后跳槽OpenAI - TradingView</a>
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE43M1FOZTZEd19meWx1NjQzTlBuM25sZ2RmY1k2bEFMOFYtNjRvY053UnlhXzZrMmxPRUp6em50S2JuRi1HYUxzc1N0aVg5TXVKam9wbXVJTE5qTjJZTHZ3SjZLckpMWXlabFE?oc=5" target="_blank" rel="noopener">🔗 Gemini负责人Noam Shazeer跳槽OpenAI</a>
           
         </div>
         
@@ -826,15 +833,13 @@
           <span class="ai-badge">ChatGPT</span>
           <span class="ai-agents">Dots</span>
         </div>
-        <p class="ai-prose">OpenAI宣布ChatGPT付费用户已跨越1亿大关，并正将常驻智能体Dots向ChatGPT Plus及欧洲区域全面推广，甚至计划在首尔开办首家快闪店推广Agent体验。但在生态治理上，GPT-5.5退出了ChatGPT，旧版GPT-4o API也倒计时准备下架。第三方哈佛研究显示，美国仅2.9%消费者为AI付费且一年留存率出现暴跌，移动端APP的频繁变动也引发了部分用户不满。</p>
+        <p class="ai-prose">OpenAI 正在加速智能体生态布局，将常驻 AI 智能体 Dots 拓展至 ChatGPT Plus 订阅用户及欧洲地区，并在首尔开设首家快闪店展示 Dots 功能。配合智能体落地，ChatGPT 移动端进行了 UI 调整，支持自定义底部导航栏并优化了 Work 和 Dots 的入口。此外，旧版 GPT-4o API 已进入 3 个月下架倒计时。</p>
         
         <div class="ai-links">
           
-          <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qVzNvaHBTaEtUYVlobEdlbXF1czd1djRJMGRSUDZndDkzRjlVdVo0VUdiNDY5UWI4MzdWcFBjcXoxNUtldkt6OGhMZUFRWlpHLUlDVWZwSE16a3gycUc1RA?oc=5" target="_blank" rel="noopener">🔗 ChatGPT付费用户过亿，通用AI助手迎来新赛点 - ThePaper.cn</a>
+          <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGswSGVYQzlKLS12SVl2SnNXX3BwSllGRnBqQ0Q3SHd1ZmRWa2k4QW14VDA1UjNpRlkySktDTVVaYm9zS24wV1lRcTZWVWx4VUdTTUtiU0RWWnpleExtc1F1UXNobXpmc1BacTdCYkFoMUFLN1IwcUllTVNHZ2FJRkZJckNHbmRqSmpYanV4aVJXNnNsek84?oc=5" target="_blank" rel="noopener">🔗 OpenAI将常驻智能体Dots推广至ChatGPT Plus及欧洲地区</a>
           
-          <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGswSGVYQzlKLS12SVl2SnNXX3BwSllGRnBqQ0Q3SHd1ZmRWa2k4QW14VDA1UjNpRlkySktDTVVaYm9zS24wV1lRcTZWVWx4VUdTTUtiU0RWWnpleExtc1F1UXNobXpmc1BacTdCYkFoMUFLN1IwcUllTVNHZ2FJRkZJckNHbmRqSmpYanV4aVJXNnNsek84?oc=5" target="_blank" rel="noopener">🔗 OpenAI将常驻智能体Dots推广至ChatGPT Plus及欧洲地区 - CEO Economy</a>
-          
-          <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TMzJXSGdCN29vSEpZenVzckUwYWc2UnlFaVA2aXZaQWpqNC1qMUZGOHhNcGFkM3FoR3ExOVJXS2doRGxyR282ZWpQazJndw?oc=5" target="_blank" rel="noopener">🔗 GPT-5.5退出ChatGPT，GPT-4o旧版API进入3个月下架倒计时 - 36Kr</a>
+          <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEhNRkxRRU5wUkxpdlV2NGgyVkpvZGdyckdFSy0tSUNDaFZqd195dG02bnBKVU11X0ctQXIxMC13b19qRzZjSkE5UERuWlA1QWdPZW1mWWRVS0xudkFiQ0tiOHRFUDBvdFE3aU1lVXZZbmdFQVZmdmFWR3EydEhKTU0yRWk3cC1Bak12YlZqbV9KOEh0QXhJY2QwTkgxWXc3c3BWaWdGMUZzNhibition?oc=5" target="_blank" rel="noopener">🔗 OpenAI调整ChatGPT移动端：优化Work和Dots入口</a>
           
         </div>
         
@@ -843,15 +848,13 @@
       <article class="ai-card" data-ai-eco="豆包">
         <div class="ai-card-head">
           <span class="ai-badge">豆包</span>
-          <span class="ai-agents">TRAE轻量版</span>
+          <span class="ai-agents">TRAE 轻量版</span>
         </div>
-        <p class="ai-prose">字节跳动AI开发生态迎来关键整合，旗下AI Agent开发平台“扣子”正式官宣更名为“TRAE轻量版”，全面融入TRAE生态下的MCP协议调试与上下文治理架构。同时，字节在硬件终端应用上也动作频繁，继豆包手机之后，豆包汽车也迅速亮相演示。</p>
+        <p class="ai-prose">字节跳动旗下 AI 开发平台“扣子”官宣更名为“TRAE 轻量版”，进一步整合进 TRAE 开发者生态中，重点围绕 MCP（Model Context Protocol）协议调试、上下文治理与安全沙箱开展实战应用。</p>
         
         <div class="ai-links">
           
-          <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wa1dHNWVTZE1CVDhjRmxVd2x5SFU1ODJwbGVpS3d0eTZyOEVmTk10cVZObTlXcTVCeEVVmVJ6NnlXa090SklmT05zTnRQWXExcFJQekxRQkJWRERQcFRBYno1QUE?oc=5" target="_blank" rel="noopener">🔗 字节AI开发平台“扣子”官宣更名“TRAE轻量版” - 电商派</a>
-          
-          <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZzMzRTFWSkZ0WE5iVHhYZFNfLXYzTmpJV3hrX09lQVpEM1Z0aFJabTJiWS1uZ1RjMnRPOTB0V1JmTkkzcDFUdWdsaHZWWDhLZ1l0WTZiMGhyUjg?oc=5" target="_blank" rel="noopener">🔗 豆包手机后 豆包汽车迅速亮相 - 汽车之家</a>
+          <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wa1dHNWVTZE1CVDhjRmxVd2x5SFU1ODJwbGVpS3d0eTZyOEVmTk10cVZObTlXcTVCeEVVbVJ6NnlXa090SklmT05zTnRQWXExcFJQekxRQkJWRERQcFRBYno1QUE?oc=5" target="_blank" rel="noopener">🔗 字节AI开发平台“扣子”官宣更名“TRAE轻量版”</a>
           
         </div>
         
@@ -862,30 +865,30 @@
           <span class="ai-badge">DeepSeek</span>
           <span class="ai-agents">DeepSeek App / API / 开源生态</span>
         </div>
-        <p class="ai-prose">DeepSeek在模型调用量榜单上继续保持强劲势头。在硬件适配方面取得重大突破，通过与国产自主算力基座的深度调优，使得DeepSeek跑在华为昇腾GPU上的性能提升了1.7倍。此外，深度求索近期连续参股投资温宇瓦力等公司，显示出其正在将大模型技术优势向具身智能方向加速延伸。</p>
+        <p class="ai-prose">DeepSeek 持续深化在自主算力基座与前沿硬件上的布局，成功实现与华为昇腾芯片的软硬一体化深度适配，使其推理性能提升高达 1.7 倍。此外，深度求索参股温宇瓦力，显示其投资战略正进一步向具身智能领域延伸。</p>
         
         <div class="ai-links">
           
-          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHNSUEFheGYwUzhIVTFkUHJVVFktOVhGdG9uZ0VqUmNWWUIyUWFWUjd2Q0EwOGjdoKBMaUVSRU5XeHMyZkJyMmZRMlZlVEw1aURPR1VDUU5hLXFUaTFRQVY6T000RU9mQThvdC1ycGdDS01IR1hqVGItWVlfcjREWlZ3?oc=5" target="_blank" rel="noopener">🔗 DeepSeek放大招！国产GPU生态突破，华为昇腾性能暴涨1.7倍 - 新浪网</a>
+          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHNSUEFheGYwUzhIVTFkUHJVVFktOVhGdG9uZ0VqUmNWWUIyUWFWUjd2Q0AwOGpkb0tMaUVSRU5WeHMyZkJyMmZRMlZlVEw1aURPR1VDUU5hLXFUaTFRQVY2TzB0RU9mQThvdC1ycGdDS01IR1hqVGItWVlfcjREWlZ3?oc=5" target="_blank" rel="noopener">🔗 DeepSeek放大招！国产GPU生态突破，华为昇腾性能暴涨1.7倍</a>
           
-          <a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VVWM1RjBfR05EN1FWNTR2WG8xQWtaZ1lOQnB2em5mZWNXSVMxbUFNcU80ZHFpTWhERmJ3OC1mQ0kyRlVNaVhuaWRn?oc=5" target="_blank" rel="noopener">🔗 深度求索参股温宇瓦力 DeepSeek投资连续指向具身 - 全天候科技</a>
+          <a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VVWM1RjBfR05EN1FWNTR2WG8xQWtaZ1lOQnB2em5mZWNXSVMxbUFNcU80ZHFpTWhERmJ3OC1mQ0kyRlVNaVhuaWRn?oc=5" target="_blank" rel="noopener">🔗 深度求索参股温宇瓦力 DeepSeek投资连续指向具身</a>
           
         </div>
         
       </article>
       
-      <article class="ai-card" data-ai-eco="MiniMax / Kimi">
+      <article class="ai-card" data-ai-eco="MiniMax">
         <div class="ai-card-head">
-          <span class="ai-badge">MiniMax / Kimi</span>
-          <span class="ai-agents">Kimi Work</span>
+          <span class="ai-badge">MiniMax</span>
+          
         </div>
-        <p class="ai-prose">国内其他创业阵营中，MiniMax凭借M4模型及其开源的MFlashKV优化技术引发讨论，仅用极低成本便缓解了HBM显存瓶颈；月之暗面则更新了Kimi Work 3.2.31版本，大幅升级了办公文档预览引擎。两家公司近期均在密集布局具身智能与智能体开发人才。</p>
+        <p class="ai-prose">MiniMax 推出 2.7T 参数量的开源大模型 MiniMax M4，并开源了 MFlashKV 优化技术。该技术声称仅需 0.6% 的成本即可绕过高性能 HBM 存储的卡脖子限制，在常规硬件设施上实现大规模模型的高效运行。</p>
         
         <div class="ai-links">
           
-          <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kQXpNT3IzbjliM0xxbHk0dUkwd2F4VzJIdXFBSUlsbFFJT1FRbFhTcUd5MGdweDFaemVOVG5GZy0tT09CYmZJcldrbzhoaTRhTmoyZV9GdWc?oc=5" target="_blank" rel="noopener">🔗 仅0.6%成本绕过HBM卡脖子 国产大模型MiniMax开源MFlashKV优化技术 - 驱动之家</a>
+          <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE81N0UzRTJIU2dBLXhPcGhRb0UzMTBKVE85bG9BUmlLb3gxQ0Zrb2dDQ09HNFhvWW55RkRsb2hlTlVwWHBtc2RmTVg5R0k?oc=5" target="_blank" rel="noopener">🔗 2.7T 参数 MiniMax M4 刷新开源模型纪录</a>
           
-          <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JTmxMZGlyaThmcTM2VjRKbVYzbm5SUnh2d2NzNnNzYmlHUjI3SFhLS3U2Y3E4a0lrQ3FydXp3bTF6WWJFbWFJc2tnc0M?oc=5" target="_blank" rel="noopener">🔗 Kimi Work更新3.2.31版本 办公文档预览引擎升级 - www.itsdw.cn</a>
+          <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kQXpNT3IzbjliM0xxbHk0dUkwd2F4VzJIdXFBSUlsbFFJT1FRbFhTcUd5MGdweDFaemVOVG5GZy0tT09CYmZJcldrbzhoaTRhTmoyZV9GdWc?oc=5" target="_blank" rel="noopener">🔗 仅0.6%成本绕过HBM卡脖子 国产大模型MiniMax开源MFlashKV优化技术</a>
           
         </div>
         
@@ -901,11 +904,11 @@
           <div class="gh-title"><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener">Niko1221/Strata</a></div>
           <div class="gh-meta">
             <span class="pill-tag">C++</span>
-            <span class="pill-tag">★ 今日 2,852 stars</span>
+            <span class="pill-tag">★ 2,852 stars today</span>
           </div>
           <div style="font-size:16px;line-height:1.5;">
-            一款支持一键安装的跨平台本地大模型推理引擎，兼容 Windows、Linux 和 Mac，能够跨 Intel、AMD、Nvidia 以及 Apple 硬件高效运行大模型。
-            <span style="color:var(--accent-2);font-weight:600;">让普通消费级电脑无需复杂配置即可本地流畅跑大模型。</span>
+            一个支持在消费级硬件上运行大语言模型的轻量级推理引擎，支持 Windows、Linux 和 Mac 系统的一键安装，兼容 Intel、AMD、Nvidia 以及 Apple 芯片。
+            <span style="color:var(--accent-2);font-weight:600;">大幅降低普通用户在消费级显卡和 Mac 设备上本地部署体验超大 AI 模型的技术门槛。</span>
           </div>
         </div>
         
@@ -913,23 +916,11 @@
           <div class="gh-title"><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">magnitudedev/magnitude</a></div>
           <div class="gh-meta">
             <span class="pill-tag">Rust</span>
-            <span class="pill-tag">★ 今日 1,026 stars</span>
+            <span class="pill-tag">★ 1,026 stars today</span>
           </div>
           <div style="font-size:16px;line-height:1.5;">
-            开源的分布式推理引擎，能够将大型 AI 模型智能拆分并跨显存 (GPU)、内存 (RAM) 甚至固态硬盘 (SSD) 混合运行。
-            <span style="color:var(--accent-2);font-weight:600;">解决了显存不足难以运行超大模型的问题，普通 PC 和 Mac 也可跨硬件运行大模型。</span>
-          </div>
-        </div>
-        
-        <div class="gh-card">
-          <div class="gh-title"><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a></div>
-          <div class="gh-meta">
-            <span class="pill-tag">Python</span>
-            <span class="pill-tag">★ 今日 483 stars</span>
-          </div>
-          <div style="font-size:16px;line-height:1.5;">
-            用于本地运行和微调开源 LLM 及扩散模型的轻量级图形化界面与训练框架，支持 GGUF、MLX、DeepSeek 及 MiniMax 等架构。
-            <span style="color:var(--accent-2);font-weight:600;">开发者在本地极低显存消耗下快速微调和运行最新大模型利器。</span>
+            一个开源的高效分布式推理引擎，能够将大型模型的负载智能拆分并协同调度至显存（GPU）、内存（RAM）和固态硬盘（SSD）中，让家用电脑也能流畅跑大模型。
+            <span style="color:var(--accent-2);font-weight:600;">解决了单显卡显存不足以容纳超大模型参数的痛点，用磁盘和内存异构计算扩展推理上限。</span>
           </div>
         </div>
         
@@ -937,11 +928,23 @@
           <div class="gh-title"><a href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">RinDig/icm-architect</a></div>
           <div class="gh-meta">
             <span class="pill-tag">Python</span>
-            <span class="pill-tag">★ 今日 1,293 stars</span>
+            <span class="pill-tag">★ 1,293 stars today</span>
           </div>
           <div style="font-size:16px;line-height:1.5;">
-            AI Agent 技能增强工具，能将任何业务流程、创意或现有项目文件夹，直接重构转化为 ICM 标准架构的 Agent 工作空间。
-            <span style="color:var(--accent-2);font-weight:600;">便于将复杂的工程或项目结构快速变成可被 AI Agent 直接理解与操作的系统环境。</span>
+            一款专门针对 Agent 架构设计的辅助工具，能够将任何业务流程、思考构想或复杂问题自动设计并重构为规范化的文件夹目录结构（ICM 工作空间）。
+            <span style="color:var(--accent-2);font-weight:600;">为开发 Agent 系统的开发者提供了标准化的工作流治理框架，简化复杂智能体架构的搭建。</span>
+          </div>
+        </div>
+        
+        <div class="gh-card">
+          <div class="gh-title"><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a></div>
+          <div class="gh-meta">
+            <span class="pill-tag">Python</span>
+            <span class="pill-tag">★ 483 stars today</span>
+          </div>
+          <div style="font-size:16px;line-height:1.5;">
+            轻量高效的大模型与扩散模型本地微调及运行客户端，支持 GGUF、MLX 格式以及 DeepSeek、MiniMax 等最新开源大模型的快速训练与推理。
+            <span style="color:var(--accent-2);font-weight:600;">本地 LLM 训练与微调的首选工具，内存占用极低且训练速度显著提升。</span>
           </div>
         </div>
         
@@ -980,8 +983,8 @@
           <span class="pol-tag">01</span>
           <a href="https://paper.people.com.cn/rmrb/pc/content/202612/07/content_30194926.html" target="_blank" rel="noopener">因地制宜推动高质量发展</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">文章总结了立足自身条件、发挥比较优势，因地制宜推动高质量发展的重要方法论。强调各地需根据资源禀赋与产业基础科学谋划，探索差异化特色致富与产业转型路径。</div>
-        <div class="pol-angle">🎯 <strong>考研视角：</strong>【新思想·经济建设 / 马原·矛盾特殊性】考查高质量发展的科学方法论，分析具体问题具体分析在区域协调发展和现代产业体系建设中的运用。</div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">“立足自身条件、发挥比较优势，因地制宜推动高质量发展。”10月16日，习近平总书记在内蒙古乌兰察布考察时强调。 前行的脚步，伴随坚定的足音，更沉淀深邃的思考。 “这些年我多次强调因地制宜的问题。”一年前的中央经济工作会议上，习近平总书记深刻解析做好经济工作的重要方法论。 开局之年，大江南北，气象万千。 云南咖啡、延安苹果、梅州金柚、大同黄花……特色产业千差万别，致富道路殊途同归。 江苏坚守实体经济，宁夏实现文旅“逆袭”，内蒙古追“风”逐“日”，粤港澳发力湾区经济……发展赛道各有千秋，科学方法一脉</div>
+        <div class="pol-angle">🎯 <strong>考研视角：</strong>建议关注文章中的政策表述与高质量发展/中国式现代化等高频考点。</div>
       </div>
       
       <div class="pol-card">
@@ -989,8 +992,8 @@
           <span class="pol-tag">02</span>
           <a href="https://paper.people.com.cn/rmrb/pc/content/202612/07/content_30194927.html" target="_blank" rel="noopener">​以文学之力铸魂 为民族复兴放歌</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">文章聚焦在习近平文化思想指引下，广大文艺工作者坚持与时代同行、与人民同心，推进社会主义文艺繁荣发展与建设社会主义文化强国的实践成效。</div>
-        <div class="pol-angle">🎯 <strong>考研视角：</strong>【新思想·文化建设】考查习近平文化思想的核心要义、文化强国建设路径以及“以人民为中心”的文艺创作导向。</div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">当代中国，江山壮丽，人民豪迈，前程远大。 “推动社会主义文艺繁荣发展、建设社会主义文化强国，广大文艺工作者义不容辞、重任在肩、大有作为。”2021年12月，在中国文联十一大、中国作协十大开幕式上，习近平总书记为广大文艺工作者指明前进方向。 在习近平新时代中国特色社会主义思想特别是习近平文化思想科学指引下，中国作协团结带领广大作家和文学工作者，坚持与时代同行、与人民同心，把文艺创造写到民族复兴的历史上、写在人民奋斗的征程中。 以文弘业、以文培元，以文立心、以文铸魂。新时代文学生机盎然，为文化强国建</div>
+        <div class="pol-angle">🎯 <strong>考研视角：</strong>建议关注文章中的政策表述与高质量发展/中国式现代化等高频考点。</div>
       </div>
       
       <div class="pol-card">
@@ -998,8 +1001,8 @@
           <span class="pol-tag">03</span>
           <a href="https://paper.people.com.cn/rmrb/pc/content/202612/07/content_30194928.html" target="_blank" rel="noopener">人工智能赋能千行百业（开局之年看规划落实进度条）</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">文章展现了我国深化拓展“人工智能+”、推动新质生产力发展的最新进展，推动前沿智能技术与实体经济、民生服务等场景深度融合，助力生产方式深度变革。</div>
-        <div class="pol-angle">🎯 <strong>考研视角：</strong>【新思想·新质生产力】考查创新驱动发展战略、建设现代化产业体系及推动数字经济与实体经济深度融合的实施路径。</div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">习近平总书记强调：“打造开放创新生态，促进人工智能广泛应用，推动产业转型升级、向新发展”“让人工智能赋能千行百业”。 “十五五”规划纲要提出，深化拓展“人工智能+”，赋能经济社会发展和治理能力提升，促进生产方式深层次变革和生产力革命性跃迁。 今年以来，我国人工智能产业规模稳步扩大、应用边界持续拓展、产业内涵不断丰富。国产人工智能产品与科学研究、生产制造、办公协同、民生服务等场景深度融合，构建起多行业、跨领域的智能经济新形态。 我国人工智能发展速度、应用规模全球领先 四川稻城县海子山上，中国科学院</div>
+        <div class="pol-angle">🎯 <strong>考研视角：</strong>建议关注文章中的政策表述与高质量发展/中国式现代化等高频考点。</div>
       </div>
       
       
@@ -1017,19 +1020,46 @@
       <div class="pol-card" data-pol-region="国内">
         <div style="font-size:17px;line-height:1.5;font-weight:700;">
           <span class="pol-tag ">国内</span>
-          <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuNnVnaFhEVVFVQUhNMVEtUUM3OUNLRFd2aldHNXFzRlhHUlRBZko5dzdfQ0ZnLS1iZ2hCM0RaNFJiM3FpM1lGQldzNG4xYjR3VzFlV285Q1hyVFJPUExLZ2wyT1l5UQ?oc=5" target="_blank" rel="noopener">中共中央政治局召开会议 分析研究2027年经济工作</a>
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUHc4MDlJMzM2LThOVXFFWk44R1I4bTdKQnlOTG9WdnhlR1dDVC11MDJJUmVaMTF5aEU5VGt0SWlIM2RsS2xOeGlJNFpSc2c2ZDJ2TGV1T2lwWTExeS1RdE5UTnFXcDJoUjZvaEVOTkdicENTUHNNbUtxWE4zdDA?oc=5" target="_blank" rel="noopener">中共中央召开党外人士座谈会 - 人民日报</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">中共中央政治局召开会议，分析研究2027年经济工作，研究部署党风廉政建设和反腐败工作。</div>
-        <div class="pol-angle">💡 <strong>考研视角：</strong>【新思想·经济建设/党建】考查党中央对经济工作的集中统一领导与深入推进全面从严治党。</div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">中共中央召开党外人士座谈会 人民日报</div>
+        <div class="pol-angle">💡 <strong>考研视角：</strong>时政热点原始素材积累。</div>
       </div>
       
       <div class="pol-card" data-pol-region="国内">
         <div style="font-size:17px;line-height:1.5;font-weight:700;">
           <span class="pol-tag ">国内</span>
-          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUHc4MDlJMzM2LThOVXFFWk44R1I4bTdKQnlOTG9WdnhlR1dDVC11MDJJUmVaMTF5aEU5VGt0SWlIM2RsS2xOeGlJNFpSc2c2ZDJ2TGV1T2lwWTExeS1RdE5UTnFXcDJoUjZvaEVOTkdicENTUHNNbUtxWE4zdDA?oc=5" target="_blank" rel="noopener">中共中央召开党外人士座谈会 - 人民日报</a>
+          <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuNnVnaFhEVVFVQUhNMVEtUUM3OUNLRFd2aldHNXFzRlhHUlRBZko5dzdfQ0ZnLS1iZ2hCM0RaNFJiM3FpM1lGQldzNG4xYjR3VzFlV285Q1hyVFJPUExLZ2wyT1l5UQ?oc=5" target="_blank" rel="noopener">中共中央政治局召开会议 分析研究2027年经济工作 - 东方财富网</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">中共中央召开党外人士座谈会，就经济工作听取各民主党派中央、全国工商联负责人和无党派人士代表的意见和建议。</div>
-        <div class="pol-angle">💡 <strong>考研视角：</strong>【毛中特/新思想·政治建设】考查中国共产党领导的多党合作和政治协商制度及全过程人民民主。</div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">中共中央政治局召开会议 分析研究2027年经济工作 东方财富网</div>
+        <div class="pol-angle">💡 <strong>考研视角：</strong>时政热点原始素材积累。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国内">
+        <div style="font-size:17px;line-height:1.5;font-weight:700;">
+          <span class="pol-tag ">国内</span>
+          <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtWDg4Uk5iV2FVNWRoSlJiQ0RGMGRLOVZVVEROU3BicTd1OEEwQTl1Y2dEQmxhVFBKajZyVl9kVzNDMm9PTnIzV2dFSV9IVXBJa0Qza2ppTEoydmo0bkxkMGR3?oc=5" target="_blank" rel="noopener">财经早知道｜政治局会议定调2027：稳楼市稳股市 - 财新</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">财经早知道｜政治局会议定调2027：稳楼市稳股市 财新</div>
+        <div class="pol-angle">💡 <strong>考研视角：</strong>时政热点原始素材积累。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国际">
+        <div style="font-size:17px;line-height:1.5;font-weight:700;">
+          <span class="pol-tag intl">国际</span>
+          <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWt5M0M5VVFJMm5CSXpSZS1PZEF5OHlieEs5QmlEMHpXOHpTbFFrdmEtZF9WYjJqVGMyY2NuVjJTTThfZFEwRV9WRGVwRFVZWHlnaTRVa1EyRksyZDlvWjg4UGpGUkN2TnBxM3dHQVJreUVBVmZXc3hXS0FYRDlUNy1vYUE?oc=5" target="_blank" rel="noopener">​外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆_中华人民共和国外交部 - 中华人民共和国外交部</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">​外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆_中华人民共和国外交部 中华人民共和国外交部</div>
+        <div class="pol-angle">💡 <strong>考研视角：</strong>时政热点原始素材积累。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国际">
+        <div style="font-size:17px;line-height:1.5;font-weight:700;">
+          <span class="pol-tag intl">国际</span>
+          <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zZ2tQRl92QUZCakc3eHhkMEV4Mmd3X2JpNmJhNDlsaEk3bFVTam01ckRDTW5BSl9NRnQ5UWNUbFlVRHY0MGxRU3YzYW9pQTQ4MHQ0LWd3cTA5NHcx?oc=5" target="_blank" rel="noopener">“习近平外交思想与中国特色大国外交”学术研讨会召开 - 人大新闻网</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">“习近平外交思想与中国特色大国外交”学术研讨会召开 人大新闻网</div>
+        <div class="pol-angle">💡 <strong>考研视角：</strong>时政热点原始素材积累。</div>
       </div>
       
       <div class="pol-card" data-pol-region="国际">
@@ -1037,17 +1067,8 @@
           <span class="pol-tag intl">国际</span>
           <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVN5YWR5S0hiR1lvUlItQi1pVHp1VEZCUTBOT2xIN3lsNGMtVnJFX3doRGtwQkswZk1BT3ZjMFBRRTdUYUx0Q1R0WnNYLXA3NFAtNTl6dUZkLTdEX3l2Z2EyVUoxV3pOTzkxTU15eWIwWDg0aldualg2dnBIbFN4OG9Ibw?oc=5" target="_blank" rel="noopener">中德举行第九轮外交与安全战略对话 - 中华人民共和国外交部</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">中德双方举行第九轮外交与安全战略对话，就双边关系、中欧合作及重大国际和地区热点深入沟通。</div>
-        <div class="pol-angle">💡 <strong>考研视角：</strong>【当代世界经济与政治】考查中国特色大国外交、推动大国关系总体稳定与大国协调合作。</div>
-      </div>
-      
-      <div class="pol-card" data-pol-region="国际">
-        <div style="font-size:17px;line-height:1.5;font-weight:700;">
-          <span class="pol-tag intl">国际</span>
-          <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE93VER3aGRwWmUxTHluVW9GaGJqSjN3cVdfelVTaFc4XzhkQ1pFa05CM1l3YTFEOFBPZnNXOWJaMWNqLUlwcERvRUYwX3piU2xBT0ktcG1Cb1FBWlhpLWZUWA?oc=5" target="_blank" rel="noopener">法国外交部长巴罗将访华 - ThePaper.cn</a>
-        </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">法国外交部长巴罗应邀访问中国，双方将就中法关系发展以及共同关心的全球性议题进行深入交流。</div>
-        <div class="pol-angle">💡 <strong>考研视角：</strong>【当代世界经济与政治】考查中欧全面战略伙伴关系、坚持多边主义与践行全球发展倡议。</div>
+        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">中德举行第九轮外交与安全战略对话 中华人民共和国外交部</div>
+        <div class="pol-angle">💡 <strong>考研视角：</strong>时政热点原始素材积累。</div>
       </div>
       
       
@@ -1070,132 +1091,350 @@
       <div class="vocab-group-title">核心词汇</div>
       <div class="vocab-grid">
         
-        <article class="vocab-card" data-term="apprehension">
+        <article class="vocab-card" data-term="predominantly">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">01</span>
-              <span class="vocab-term">apprehension</span>
-              <span class="vocab-ipa">/ˌæprɪˈhenʃn/</span>
+              <span class="vocab-term">predominantly</span>
+              <span class="vocab-ipa">/prɪˈdɒmɪnəntli/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="apprehension" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="apprehension" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="apprehension" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="predominantly" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="predominantly" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="predominantly" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：apprehensions</div>
-          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 忧虑；理解；逮捕</div>
-            <div><span class="vocab-ctx">文中：n. 忧虑，顾虑（指公众对核能安全的担忧）</span></div>
+            <div><strong>常用：</strong>adv. 主要地；占主导地位地</div>
+            <div><span class="vocab-ctx">文中：在很大程度上、主要地（依赖）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 apprehendere（抓住，引申为心中抓住概念或担忧）<br />
-            <strong>词根词缀：</strong>ad-(去) + prehend(抓住) + -sion(名词后缀)
+            <strong>词源：</strong>源自拉丁语 praedominari（占统治地位）<br />
+            <strong>词根词缀：</strong>pre-(在前) + domin(统治，词根同 dominate) + -ant + -ly
           </div>
         </article>
         
-        <article class="vocab-card" data-term="prevalent">
+        <article class="vocab-card" data-term="mitigate">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">02</span>
-              <span class="vocab-term">prevalent</span>
-              <span class="vocab-ipa">/ˈprevələnt/</span>
+              <span class="vocab-term">mitigate</span>
+              <span class="vocab-ipa">/ˈmɪtɪɡeɪt/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="prevalent" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="prevalent" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="prevalent" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="mitigate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="mitigate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="mitigate" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 流行的一般的，普遍的</div>
-            <div><span class="vocab-ctx">文中：adj. 普遍存在的</span></div>
+            <div><strong>常用：</strong>v. 减轻，缓和</div>
+            <div><span class="vocab-ctx">文中：缓解（效率损失）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 praevalere（占优势，广泛胜过）<br />
-            <strong>词根词缀：</strong>pre-(在…前/超越) + val(强壮/力量) + -ent(形容词后缀)
+            <strong>词源：</strong>源自拉丁语 mitigare（使温和）<br />
+            <strong>词根词缀：</strong>mit(温和，同 mild) + -ig(做) + -ate(动词后缀)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="prominent">
+        <article class="vocab-card" data-term="stringent">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">03</span>
-              <span class="vocab-term">prominent</span>
-              <span class="vocab-ipa">/ˈprɒmɪnənt/</span>
+              <span class="vocab-term">stringent</span>
+              <span class="vocab-ipa">/ˈstrɪndʒənt/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="prominent" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="prominent" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="prominent" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="stringent" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="stringent" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="stringent" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 突出的，显著的，著名的</div>
-            <div><span class="vocab-ctx">文中：adj. 显著的，重要的</span></div>
+            <div><strong>常用：</strong>adj. 严格的，严苛的</div>
+            <div><span class="vocab-ctx">文中：严格的（排放准则）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 prominere（向前突出）<br />
-            <strong>词根词缀：</strong>pro-(向前) + min(突出/伸出) + -ent(形容词后缀)
+            <strong>词源：</strong>源自拉丁语 stringere（拉紧，束紧）<br />
+            <strong>词根词缀：</strong>string(拉紧，同 strict) + -ent(形容词后缀)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="plausible">
+        <article class="vocab-card" data-term="imperative">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">04</span>
-              <span class="vocab-term">plausible</span>
-              <span class="vocab-ipa">/ˈplɔːzəbl/</span>
+              <span class="vocab-term">imperative</span>
+              <span class="vocab-ipa">/ɪmˈperətɪv/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="plausible" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="plausible" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="plausible" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="imperative" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="imperative" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="imperative" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 貌似合理的，可信的</div>
-            <div><span class="vocab-ctx">文中：adj. 可行的，合理的</span></div>
+            <div><strong>常用：</strong>adj. 极重要的；n. 必要之事</div>
+            <div><span class="vocab-ctx">文中：势在必行的要求、当务之急</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 plausibilis（值得掌声赞赏的，引申为可接受的）<br />
-            <strong>词根词缀：</strong>plaus(鼓掌/赞许) + -ible(可…的)
+            <strong>词源：</strong>源自拉丁语 imperare（命令）<br />
+            <strong>词根词缀：</strong>im-(向内) + per(准备/命令) + -ative(后缀)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="expedite">
+        <article class="vocab-card" data-term="obsolete">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">05</span>
-              <span class="vocab-term">expedite</span>
-              <span class="vocab-ipa">/ˈekspədaɪt/</span>
+              <span class="vocab-term">obsolete</span>
+              <span class="vocab-ipa">/ˌɒbsəˈliːt/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="expedite" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="expedite" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="expedite" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="obsolete" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="obsolete" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="obsolete" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 加快，促进</div>
-            <div><span class="vocab-ctx">文中：v. 加速，促进（转型进程）</span></div>
+            <div><strong>常用：</strong>adj. 过时的，淘汰的</div>
+            <div><span class="vocab-ctx">文中：逐渐淘汰陈旧的（机制）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 expedire（解开脚镣，使行动无阻）<br />
-            <strong>词根词缀：</strong>ex-(出) + ped(脚) + -ite(动词后缀)
+            <strong>词源：</strong>源自拉丁语 obsolescere（逐渐磨损消失）<br />
+            <strong>词根词缀：</strong>ob-(远离) + sol(习惯) + -ete(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="viable">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">06</span>
+              <span class="vocab-term">viable</span>
+              <span class="vocab-ipa">/ˈvaɪəbl/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="viable" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="viable" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="viable" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>adj. 可行的，能存续的</div>
+            <div><span class="vocab-ctx">文中：工程与经济上可行的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自法语 vie（生命），拉丁语 vita<br />
+            <strong>词根词缀：</strong>vi(生命，同 vital) + -able(能…的)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="underscore">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">07</span>
+              <span class="vocab-term">underscore</span>
+              <span class="vocab-ipa">/ˌʌndəˈskɔː(r)/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="underscore" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="underscore" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="underscore" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>v. 强调，凸显</div>
+            <div><span class="vocab-ctx">文中：凸显了（协同重要性）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>由 under + score（划线记号）复合演变<br />
+            <strong>词根词缀：</strong>under-(在下方) + score(刻痕/划线)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="disparity">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">08</span>
+              <span class="vocab-term">disparity</span>
+              <span class="vocab-ipa">/dɪˈspærəti/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="disparity" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="disparity" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="disparity" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>n. 差距，不平衡</div>
+            <div><span class="vocab-ctx">文中：峰谷供需落差</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自拉丁语 dispar（不相等的）<br />
+            <strong>词根词缀：</strong>dis-(不) + par(相等，同 equal/pair) + -ity(名词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="trajectory">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">09</span>
+              <span class="vocab-term">trajectory</span>
+              <span class="vocab-ipa">/trəˈdʒektəri/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="trajectory" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="trajectory" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="trajectory" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>n. 轨迹，发展路径</div>
+            <div><span class="vocab-ctx">文中：能源转型演进路径</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自拉丁语 traicere（投掷跨越）<br />
+            <strong>词根词缀：</strong>tra-(跨越，trans-) + ject(投掷) + -ory(名词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="precipitate">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">10</span>
+              <span class="vocab-term">precipitate</span>
+              <span class="vocab-ipa">/prɪˈsɪpɪteɪt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="precipitate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="precipitate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="precipitate" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：precipitated</div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>v. 促成，加速发生；adj. 仓促的</div>
+            <div><span class="vocab-ctx">文中：加速催生了（技术革新）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自拉丁语 praeceps（头朝前坠落）<br />
+            <strong>词根词缀：</strong>pre-(在前) + cipit(头，caput) + -ate(使…)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="proliferate">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">11</span>
+              <span class="vocab-term">proliferate</span>
+              <span class="vocab-ipa">/prəˈlɪfəreɪt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="proliferate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="proliferate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="proliferate" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：proliferating</div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>v. 激增，迅速扩散</div>
+            <div><span class="vocab-ctx">文中：不断涌现扩散的（分布式节点）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自拉丁语 proles（后代）+ ferre（带来）<br />
+            <strong>词根词缀：</strong>prol(后代/增殖) + i + fer(带来) + -ate
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="ambiguous">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">12</span>
+              <span class="vocab-term">ambiguous</span>
+              <span class="vocab-ipa">/æmˈbɪɡjuəs/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="ambiguous" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="ambiguous" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="ambiguous" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>adj. 模棱两可的，不明确的</div>
+            <div><span class="vocab-ctx">文中：界定模糊的（责任边界）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自拉丁语 ambigere（左右摇摆、争论）<br />
+            <strong>词根词缀：</strong>ambi-(两边，两) + ig(驱使，agere) + -uous(…的)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="incentivize">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">13</span>
+              <span class="vocab-term">incentivize</span>
+              <span class="vocab-ipa">/ɪnˈsentɪvaɪz/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="incentivize" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="incentivize" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="incentivize" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>v. 激励，刺激</div>
+            <div><span class="vocab-ctx">文中：激励（投资升级）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>源自拉丁语 incentivum（定调子、激发）<br />
+            <strong>词根词缀：</strong>in-(进入) + cent(唱/调，cantus) + -ive + -ize(使)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="counteract">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">14</span>
+              <span class="vocab-term">counteract</span>
+              <span class="vocab-ipa">/ˌkaʊntərˈækt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="counteract" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="counteract" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="counteract" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><strong>常用：</strong>v. 抵消，中和，对抗</div>
+            <div><span class="vocab-ctx">文中：抵消（波动影响）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <strong>词源：</strong>由拉丁前缀 contra- 与 act 复合<br />
+            <strong>词根词缀：</strong>counter-(反对/对抗) + act(行动/起作用)
           </div>
         </article>
         
         <article class="vocab-card" data-term="scrutiny">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
-              <span class="vocab-num">06</span>
+              <span class="vocab-num">15</span>
               <span class="vocab-term">scrutiny</span>
               <span class="vocab-ipa">/ˈskruːtəni/</span>
             </div>
@@ -1207,364 +1446,134 @@
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 仔细检查，严密审查</div>
-            <div><span class="vocab-ctx">文中：n. 严格审查，仔细检查</span></div>
+            <div><strong>常用：</strong>n. 严格审查，细查</div>
+            <div><span class="vocab-ctx">文中：严密审视与评估</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 scrutari（搜寻垃圾，引申为细致无遗地翻查）<br />
-            <strong>词根词缀：</strong>scrut-(搜查/检查) + -iny(名词后缀)
+            <strong>词源：</strong>源自拉丁语 scrutari（仔细翻找垃圾堆检查）<br />
+            <strong>词根词缀：</strong>scrut(细查) + -iny(名词后缀)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="contingency">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">07</span>
-              <span class="vocab-term">contingency</span>
-              <span class="vocab-ipa">/kənˈtɪndʒənsi/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="contingency" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="contingency" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="contingency" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：contingencies</div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 突发事件，意外事故，偶然性</div>
-            <div><span class="vocab-ctx">文中：n. 突发事件，应急事故（如意外事故）</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 contingere（接触，偶然发生）<br />
-            <strong>词根词缀：</strong>con-(共同) + ting/tang(接触) + -ency(名词后缀)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="vulnerable">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">08</span>
-              <span class="vocab-term">vulnerable</span>
-              <span class="vocab-ipa">/ˈvʌlnərəbl/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="vulnerable" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="vulnerable" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="vulnerable" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 易受伤害的，脆弱的</div>
-            <div><span class="vocab-ctx">文中：adj. 易受（故障）影响的，脆弱的</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 vulnerare（伤害）<br />
-            <strong>词根词缀：</strong>vulner-(伤害) + -able(易…的)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="indispensable">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">09</span>
-              <span class="vocab-term">indispensable</span>
-              <span class="vocab-ipa">/ˌɪndɪˈspensəbl/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="indispensable" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="indispensable" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="indispensable" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 不可或缺的，绝对必要的</div>
-            <div><span class="vocab-ctx">文中：adj. 不可或缺的，必要的</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自中世纪拉丁语 dispensare（分发/豁免），加否前缀表示“不可免除的”<br />
-            <strong>词根词缀：</strong>in-(不) + dis-(分开) + pens(支付/分配) + -able(可…的)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="fluctuate">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">10</span>
-              <span class="vocab-term">fluctuate</span>
-              <span class="vocab-ipa">/ˈflʌktʃueɪt/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="fluctuate" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="fluctuate" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="fluctuate" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：fluctuates</div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 波动，变动，起伏</div>
-            <div><span class="vocab-ctx">文中：v. 波动，起伏（指热负荷需求）</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 fluctuare（像波浪一样流动）<br />
-            <strong>词根词缀：</strong>fluct-(流动/波浪) + -uate(动词后缀)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="intrinsic">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">11</span>
-              <span class="vocab-term">intrinsic</span>
-              <span class="vocab-ipa">/ɪnˈtrɪnzɪk/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="intrinsic" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="intrinsic" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="intrinsic" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 固有的，本质的，內在的</div>
-            <div><span class="vocab-ctx">文中：adj. 内在的，固有的（安全优势）</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 intrinsecus（在内部，内向的）<br />
-            <strong>词根词缀：</strong>intrin-(内部) + secus(沿着/形容词后缀)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="incur">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">12</span>
-              <span class="vocab-term">incur</span>
-              <span class="vocab-ipa">/ɪnˈkɜːr/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="incur" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="incur" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="incur" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：incurred</div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 招致，遭受，承担</div>
-            <div><span class="vocab-ctx">文中：v. 招致，承受（风险或成本）</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 incurrere（奔入，撞上，遭受）<br />
-            <strong>词根词缀：</strong>in-(进入) + cur(跑/发生)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="empirical">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">13</span>
-              <span class="vocab-term">empirical</span>
-              <span class="vocab-ipa">/ɪmˈpɪrɪkl/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="empirical" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="empirical" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="empirical" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 经验主义的，以实证/观察为依据的</div>
-            <div><span class="vocab-ctx">文中：adj. 实证的，基于实验数据的</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自希腊语 empeirikos（凭经验的）<br />
-            <strong>词根词缀：</strong>en-(在…中) + peira(尝试/试验) + -ical(形容词后缀)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="preponderance">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">14</span>
-              <span class="vocab-term">preponderance</span>
-              <span class="vocab-ipa">/prɪˈpɒndərəns/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="preponderance" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="preponderance" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="preponderance" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 优势，多数，主体</div>
-            <div><span class="vocab-ctx">文中：n. 数量或重量上的绝对优势，主体部分</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 praeponderare（重量超过）<br />
-            <strong>词根词缀：</strong>pre-(在…前/超过) + ponder(重量) + -ance(名词后缀)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="discrepancy">
-          <div class="vocab-card-top">
-            <div class="vocab-term-row">
-              <span class="vocab-num">15</span>
-              <span class="vocab-term">discrepancy</span>
-              <span class="vocab-ipa">/dɪsˈkrepənsi/</span>
-            </div>
-            <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="discrepancy" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="discrepancy" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="discrepancy" title="已掌握" type="button">✓</button>
-            </div>
-          </div>
-          
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：discrepancies</div>
-          
-          <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 差异，不一致，偏差</div>
-            <div><span class="vocab-ctx">文中：n. 热学计算与实际的不一致，偏差</span></div>
-          </div>
-          <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 discrepantia（发声不谐和，差异）<br />
-            <strong>词根词缀：</strong>dis-(不同/分离) + crep(发出响声) + -ancy(名词后缀)
-          </div>
-        </article>
-        
-        <article class="vocab-card" data-term="manifest">
+        <article class="vocab-card" data-term="preclude">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">16</span>
-              <span class="vocab-term">manifest</span>
-              <span class="vocab-ipa">/ˈmænɪfest/</span>
+              <span class="vocab-term">preclude</span>
+              <span class="vocab-ipa">/prɪˈkluːd/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="manifest" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="manifest" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="manifest" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="preclude" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="preclude" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="preclude" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：manifested</div>
-          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 显现，表明；adj. 明显的</div>
-            <div><span class="vocab-ctx">文中：v. 显现，体现在（模型中）</span></div>
+            <div><strong>常用：</strong>v. 排除，阻止，妨碍</div>
+            <div><span class="vocab-ctx">文中：并不排除（兼容可能）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 manifestus（手能触碰到的，显而易见的）<br />
-            <strong>词根词缀：</strong>mani-(手) + fest(抓住/触碰)
+            <strong>词源：</strong>源自拉丁语 praecludere（预先关闭阻挡）<br />
+            <strong>词根词缀：</strong>pre-(预先) + clud(关闭，同 close/include) + -e
           </div>
         </article>
         
-        <article class="vocab-card" data-term="augment">
+        <article class="vocab-card" data-term="ubiquitous">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">17</span>
-              <span class="vocab-term">augment</span>
-              <span class="vocab-ipa">/ɔːɡˈment/</span>
+              <span class="vocab-term">ubiquitous</span>
+              <span class="vocab-ipa">/juːˈbɪkwɪtəs/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="augment" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="augment" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="augment" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="ubiquitous" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="ubiquitous" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="ubiquitous" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：augmenting</div>
-          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 增加，提高，扩大</div>
-            <div><span class="vocab-ctx">文中：v. 提高，增强（精度）</span></div>
+            <div><strong>常用：</strong>adj. 无处不在的，普遍存在的</div>
+            <div><span class="vocab-ctx">文中：无处不在的（感知传感）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 augmentare（使生长，增加）<br />
-            <strong>词根词缀：</strong>aug-(增加/生长) + -ment(动词后缀)
+            <strong>词源：</strong>源自拉丁语 ubique（到处，任何地方）<br />
+            <strong>词根词缀：</strong>ubique(处处) + -ous(形容词后缀)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="dismantle">
+        <article class="vocab-card" data-term="tentative">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">18</span>
-              <span class="vocab-term">dismantle</span>
-              <span class="vocab-ipa">/dɪsˈmæntl/</span>
+              <span class="vocab-term">tentative</span>
+              <span class="vocab-ipa">/ˈtentətɪv/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="dismantle" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="dismantle" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="dismantle" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="tentative" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="tentative" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="tentative" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：dismantling</div>
-          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 拆除，拆卸，废除</div>
-            <div><span class="vocab-ctx">文中：v. 拆解，拆除（既有设计）</span></div>
+            <div><strong>常用：</strong>adj. 试探性的，暂定的</div>
+            <div><span class="vocab-ctx">文中：初步试探性的（方案）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自古法语 desmanteler（脱去斗篷，拆卸要塞防护）<br />
-            <strong>词根词缀：</strong>dis-(剥夺/相反) + mantle(覆盖物/斗篷)
+            <strong>词源：</strong>源自拉丁语 tentare（触摸、尝试）<br />
+            <strong>词根词缀：</strong>tent(尝试/伸展) + -ative(倾向…的)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="subvert">
+        <article class="vocab-card" data-term="give rise to">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">19</span>
-              <span class="vocab-term">subvert</span>
-              <span class="vocab-ipa">/səbˈvɜːt/</span>
+              <span class="vocab-term">give rise to</span>
+              <span class="vocab-ipa">/ɡɪv raɪz tuː/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="subvert" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="subvert" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="subvert" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="give rise to" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="give rise to" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="give rise to" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：subverting</div>
+          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：giving rise to</div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>v. 颠覆，推翻，破坏</div>
-            <div><span class="vocab-ctx">文中：v. 颠覆，推翻（既有规章）</span></div>
+            <div><strong>常用：</strong>phr. 引起，导致，催生</div>
+            <div><span class="vocab-ctx">文中：从而催生出（新型调度）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 subvertere（从底部转动，翻倒）<br />
-            <strong>词根词缀：</strong>sub-(在…下面) + vert(转动)
+            <strong>词源：</strong>英语习语：使某事物产生并上升出现<br />
+            <strong>词根词缀：</strong>give(给予) + rise(兴起，同源词 arise) + to
           </div>
         </article>
         
-        <article class="vocab-card" data-term="commensurate">
+        <article class="vocab-card" data-term="in tandem with">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num">20</span>
-              <span class="vocab-term">commensurate</span>
-              <span class="vocab-ipa">/kəˈmenʃərət/</span>
+              <span class="vocab-term">in tandem with</span>
+              <span class="vocab-ipa">/ɪn ˈtændəm wɪð/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="commensurate" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="commensurate" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="commensurate" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="in tandem with" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="in tandem with" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="in tandem with" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>adj. 相称的，相当的，同量的</div>
-            <div><span class="vocab-ctx">文中：adj. （与标准）相称的，符合的</span></div>
+            <div><strong>常用：</strong>phr. 与…协同配合，并行地</div>
+            <div><span class="vocab-ctx">文中：与…协同联动</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>源自拉丁语 commensuratus（用同一标准测量的）<br />
-            <strong>词根词缀：</strong>com-(共同) + mensur(测量) + -ate(形容词后缀)
+            <strong>词源：</strong>拉丁语 tandem（终于/纵列），原指双马纵列马车<br />
+            <strong>词根词缀：</strong>in + tandem(纵列协同) + with
           </div>
         </article>
         
@@ -1573,247 +1582,247 @@
       <div class="vocab-group-title energy">能源动力专业词汇</div>
       <div class="vocab-grid">
         
-        <article class="vocab-card" data-term="Small Modular Reactor">
+        <article class="vocab-card" data-term="thermodynamic efficiency">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">01</span>
-              <span class="vocab-term">Small Modular Reactor</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/smɔːl ˈmɒdjələr riˈæktər/</span>
+              <span class="vocab-term">thermodynamic efficiency</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˌθɜːməʊdaɪˈnæmɪk ɪˈfɪʃənsi/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="Small Modular Reactor" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="Small Modular Reactor" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="Small Modular Reactor" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="thermodynamic efficiency" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="thermodynamic efficiency" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="thermodynamic efficiency" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：Small Modular Reactors</div>
-          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 小型模块化反应堆</div>
-            <div><span class="vocab-ctx">文中：n. 小型模块化反应堆（SMR，具备高安全性与工厂预制特性的新型核反应堆）</span></div>
+            <div><strong>常用：</strong>n. 热力学效率</div>
+            <div><span class="vocab-ctx">文中：循环热力学效率</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>组合专业词汇：small(小型的) + module(模块) + reactor(反应堆)<br />
-            <strong>词根词缀：</strong>small + module(模块) + re-(再次) + act(行动) + -or(名词后缀，反应器)
+            <strong>词源：</strong>希腊语 therme(热) + dynamis(动力) 组合<br />
+            <strong>词根词缀：</strong>thermo-(热) + dynam(力) + -ic；ef-(出) + fic(做) + -ency
           </div>
         </article>
         
-        <article class="vocab-card" data-term="passive safety system">
+        <article class="vocab-card" data-term="cogeneration">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">02</span>
-              <span class="vocab-term">passive safety system</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈpæsɪv ˈseɪfti ˈsɪstəm/</span>
+              <span class="vocab-term">cogeneration</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˌkəʊdʒenəˈreɪʃn/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="passive safety system" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="passive safety system" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="passive safety system" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="cogeneration" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="cogeneration" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="cogeneration" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
-          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：passive safety systems</div>
-          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 非能动安全系统</div>
-            <div><span class="vocab-ctx">文中：n. 非能动安全系统（利用重力、自然对流等自然规律而非外加电源驱动的安全系统）</span></div>
+            <div><strong>常用：</strong>n. 热电联产</div>
+            <div><span class="vocab-ctx">文中：热电联产工艺</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>核电工程专业术语<br />
-            <strong>词根词缀：</strong>pass-(承受/被动) + -ive + safety + system
+            <strong>词源：</strong>拉丁前缀 co- 与 generation 合成的现代能源术语<br />
+            <strong>词根词缀：</strong>co-(共同) + gener(产生) + -ation(名词后缀)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="containment vessel">
+        <article class="vocab-card" data-term="waste heat recovery">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">03</span>
-              <span class="vocab-term">containment vessel</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/kənˈteɪnmənt ˈvesl/</span>
+              <span class="vocab-term">waste heat recovery</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/weɪst hiːt rɪˈkʌvəri/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="containment vessel" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="containment vessel" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="containment vessel" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="waste heat recovery" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="waste heat recovery" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="waste heat recovery" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 安全壳，密封容器</div>
-            <div><span class="vocab-ctx">文中：n. 反应堆安全壳（防止放射性物质外泄的屏障）</span></div>
+            <div><strong>常用：</strong>n. 余热回收</div>
+            <div><span class="vocab-ctx">文中：工业余热回收</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>核工程结构术语<br />
-            <strong>词根词缀：</strong>con-(共同) + tain(容纳) + -ment(名词后缀) + vessel(容器)
+            <strong>词源：</strong>工程能量梯级利用核心概念<br />
+            <strong>词根词缀：</strong>re-(重新) + cover(覆盖/取回) + -y
           </div>
         </article>
         
-        <article class="vocab-card" data-term="reactor core">
+        <article class="vocab-card" data-term="combined-cycle gas turbine">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">04</span>
-              <span class="vocab-term">reactor core</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/riˈæktər kɔːr/</span>
+              <span class="vocab-term">combined-cycle gas turbine</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/kəmˈbaɪnd ˈsaɪkl ɡæs ˈtɜːbaɪn/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="reactor core" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="reactor core" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="reactor core" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="combined-cycle gas turbine" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="combined-cycle gas turbine" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="combined-cycle gas turbine" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
+          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：combined-cycle gas turbines</div>
+          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 反应堆堆芯</div>
-            <div><span class="vocab-ctx">文中：n. 反应堆堆芯（发生核裂变并释放热能的核心区域）</span></div>
+            <div><strong>常用：</strong>n. 燃气-蒸汽联合循环机组</div>
+            <div><span class="vocab-ctx">文中：联合循环燃气轮机</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>核反应堆工程基本术语<br />
-            <strong>词根词缀：</strong>reactor(反应堆) + core(核心)
+            <strong>词源：</strong>turbine 源自拉丁语 turbo（旋转的陀螺/涡流）<br />
+            <strong>词根词缀：</strong>com-(共同) + bin(二) + -ed；turb(旋转) + -ine
           </div>
         </article>
         
-        <article class="vocab-card" data-term="thermal-hydraulics">
+        <article class="vocab-card" data-term="intermittency">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">05</span>
-              <span class="vocab-term">thermal-hydraulics</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/ˌθɜːrml haɪˈdrɔːlɪks/</span>
+              <span class="vocab-term">intermittency</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˌɪntəˈmɪtənsi/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="thermal-hydraulics" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="thermal-hydraulics" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="thermal-hydraulics" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="intermittency" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="intermittency" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="intermittency" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 热工水力学</div>
-            <div><span class="vocab-ctx">文中：n. 堆芯热工水力学（研究堆芯热量传递与冷却剂流动特性的学科）</span></div>
+            <div><strong>常用：</strong>n. 间歇性，波动性</div>
+            <div><span class="vocab-ctx">文中：新能源发电的间歇性</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>热力学与水力学交叉学科词汇<br />
-            <strong>词根词缀：</strong>therm-(热) + -al + hydr-(水) + aul-(管) + -ics(学科后缀)
+            <strong>词源：</strong>源自拉丁语 intermittere（中间暂停）<br />
+            <strong>词根词缀：</strong>inter-(在…之间) + mitt(送/放) + -ency(状态名词)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="critical heat flux">
+        <article class="vocab-card" data-term="grid dispatch">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">06</span>
-              <span class="vocab-term">critical heat flux</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈkrɪtɪkl hiːt flʌks/</span>
+              <span class="vocab-term">grid dispatch</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ɡrɪd dɪˈspætʃ/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="critical heat flux" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="critical heat flux" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="critical heat flux" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="grid dispatch" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="grid dispatch" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="grid dispatch" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 临界热流密度</div>
-            <div><span class="vocab-ctx">文中：n. 临界热流密度（CHF，引起传热恶化与沸腾临界的极限热通量）</span></div>
+            <div><strong>常用：</strong>n. 电网调度</div>
+            <div><span class="vocab-ctx">文中：智能电网调度</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>热工水力学核心概念<br />
-            <strong>词根词缀：</strong>critical(临界的) + heat(热) + flux(流动/通量)
+            <strong>词源：</strong>dispatch 源自意大利语 dispacciare（解除阻碍、快速派遣）<br />
+            <strong>词根词缀：</strong>dis-(去除) + patch(障碍/派遣)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="coolant flow">
+        <article class="vocab-card" data-term="energy storage">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">07</span>
-              <span class="vocab-term">coolant flow</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈkuːlənt fləʊ/</span>
+              <span class="vocab-term">energy storage</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈenədʒi ˈstɔːrɪdʒ/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="coolant flow" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="coolant flow" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="coolant flow" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="energy storage" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="energy storage" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="energy storage" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 冷却剂流量，冷却剂流动</div>
-            <div><span class="vocab-ctx">文中：n. 冷却剂流动/流量</span></div>
+            <div><strong>常用：</strong>n. 储能（技术/系统）</div>
+            <div><span class="vocab-ctx">文中：规模化储能</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>流体力学与热工工程词汇<br />
-            <strong>词根词缀：</strong>cool(冷却) + -ant(剂) + flow(流动)
+            <strong>词源：</strong>energy 源自希腊语 energeia（活动力）；store 源自古法语 estorer<br />
+            <strong>词根词缀：</strong>en-(在内) + erg(工作，同 work) + -y；stor(存) + -age
           </div>
         </article>
         
-        <article class="vocab-card" data-term="natural circulation">
+        <article class="vocab-card" data-term="carbon capture">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">08</span>
-              <span class="vocab-term">natural circulation</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈnætʃrəl ˌsɜːkjəˈleɪʃn/</span>
+              <span class="vocab-term">carbon capture</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈkɑːbən ˈkæptʃə(r)/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="natural circulation" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="natural circulation" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="natural circulation" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="carbon capture" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="carbon capture" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="carbon capture" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 自然循环</div>
-            <div><span class="vocab-ctx">文中：n. 自然循环（无需泵驱动，依靠流体密度差驱动的对流循环）</span></div>
+            <div><strong>常用：</strong>n. 碳捕集</div>
+            <div><span class="vocab-ctx">文中：碳捕集（与封存）</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>热工水力学传热机制词汇<br />
-            <strong>词根词缀：</strong>nat-(出生/自然) + -ural + circul-(圆/环) + -ation(名词后缀)
+            <strong>词源：</strong>carbon 源自拉丁语 carbo（木炭）；capture 源自 capere（抓取）<br />
+            <strong>词根词缀：</strong>capt(抓取，同 accept/concept) + -ure(行为结果)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="decay heat">
+        <article class="vocab-card" data-term="heat exchanger">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">09</span>
-              <span class="vocab-term">decay heat</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/dɪˈkeɪ hiːt/</span>
+              <span class="vocab-term">heat exchanger</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/hiːt ɪksˈtʃeɪndʒə(r)/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="decay heat" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="decay heat" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="decay heat" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="heat exchanger" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="heat exchanger" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="heat exchanger" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
+          <div style="font-size:13.5px;color:var(--text-muted);">文中词形：heat exchangers</div>
+          
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 衰变热</div>
-            <div><span class="vocab-ctx">文中：n. 反应堆停堆后裂变产物放射性衰变产生的热量</span></div>
+            <div><strong>常用：</strong>n. 换热器，热交换器</div>
+            <div><span class="vocab-ctx">文中：高效换热器</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>核物理与堆芯热工术语<br />
-            <strong>词根词缀：</strong>de-(向下) + cay(落下) + heat(热)
+            <strong>词源：</strong>exchange 源自拉丁语 excambiare（交换）<br />
+            <strong>词根词缀：</strong>ex-(出) + chang(改变/交换) + -er(物/器)
           </div>
         </article>
         
-        <article class="vocab-card" data-term="neutron flux">
+        <article class="vocab-card" data-term="decarbonization">
           <div class="vocab-card-top">
             <div class="vocab-term-row">
               <span class="vocab-num" style="background:var(--accent-2);">10</span>
-              <span class="vocab-term">neutron flux</span>
-              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈnjuːtrɒn flʌks/</span>
+              <span class="vocab-term">decarbonization</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/diːˌkɑːbənaɪˈzeɪʃn/</span>
             </div>
             <div class="vocab-actions">
-              <button class="icon-btn speak-btn" data-speak="neutron flux" title="发音" type="button">🔊</button>
-              <button class="icon-btn star-btn" data-star="neutron flux" title="收藏" type="button">☆</button>
-              <button class="icon-btn master-btn" data-master="neutron flux" title="已掌握" type="button">✓</button>
+              <button class="icon-btn speak-btn" data-speak="decarbonization" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="decarbonization" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="decarbonization" title="已掌握" type="button">✓</button>
             </div>
           </div>
           
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>n. 中子通量</div>
-            <div><span class="vocab-ctx">文中：n. 中子通量密度（单位时间内通过单位面积的中子数）</span></div>
+            <div><strong>常用：</strong>n. 脱碳，低碳转型</div>
+            <div><span class="vocab-ctx">文中：深度脱碳进程</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>核物理学专业术语<br />
-            <strong>词根词缀：</strong>neutr-(中性的) + -on(粒子后缀) + flux(通量)
+            <strong>词源：</strong>由去前缀 de- 与 carbonize 构成的现代气候能源词汇<br />
+            <strong>词根词缀：</strong>de-(去除) + carbon(碳) + -iz(使…化) + -ation
           </div>
         </article>
         
@@ -1828,11 +1837,11 @@
           </div>
         </div>
         <div id="passage-en-box" class="passage-en">
-          <p class="passage-line">1. Although safety <strong class="vocab-hit" data-word="apprehensions" tabindex="0" role="button"><em style="font-style:italic;">apprehensions</em></strong> regarding nuclear power remain <strong class="vocab-hit" data-word="prevalent" tabindex="0" role="button"><em style="font-style:italic;">prevalent</em></strong>, the adoption of <strong class="vocab-hit" data-word="Small Modular Reactors" tabindex="0" role="button"><em style="font-style:italic;">Small Modular Reactors</em></strong> equipped with <strong class="vocab-hit" data-word="passive safety systems" tabindex="0" role="button"><em style="font-style:italic;">passive safety systems</em></strong> offers a <strong class="vocab-hit" data-word="prominent" tabindex="0" role="button"><em style="font-style:italic;">prominent</em></strong> and <strong class="vocab-hit" data-word="plausible" tabindex="0" role="button"><em style="font-style:italic;">plausible</em></strong> pathway to <strong class="vocab-hit" data-word="expedite" tabindex="0" role="button"><em style="font-style:italic;">expedite</em></strong> the transition toward clean energy.</p><p class="passage-line">2. Engineers subjected the <strong class="vocab-hit" data-word="containment vessel" tabindex="0" role="button"><em style="font-style:italic;">containment vessel</em></strong> and <strong class="vocab-hit" data-word="reactor core" tabindex="0" role="button"><em style="font-style:italic;">reactor core</em></strong> to rigorous <strong class="vocab-hit" data-word="scrutiny" tabindex="0" role="button"><em style="font-style:italic;">scrutiny</em></strong> to ensure that potential <strong class="vocab-hit" data-word="contingencies" tabindex="0" role="button"><em style="font-style:italic;">contingencies</em></strong>, such as unexpected loss of coolant, would not leave the plant <strong class="vocab-hit" data-word="vulnerable" tabindex="0" role="button"><em style="font-style:italic;">vulnerable</em></strong> to catastrophic failure.</p><p class="passage-line">3. In core <strong class="vocab-hit" data-word="thermal-hydraulics" tabindex="0" role="button"><em style="font-style:italic;">thermal-hydraulics</em></strong>, precisely predicting the <strong class="vocab-hit" data-word="critical heat flux" tabindex="0" role="button"><em style="font-style:italic;">critical heat flux</em></strong> under varying <strong class="vocab-hit" data-word="coolant flow" tabindex="0" role="button"><em style="font-style:italic;">coolant flow</em></strong> conditions is <strong class="vocab-hit" data-word="indispensable" tabindex="0" role="button"><em style="font-style:italic;">indispensable</em></strong> for preventing local overheating, even when thermal demand <strong class="vocab-hit" data-word="fluctuates" tabindex="0" role="button"><em style="font-style:italic;">fluctuates</em></strong>.</p><p class="passage-line">4. Relying on <strong class="vocab-hit" data-word="natural circulation" tabindex="0" role="button"><em style="font-style:italic;">natural circulation</em></strong> to remove <strong class="vocab-hit" data-word="decay heat" tabindex="0" role="button"><em style="font-style:italic;">decay heat</em></strong> provides an <strong class="vocab-hit" data-word="intrinsic" tabindex="0" role="button"><em style="font-style:italic;">intrinsic</em></strong> advantage over active cooling mechanisms, thereby avoiding the substantial risks <strong class="vocab-hit" data-word="incurred" tabindex="0" role="button"><em style="font-style:italic;">incurred</em></strong> during power outages.</p><p class="passage-line">5. Recent <strong class="vocab-hit" data-word="empirical" tabindex="0" role="button"><em style="font-style:italic;">empirical</em></strong> research reveals a <strong class="vocab-hit" data-word="preponderance" tabindex="0" role="button"><em style="font-style:italic;">preponderance</em></strong> of data showing how local variations in <strong class="vocab-hit" data-word="neutron flux" tabindex="0" role="button"><em style="font-style:italic;">neutron flux</em></strong> can create minor thermal <strong class="vocab-hit" data-word="discrepancies" tabindex="0" role="button"><em style="font-style:italic;">discrepancies</em></strong>, which, if <strong class="vocab-hit" data-word="manifested" tabindex="0" role="button"><em style="font-style:italic;">manifested</em></strong> in operational models, can be rectified by <strong class="vocab-hit" data-word="augmenting" tabindex="0" role="button"><em style="font-style:italic;">augmenting</em></strong> sensor accuracy rather than completely <strong class="vocab-hit" data-word="dismantling" tabindex="0" role="button"><em style="font-style:italic;">dismantling</em></strong> legacy designs or <strong class="vocab-hit" data-word="subverting" tabindex="0" role="button"><em style="font-style:italic;">subverting</em></strong> existing regulations, ensuring performance remains <strong class="vocab-hit" data-word="commensurate" tabindex="0" role="button"><em style="font-style:italic;">commensurate</em></strong> with modern standards.</p>
+          <p class="passage-line">1. Although <strong class="vocab-hit" data-word="combined-cycle gas turbines" tabindex="0" role="button"><em style="font-style:italic;">combined-cycle gas turbines</em></strong> equipped with advanced <strong class="vocab-hit" data-word="heat exchangers" tabindex="0" role="button"><em style="font-style:italic;">heat exchangers</em></strong> have long delivered superior <strong class="vocab-hit" data-word="thermodynamic efficiency" tabindex="0" role="button"><em style="font-style:italic;">thermodynamic efficiency</em></strong>, the <strong class="vocab-hit" data-word="stringent" tabindex="0" role="button"><em style="font-style:italic;">stringent</em></strong> mandate for industrial <strong class="vocab-hit" data-word="decarbonization" tabindex="0" role="button"><em style="font-style:italic;">decarbonization</em></strong> has <strong class="vocab-hit" data-word="precipitated" tabindex="0" role="button"><em style="font-style:italic;">precipitated</em></strong> a fundamental shift in the global energy <strong class="vocab-hit" data-word="trajectory" tabindex="0" role="button"><em style="font-style:italic;">trajectory</em></strong>, where <strong class="vocab-hit" data-word="cogeneration" tabindex="0" role="button"><em style="font-style:italic;">cogeneration</em></strong> and <strong class="vocab-hit" data-word="waste heat recovery" tabindex="0" role="button"><em style="font-style:italic;">waste heat recovery</em></strong> operate <strong class="vocab-hit" data-word="in tandem with" tabindex="0" role="button"><em style="font-style:italic;">in tandem with</em></strong> <strong class="vocab-hit" data-word="carbon capture" tabindex="0" role="button"><em style="font-style:italic;">carbon capture</em></strong> to <strong class="vocab-hit" data-word="mitigate" tabindex="0" role="button"><em style="font-style:italic;">mitigate</em></strong> energy losses.</p><p class="passage-line">2. Far from rendering conventional thermal plants <strong class="vocab-hit" data-word="obsolete" tabindex="0" role="button"><em style="font-style:italic;">obsolete</em></strong>, this transition <strong class="vocab-hit" data-word="underscores" tabindex="0" role="button"><em style="font-style:italic;">underscores</em></strong> an engineering <strong class="vocab-hit" data-word="imperative" tabindex="0" role="button"><em style="font-style:italic;">imperative</em></strong> that systems <strong class="vocab-hit" data-word="predominantly" tabindex="0" role="button"><em style="font-style:italic;">predominantly</em></strong> reliant on fossil fuels remain <strong class="vocab-hit" data-word="viable" tabindex="0" role="button"><em style="font-style:italic;">viable</em></strong> only when subjected to rigorous technical <strong class="vocab-hit" data-word="scrutiny" tabindex="0" role="button"><em style="font-style:italic;">scrutiny</em></strong> rather than <strong class="vocab-hit" data-word="ambiguous" tabindex="0" role="button"><em style="font-style:italic;">ambiguous</em></strong> policy targets.</p><p class="passage-line">3. Meanwhile, as <strong class="vocab-hit" data-word="proliferating" tabindex="0" role="button"><em style="font-style:italic;">proliferating</em></strong> renewable arrays intensify the <strong class="vocab-hit" data-word="disparity" tabindex="0" role="button"><em style="font-style:italic;">disparity</em></strong> between peak generation and consumption, <strong class="vocab-hit" data-word="ubiquitous" tabindex="0" role="button"><em style="font-style:italic;">ubiquitous</em></strong> sensors and large-scale <strong class="vocab-hit" data-word="energy storage" tabindex="0" role="button"><em style="font-style:italic;">energy storage</em></strong> must <strong class="vocab-hit" data-word="counteract" tabindex="0" role="button"><em style="font-style:italic;">counteract</em></strong> inherent <strong class="vocab-hit" data-word="intermittency" tabindex="0" role="button"><em style="font-style:italic;">intermittency</em></strong>, thereby <strong class="vocab-hit" data-word="giving rise to" tabindex="0" role="button"><em style="font-style:italic;">giving rise to</em></strong> resilient <strong class="vocab-hit" data-word="grid dispatch" tabindex="0" role="button"><em style="font-style:italic;">grid dispatch</em></strong> frameworks that <strong class="vocab-hit" data-word="incentivize" tabindex="0" role="button"><em style="font-style:italic;">incentivize</em></strong> clean investment.</p><p class="passage-line">4. Even a <strong class="vocab-hit" data-word="tentative" tabindex="0" role="button"><em style="font-style:italic;">tentative</em></strong> deployment of such integrated architectures does not <strong class="vocab-hit" data-word="preclude" tabindex="0" role="button"><em style="font-style:italic;">preclude</em></strong> future breakthroughs in zero-carbon power engineering.</p>
         </div>
         <div id="passage-zh-box" class="passage-zh">
           <strong>参考译文：</strong>
-          <p class="passage-line">1. 尽管对核能的安全顾虑依然普遍存在，但采用配备非能动安全系统的小型模块化反应堆提供了一条显著且可行的途径，以加速向清洁能源的转型。</p><p class="passage-line">2. 工程师们对安全壳和反应堆堆芯进行了严格审查，以确保如意外冷却剂丧失等潜在突发事件不会使核电站易受灾难性故障的影响。</p><p class="passage-line">3. 在堆芯热工水力学中，即便热负荷需求发生波动，在变冷却剂流量条件下精准预测临界热流密度对于防止局部过热也是不可或缺的。</p><p class="passage-line">4. 依靠自然循环来带走衰变热相比主动冷却机制具有固有优势，从而避免了全厂断电期间招致的重大风险。</p><p class="passage-line">5. 近期的实证研究揭示了大量数据，表明中子通量的局部变化可能会造成微小的热不一致现象；如果这些现象在运行模型中显现出来，可以通过提高传感器精度来加以纠正，而非彻底拆除传统设计或颠覆现行法规，从而确保其性能与现代标准保持相称。</p>
+          <p class="passage-line">1. 尽管配备先进<strong class="vocab-hit" data-word="换热器" tabindex="0" role="button"><em style="font-style:italic;">换热器</em></strong>的<strong class="vocab-hit" data-word="联合循环燃气轮机" tabindex="0" role="button"><em style="font-style:italic;">联合循环燃气轮机</em></strong>长期以来一直提供卓越的<strong class="vocab-hit" data-word="热力学效率" tabindex="0" role="button"><em style="font-style:italic;">热力学效率</em></strong>，但工业<strong class="vocab-hit" data-word="脱碳" tabindex="0" role="button"><em style="font-style:italic;">脱碳</em></strong>的<strong class="vocab-hit" data-word="严苛" tabindex="0" role="button"><em style="font-style:italic;">严苛</em></strong>要求已经<strong class="vocab-hit" data-word="加速催生" tabindex="0" role="button"><em style="font-style:italic;">加速催生</em></strong>了全球能源<strong class="vocab-hit" data-word="转型路径" tabindex="0" role="button"><em style="font-style:italic;">转型路径</em></strong>的根本性转变，在此过程中，<strong class="vocab-hit" data-word="热电联产" tabindex="0" role="button"><em style="font-style:italic;">热电联产</em></strong>和<strong class="vocab-hit" data-word="余热回收" tabindex="0" role="button"><em style="font-style:italic;">余热回收</em></strong>与<strong class="vocab-hit" data-word="碳捕集" tabindex="0" role="button"><em style="font-style:italic;">碳捕集</em></strong>协同运行，以<strong class="vocab-hit" data-word="缓解" tabindex="0" role="button"><em style="font-style:italic;">缓解</em></strong>能量损失。</p><p class="passage-line">2. 这一转型远未使传统热力电厂走向<strong class="vocab-hit" data-word="淘汰" tabindex="0" role="button"><em style="font-style:italic;">淘汰</em></strong>，反而<strong class="vocab-hit" data-word="凸显" tabindex="0" role="button"><em style="font-style:italic;">凸显</em></strong>了一项工程<strong class="vocab-hit" data-word="要务" tabindex="0" role="button"><em style="font-style:italic;">要务</em></strong>：那些<strong class="vocab-hit" data-word="主要" tabindex="0" role="button"><em style="font-style:italic;">主要</em></strong>依赖化石燃料的系统，唯有在经受严格技术<strong class="vocab-hit" data-word="审视" tabindex="0" role="button"><em style="font-style:italic;">审视</em></strong>而非<strong class="vocab-hit" data-word="模棱两可的" tabindex="0" role="button"><em style="font-style:italic;">模棱两可的</em></strong>政策目标约束时，方能保持<strong class="vocab-hit" data-word="存续可行性" tabindex="0" role="button"><em style="font-style:italic;">存续可行性</em></strong>。</p><p class="passage-line">3. 与此同时，随着<strong class="vocab-hit" data-word="不断激增的" tabindex="0" role="button"><em style="font-style:italic;">不断激增的</em></strong>可再生能源阵列加剧了发电峰值与消费端之间的<strong class="vocab-hit" data-word="落差" tabindex="0" role="button"><em style="font-style:italic;">落差</em></strong>，<strong class="vocab-hit" data-word="无处不在的" tabindex="0" role="button"><em style="font-style:italic;">无处不在的</em></strong>传感器和大规模<strong class="vocab-hit" data-word="储能" tabindex="0" role="button"><em style="font-style:italic;">储能</em></strong>必须<strong class="vocab-hit" data-word="抵消" tabindex="0" role="button"><em style="font-style:italic;">抵消</em></strong>其固有的<strong class="vocab-hit" data-word="间歇性" tabindex="0" role="button"><em style="font-style:italic;">间歇性</em></strong>，从而<strong class="vocab-hit" data-word="催生" tabindex="0" role="button"><em style="font-style:italic;">催生</em></strong>能够<strong class="vocab-hit" data-word="激励" tabindex="0" role="button"><em style="font-style:italic;">激励</em></strong>清洁能源投资的韧性<strong class="vocab-hit" data-word="电网调度" tabindex="0" role="button"><em style="font-style:italic;">电网调度</em></strong>体系。</p><p class="passage-line">4. 即便是对这类集成架构的<strong class="vocab-hit" data-word="试探性" tabindex="0" role="button"><em style="font-style:italic;">试探性</em></strong>部署，也并不<strong class="vocab-hit" data-word="排除" tabindex="0" role="button"><em style="font-style:italic;">排除</em></strong>未来零碳动力工程领域的进一步突破。</p>
         </div>
       </div>
     </section>
@@ -1855,7 +1864,7 @@
   <script>
     (function () {
       var DATE_KEY = "2026-12-08";
-      var VOCAB_LIST = [{"term": "apprehension", "used_form": "apprehensions", "phonetic": "/ˌæprɪˈhenʃn/", "common_meaning": "n. 忧虑；理解；逮捕", "context_meaning": "n. 忧虑，顾虑（指公众对核能安全的担忧）", "etymology": "源自拉丁语 apprehendere（抓住，引申为心中抓住概念或担忧）", "morphology": "ad-(去) + prehend(抓住) + -sion(名词后缀)"}, {"term": "prevalent", "used_form": "prevalent", "phonetic": "/ˈprevələnt/", "common_meaning": "adj. 流行的一般的，普遍的", "context_meaning": "adj. 普遍存在的", "etymology": "源自拉丁语 praevalere（占优势，广泛胜过）", "morphology": "pre-(在…前/超越) + val(强壮/力量) + -ent(形容词后缀)"}, {"term": "prominent", "used_form": "prominent", "phonetic": "/ˈprɒmɪnənt/", "common_meaning": "adj. 突出的，显著的，著名的", "context_meaning": "adj. 显著的，重要的", "etymology": "源自拉丁语 prominere（向前突出）", "morphology": "pro-(向前) + min(突出/伸出) + -ent(形容词后缀)"}, {"term": "plausible", "used_form": "plausible", "phonetic": "/ˈplɔːzəbl/", "common_meaning": "adj. 貌似合理的，可信的", "context_meaning": "adj. 可行的，合理的", "etymology": "源自拉丁语 plausibilis（值得掌声赞赏的，引申为可接受的）", "morphology": "plaus(鼓掌/赞许) + -ible(可…的)"}, {"term": "expedite", "used_form": "expedite", "phonetic": "/ˈekspədaɪt/", "common_meaning": "v. 加快，促进", "context_meaning": "v. 加速，促进（转型进程）", "etymology": "源自拉丁语 expedire（解开脚镣，使行动无阻）", "morphology": "ex-(出) + ped(脚) + -ite(动词后缀)"}, {"term": "scrutiny", "used_form": "scrutiny", "phonetic": "/ˈskruːtəni/", "common_meaning": "n. 仔细检查，严密审查", "context_meaning": "n. 严格审查，仔细检查", "etymology": "源自拉丁语 scrutari（搜寻垃圾，引申为细致无遗地翻查）", "morphology": "scrut-(搜查/检查) + -iny(名词后缀)"}, {"term": "contingency", "used_form": "contingencies", "phonetic": "/kənˈtɪndʒənsi/", "common_meaning": "n. 突发事件，意外事故，偶然性", "context_meaning": "n. 突发事件，应急事故（如意外事故）", "etymology": "源自拉丁语 contingere（接触，偶然发生）", "morphology": "con-(共同) + ting/tang(接触) + -ency(名词后缀)"}, {"term": "vulnerable", "used_form": "vulnerable", "phonetic": "/ˈvʌlnərəbl/", "common_meaning": "adj. 易受伤害的，脆弱的", "context_meaning": "adj. 易受（故障）影响的，脆弱的", "etymology": "源自拉丁语 vulnerare（伤害）", "morphology": "vulner-(伤害) + -able(易…的)"}, {"term": "indispensable", "used_form": "indispensable", "phonetic": "/ˌɪndɪˈspensəbl/", "common_meaning": "adj. 不可或缺的，绝对必要的", "context_meaning": "adj. 不可或缺的，必要的", "etymology": "源自中世纪拉丁语 dispensare（分发/豁免），加否前缀表示“不可免除的”", "morphology": "in-(不) + dis-(分开) + pens(支付/分配) + -able(可…的)"}, {"term": "fluctuate", "used_form": "fluctuates", "phonetic": "/ˈflʌktʃueɪt/", "common_meaning": "v. 波动，变动，起伏", "context_meaning": "v. 波动，起伏（指热负荷需求）", "etymology": "源自拉丁语 fluctuare（像波浪一样流动）", "morphology": "fluct-(流动/波浪) + -uate(动词后缀)"}, {"term": "intrinsic", "used_form": "intrinsic", "phonetic": "/ɪnˈtrɪnzɪk/", "common_meaning": "adj. 固有的，本质的，內在的", "context_meaning": "adj. 内在的，固有的（安全优势）", "etymology": "源自拉丁语 intrinsecus（在内部，内向的）", "morphology": "intrin-(内部) + secus(沿着/形容词后缀)"}, {"term": "incur", "used_form": "incurred", "phonetic": "/ɪnˈkɜːr/", "common_meaning": "v. 招致，遭受，承担", "context_meaning": "v. 招致，承受（风险或成本）", "etymology": "源自拉丁语 incurrere（奔入，撞上，遭受）", "morphology": "in-(进入) + cur(跑/发生)"}, {"term": "empirical", "used_form": "empirical", "phonetic": "/ɪmˈpɪrɪkl/", "common_meaning": "adj. 经验主义的，以实证/观察为依据的", "context_meaning": "adj. 实证的，基于实验数据的", "etymology": "源自希腊语 empeirikos（凭经验的）", "morphology": "en-(在…中) + peira(尝试/试验) + -ical(形容词后缀)"}, {"term": "preponderance", "used_form": "preponderance", "phonetic": "/prɪˈpɒndərəns/", "common_meaning": "n. 优势，多数，主体", "context_meaning": "n. 数量或重量上的绝对优势，主体部分", "etymology": "源自拉丁语 praeponderare（重量超过）", "morphology": "pre-(在…前/超过) + ponder(重量) + -ance(名词后缀)"}, {"term": "discrepancy", "used_form": "discrepancies", "phonetic": "/dɪsˈkrepənsi/", "common_meaning": "n. 差异，不一致，偏差", "context_meaning": "n. 热学计算与实际的不一致，偏差", "etymology": "源自拉丁语 discrepantia（发声不谐和，差异）", "morphology": "dis-(不同/分离) + crep(发出响声) + -ancy(名词后缀)"}, {"term": "manifest", "used_form": "manifested", "phonetic": "/ˈmænɪfest/", "common_meaning": "v. 显现，表明；adj. 明显的", "context_meaning": "v. 显现，体现在（模型中）", "etymology": "源自拉丁语 manifestus（手能触碰到的，显而易见的）", "morphology": "mani-(手) + fest(抓住/触碰)"}, {"term": "augment", "used_form": "augmenting", "phonetic": "/ɔːɡˈment/", "common_meaning": "v. 增加，提高，扩大", "context_meaning": "v. 提高，增强（精度）", "etymology": "源自拉丁语 augmentare（使生长，增加）", "morphology": "aug-(增加/生长) + -ment(动词后缀)"}, {"term": "dismantle", "used_form": "dismantling", "phonetic": "/dɪsˈmæntl/", "common_meaning": "v. 拆除，拆卸，废除", "context_meaning": "v. 拆解，拆除（既有设计）", "etymology": "源自古法语 desmanteler（脱去斗篷，拆卸要塞防护）", "morphology": "dis-(剥夺/相反) + mantle(覆盖物/斗篷)"}, {"term": "subvert", "used_form": "subverting", "phonetic": "/səbˈvɜːt/", "common_meaning": "v. 颠覆，推翻，破坏", "context_meaning": "v. 颠覆，推翻（既有规章）", "etymology": "源自拉丁语 subvertere（从底部转动，翻倒）", "morphology": "sub-(在…下面) + vert(转动)"}, {"term": "commensurate", "used_form": "commensurate", "phonetic": "/kəˈmenʃərət/", "common_meaning": "adj. 相称的，相当的，同量的", "context_meaning": "adj. （与标准）相称的，符合的", "etymology": "源自拉丁语 commensuratus（用同一标准测量的）", "morphology": "com-(共同) + mensur(测量) + -ate(形容词后缀)"}, {"term": "Small Modular Reactor", "used_form": "Small Modular Reactors", "phonetic": "/smɔːl ˈmɒdjələr riˈæktər/", "common_meaning": "n. 小型模块化反应堆", "context_meaning": "n. 小型模块化反应堆（SMR，具备高安全性与工厂预制特性的新型核反应堆）", "etymology": "组合专业词汇：small(小型的) + module(模块) + reactor(反应堆)", "morphology": "small + module(模块) + re-(再次) + act(行动) + -or(名词后缀，反应器)"}, {"term": "passive safety system", "used_form": "passive safety systems", "phonetic": "/ˈpæsɪv ˈseɪfti ˈsɪstəm/", "common_meaning": "n. 非能动安全系统", "context_meaning": "n. 非能动安全系统（利用重力、自然对流等自然规律而非外加电源驱动的安全系统）", "etymology": "核电工程专业术语", "morphology": "pass-(承受/被动) + -ive + safety + system"}, {"term": "containment vessel", "used_form": "containment vessel", "phonetic": "/kənˈteɪnmənt ˈvesl/", "common_meaning": "n. 安全壳，密封容器", "context_meaning": "n. 反应堆安全壳（防止放射性物质外泄的屏障）", "etymology": "核工程结构术语", "morphology": "con-(共同) + tain(容纳) + -ment(名词后缀) + vessel(容器)"}, {"term": "reactor core", "used_form": "reactor core", "phonetic": "/riˈæktər kɔːr/", "common_meaning": "n. 反应堆堆芯", "context_meaning": "n. 反应堆堆芯（发生核裂变并释放热能的核心区域）", "etymology": "核反应堆工程基本术语", "morphology": "reactor(反应堆) + core(核心)"}, {"term": "thermal-hydraulics", "used_form": "thermal-hydraulics", "phonetic": "/ˌθɜːrml haɪˈdrɔːlɪks/", "common_meaning": "n. 热工水力学", "context_meaning": "n. 堆芯热工水力学（研究堆芯热量传递与冷却剂流动特性的学科）", "etymology": "热力学与水力学交叉学科词汇", "morphology": "therm-(热) + -al + hydr-(水) + aul-(管) + -ics(学科后缀)"}, {"term": "critical heat flux", "used_form": "critical heat flux", "phonetic": "/ˈkrɪtɪkl hiːt flʌks/", "common_meaning": "n. 临界热流密度", "context_meaning": "n. 临界热流密度（CHF，引起传热恶化与沸腾临界的极限热通量）", "etymology": "热工水力学核心概念", "morphology": "critical(临界的) + heat(热) + flux(流动/通量)"}, {"term": "coolant flow", "used_form": "coolant flow", "phonetic": "/ˈkuːlənt fləʊ/", "common_meaning": "n. 冷却剂流量，冷却剂流动", "context_meaning": "n. 冷却剂流动/流量", "etymology": "流体力学与热工工程词汇", "morphology": "cool(冷却) + -ant(剂) + flow(流动)"}, {"term": "natural circulation", "used_form": "natural circulation", "phonetic": "/ˈnætʃrəl ˌsɜːkjəˈleɪʃn/", "common_meaning": "n. 自然循环", "context_meaning": "n. 自然循环（无需泵驱动，依靠流体密度差驱动的对流循环）", "etymology": "热工水力学传热机制词汇", "morphology": "nat-(出生/自然) + -ural + circul-(圆/环) + -ation(名词后缀)"}, {"term": "decay heat", "used_form": "decay heat", "phonetic": "/dɪˈkeɪ hiːt/", "common_meaning": "n. 衰变热", "context_meaning": "n. 反应堆停堆后裂变产物放射性衰变产生的热量", "etymology": "核物理与堆芯热工术语", "morphology": "de-(向下) + cay(落下) + heat(热)"}, {"term": "neutron flux", "used_form": "neutron flux", "phonetic": "/ˈnjuːtrɒn flʌks/", "common_meaning": "n. 中子通量", "context_meaning": "n. 中子通量密度（单位时间内通过单位面积的中子数）", "etymology": "核物理学专业术语", "morphology": "neutr-(中性的) + -on(粒子后缀) + flux(通量)"}];
+      var VOCAB_LIST = [{"term": "predominantly", "used_form": "predominantly", "phonetic": "/prɪˈdɒmɪnəntli/", "common_meaning": "adv. 主要地；占主导地位地", "context_meaning": "在很大程度上、主要地（依赖）", "etymology": "源自拉丁语 praedominari（占统治地位）", "morphology": "pre-(在前) + domin(统治，词根同 dominate) + -ant + -ly"}, {"term": "mitigate", "used_form": "mitigate", "phonetic": "/ˈmɪtɪɡeɪt/", "common_meaning": "v. 减轻，缓和", "context_meaning": "缓解（效率损失）", "etymology": "源自拉丁语 mitigare（使温和）", "morphology": "mit(温和，同 mild) + -ig(做) + -ate(动词后缀)"}, {"term": "stringent", "used_form": "stringent", "phonetic": "/ˈstrɪndʒənt/", "common_meaning": "adj. 严格的，严苛的", "context_meaning": "严格的（排放准则）", "etymology": "源自拉丁语 stringere（拉紧，束紧）", "morphology": "string(拉紧，同 strict) + -ent(形容词后缀)"}, {"term": "imperative", "used_form": "imperative", "phonetic": "/ɪmˈperətɪv/", "common_meaning": "adj. 极重要的；n. 必要之事", "context_meaning": "势在必行的要求、当务之急", "etymology": "源自拉丁语 imperare（命令）", "morphology": "im-(向内) + per(准备/命令) + -ative(后缀)"}, {"term": "obsolete", "used_form": "obsolete", "phonetic": "/ˌɒbsəˈliːt/", "common_meaning": "adj. 过时的，淘汰的", "context_meaning": "逐渐淘汰陈旧的（机制）", "etymology": "源自拉丁语 obsolescere（逐渐磨损消失）", "morphology": "ob-(远离) + sol(习惯) + -ete(形容词后缀)"}, {"term": "viable", "used_form": "viable", "phonetic": "/ˈvaɪəbl/", "common_meaning": "adj. 可行的，能存续的", "context_meaning": "工程与经济上可行的", "etymology": "源自法语 vie（生命），拉丁语 vita", "morphology": "vi(生命，同 vital) + -able(能…的)"}, {"term": "underscore", "used_form": "underscore", "phonetic": "/ˌʌndəˈskɔː(r)/", "common_meaning": "v. 强调，凸显", "context_meaning": "凸显了（协同重要性）", "etymology": "由 under + score（划线记号）复合演变", "morphology": "under-(在下方) + score(刻痕/划线)"}, {"term": "disparity", "used_form": "disparity", "phonetic": "/dɪˈspærəti/", "common_meaning": "n. 差距，不平衡", "context_meaning": "峰谷供需落差", "etymology": "源自拉丁语 dispar（不相等的）", "morphology": "dis-(不) + par(相等，同 equal/pair) + -ity(名词后缀)"}, {"term": "trajectory", "used_form": "trajectory", "phonetic": "/trəˈdʒektəri/", "common_meaning": "n. 轨迹，发展路径", "context_meaning": "能源转型演进路径", "etymology": "源自拉丁语 traicere（投掷跨越）", "morphology": "tra-(跨越，trans-) + ject(投掷) + -ory(名词后缀)"}, {"term": "precipitate", "used_form": "precipitated", "phonetic": "/prɪˈsɪpɪteɪt/", "common_meaning": "v. 促成，加速发生；adj. 仓促的", "context_meaning": "加速催生了（技术革新）", "etymology": "源自拉丁语 praeceps（头朝前坠落）", "morphology": "pre-(在前) + cipit(头，caput) + -ate(使…)"}, {"term": "proliferate", "used_form": "proliferating", "phonetic": "/prəˈlɪfəreɪt/", "common_meaning": "v. 激增，迅速扩散", "context_meaning": "不断涌现扩散的（分布式节点）", "etymology": "源自拉丁语 proles（后代）+ ferre（带来）", "morphology": "prol(后代/增殖) + i + fer(带来) + -ate"}, {"term": "ambiguous", "used_form": "ambiguous", "phonetic": "/æmˈbɪɡjuəs/", "common_meaning": "adj. 模棱两可的，不明确的", "context_meaning": "界定模糊的（责任边界）", "etymology": "源自拉丁语 ambigere（左右摇摆、争论）", "morphology": "ambi-(两边，两) + ig(驱使，agere) + -uous(…的)"}, {"term": "incentivize", "used_form": "incentivize", "phonetic": "/ɪnˈsentɪvaɪz/", "common_meaning": "v. 激励，刺激", "context_meaning": "激励（投资升级）", "etymology": "源自拉丁语 incentivum（定调子、激发）", "morphology": "in-(进入) + cent(唱/调，cantus) + -ive + -ize(使)"}, {"term": "counteract", "used_form": "counteract", "phonetic": "/ˌkaʊntərˈækt/", "common_meaning": "v. 抵消，中和，对抗", "context_meaning": "抵消（波动影响）", "etymology": "由拉丁前缀 contra- 与 act 复合", "morphology": "counter-(反对/对抗) + act(行动/起作用)"}, {"term": "scrutiny", "used_form": "scrutiny", "phonetic": "/ˈskruːtəni/", "common_meaning": "n. 严格审查，细查", "context_meaning": "严密审视与评估", "etymology": "源自拉丁语 scrutari（仔细翻找垃圾堆检查）", "morphology": "scrut(细查) + -iny(名词后缀)"}, {"term": "preclude", "used_form": "preclude", "phonetic": "/prɪˈkluːd/", "common_meaning": "v. 排除，阻止，妨碍", "context_meaning": "并不排除（兼容可能）", "etymology": "源自拉丁语 praecludere（预先关闭阻挡）", "morphology": "pre-(预先) + clud(关闭，同 close/include) + -e"}, {"term": "ubiquitous", "used_form": "ubiquitous", "phonetic": "/juːˈbɪkwɪtəs/", "common_meaning": "adj. 无处不在的，普遍存在的", "context_meaning": "无处不在的（感知传感）", "etymology": "源自拉丁语 ubique（到处，任何地方）", "morphology": "ubique(处处) + -ous(形容词后缀)"}, {"term": "tentative", "used_form": "tentative", "phonetic": "/ˈtentətɪv/", "common_meaning": "adj. 试探性的，暂定的", "context_meaning": "初步试探性的（方案）", "etymology": "源自拉丁语 tentare（触摸、尝试）", "morphology": "tent(尝试/伸展) + -ative(倾向…的)"}, {"term": "give rise to", "used_form": "giving rise to", "phonetic": "/ɡɪv raɪz tuː/", "common_meaning": "phr. 引起，导致，催生", "context_meaning": "从而催生出（新型调度）", "etymology": "英语习语：使某事物产生并上升出现", "morphology": "give(给予) + rise(兴起，同源词 arise) + to"}, {"term": "in tandem with", "used_form": "in tandem with", "phonetic": "/ɪn ˈtændəm wɪð/", "common_meaning": "phr. 与…协同配合，并行地", "context_meaning": "与…协同联动", "etymology": "拉丁语 tandem（终于/纵列），原指双马纵列马车", "morphology": "in + tandem(纵列协同) + with"}, {"term": "thermodynamic efficiency", "used_form": "thermodynamic efficiency", "phonetic": "/ˌθɜːməʊdaɪˈnæmɪk ɪˈfɪʃənsi/", "common_meaning": "n. 热力学效率", "context_meaning": "循环热力学效率", "etymology": "希腊语 therme(热) + dynamis(动力) 组合", "morphology": "thermo-(热) + dynam(力) + -ic；ef-(出) + fic(做) + -ency"}, {"term": "cogeneration", "used_form": "cogeneration", "phonetic": "/ˌkəʊdʒenəˈreɪʃn/", "common_meaning": "n. 热电联产", "context_meaning": "热电联产工艺", "etymology": "拉丁前缀 co- 与 generation 合成的现代能源术语", "morphology": "co-(共同) + gener(产生) + -ation(名词后缀)"}, {"term": "waste heat recovery", "used_form": "waste heat recovery", "phonetic": "/weɪst hiːt rɪˈkʌvəri/", "common_meaning": "n. 余热回收", "context_meaning": "工业余热回收", "etymology": "工程能量梯级利用核心概念", "morphology": "re-(重新) + cover(覆盖/取回) + -y"}, {"term": "combined-cycle gas turbine", "used_form": "combined-cycle gas turbines", "phonetic": "/kəmˈbaɪnd ˈsaɪkl ɡæs ˈtɜːbaɪn/", "common_meaning": "n. 燃气-蒸汽联合循环机组", "context_meaning": "联合循环燃气轮机", "etymology": "turbine 源自拉丁语 turbo（旋转的陀螺/涡流）", "morphology": "com-(共同) + bin(二) + -ed；turb(旋转) + -ine"}, {"term": "intermittency", "used_form": "intermittency", "phonetic": "/ˌɪntəˈmɪtənsi/", "common_meaning": "n. 间歇性，波动性", "context_meaning": "新能源发电的间歇性", "etymology": "源自拉丁语 intermittere（中间暂停）", "morphology": "inter-(在…之间) + mitt(送/放) + -ency(状态名词)"}, {"term": "grid dispatch", "used_form": "grid dispatch", "phonetic": "/ɡrɪd dɪˈspætʃ/", "common_meaning": "n. 电网调度", "context_meaning": "智能电网调度", "etymology": "dispatch 源自意大利语 dispacciare（解除阻碍、快速派遣）", "morphology": "dis-(去除) + patch(障碍/派遣)"}, {"term": "energy storage", "used_form": "energy storage", "phonetic": "/ˈenədʒi ˈstɔːrɪdʒ/", "common_meaning": "n. 储能（技术/系统）", "context_meaning": "规模化储能", "etymology": "energy 源自希腊语 energeia（活动力）；store 源自古法语 estorer", "morphology": "en-(在内) + erg(工作，同 work) + -y；stor(存) + -age"}, {"term": "carbon capture", "used_form": "carbon capture", "phonetic": "/ˈkɑːbən ˈkæptʃə(r)/", "common_meaning": "n. 碳捕集", "context_meaning": "碳捕集（与封存）", "etymology": "carbon 源自拉丁语 carbo（木炭）；capture 源自 capere（抓取）", "morphology": "capt(抓取，同 accept/concept) + -ure(行为结果)"}, {"term": "heat exchanger", "used_form": "heat exchangers", "phonetic": "/hiːt ɪksˈtʃeɪndʒə(r)/", "common_meaning": "n. 换热器，热交换器", "context_meaning": "高效换热器", "etymology": "exchange 源自拉丁语 excambiare（交换）", "morphology": "ex-(出) + chang(改变/交换) + -er(物/器)"}, {"term": "decarbonization", "used_form": "decarbonization", "phonetic": "/diːˌkɑːbənaɪˈzeɪʃn/", "common_meaning": "n. 脱碳，低碳转型", "context_meaning": "深度脱碳进程", "etymology": "由去前缀 de- 与 carbonize 构成的现代气候能源词汇", "morphology": "de-(去除) + carbon(碳) + -iz(使…化) + -ation"}];
 
       var progressEl = document.getElementById("read-progress");
       window.addEventListener("scroll", function () {

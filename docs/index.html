@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex,nofollow" />
   <title>2026年12月8日 · 每日晨报封面</title>
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
   <script>
     (function () {
       try {
@@ -31,8 +32,10 @@
       --accent-2: #6E563A;
       --accent-2-soft: #ECE2D4;
       --shadow: 0 12px 30px rgba(24, 18, 12, 0.10);
-      --font-body: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
-      --font-display: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
+      --font-serif: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Times New Roman", Times, "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-body: var(--font-sans);
+      --font-display: var(--font-serif);
     }
     button, select, input, textarea { font-family: inherit; line-height: 1.5; }
     html[data-mode="night"] {
@@ -62,7 +65,11 @@
       color: var(--text);
       font-family: var(--font-body);
       font-size: 17px;
+      font-weight: 450;
       line-height: 1.5;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
     a { color: var(--accent); text-decoration: none; }
@@ -114,7 +121,8 @@
       margin: 6px 0 0 0;
       font-family: var(--font-display);
       font-size: 30px;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.015em;
       line-height: 1.5;
     }
     .weather-strip {
@@ -146,7 +154,8 @@
       font-family: var(--font-display);
       font-size: 22.5px;
       line-height: 1.5;
-      font-weight: 700;
+      font-weight: 600;
+      letter-spacing: 0.02em;
       color: var(--text);
       margin: 0;
     }
@@ -268,10 +277,10 @@
               <span style="font-size:18px;font-weight:700;margin-left:10px;">0.1°C ~ 4.2°C</span>
             </div>
             <div style="font-size:14.5px;opacity:0.9;">
-              ☔ 49% &nbsp;·&nbsp; 🌬️ 32.9 km/h &nbsp;·&nbsp; ☀️ UV 2.9
+              ☔ 71% &nbsp;·&nbsp; 🌬️ 32.9 km/h &nbsp;·&nbsp; ☀️ UV 2.9
             </div>
           </div>
-          <div class="weather-advice">💡 气温偏低，注意穿羽绒服或厚外套保暖；降水概率较高(49%)，出门记得带伞；海风较大(33 km/h)，注意防风。</div>
+          <div class="weather-advice">💡 气温偏低，注意穿羽绒服或厚外套保暖；降水概率较高(71%)，出门记得带伞；海风较大(33 km/h)，注意防风。</div>
           
         </div>
       </div>
@@ -320,7 +329,7 @@
     <section class="card preview-pad">
       <div style="font-size:19px;font-weight:800;margin-bottom:10px;">今日导读</div>
       <div class="brief-list">
-        <div><strong>🤖 AI 前沿：</strong>全球大模型竞争进入新阶段：Anthropic与OpenAI遭遇蒸馏封堵反弹与用户留存考验，开发者正向Gemini迁移；同时字节扣子更名为TRAE轻量版，DeepSeek则在国产算力适配与具身智能布局上取得新突破。</div>
+        <div><strong>🤖 AI 前沿：</strong>全球 AI 阵营加速围绕常驻智能体（Resident Agent）与底层算力优化展开竞争。OpenAI 扩大智能体 Dots 覆盖并升级移动端交互，谷歌泄露常驻 Agent 布局，而 DeepSeek 与 MiniMax 等国产大模型也在算力芯片适配与显存优化技术上取得显著进展。</div>
         <div><strong>📐 考研数学：</strong>武忠祥高等数学每日一题</div>
         <div><strong>🗞️ 考研政治：</strong>《人民日报》（2026-12-07）精选与国内外时政</div>
         <div><strong>🇬🇧 考研英语：</strong>核能工程、小型模块化反应堆与堆芯热工水力</div>
