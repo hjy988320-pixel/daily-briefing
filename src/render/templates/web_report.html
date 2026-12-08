@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex,nofollow" />
   <title>{{ date_display }} · 每日专属晨报</title>
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
   <script>
     (function () {
       try {
@@ -35,8 +36,10 @@
       --hero-fg: {{ palette.hero_fg }};
       --hero-accent: {{ palette.hero_accent }};
       --shadow: 0 10px 26px rgba(24, 18, 12, 0.09);
-      --font-body: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
-      --font-display: "Times New Roman", Times, "FangSong", "仿宋", "STFangsong", "华文仿宋", "FangSong_GB2312", "仿宋_GB2312", serif;
+      --font-serif: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Times New Roman", Times, "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-body: var(--font-sans);
+      --font-display: var(--font-serif);
     }
     button, select, input, textarea { font-family: inherit; line-height: 1.5; }
 
@@ -73,7 +76,11 @@
       color: var(--text);
       font-family: var(--font-body);
       font-size: 17px;
+      font-weight: 450;
       line-height: 1.5;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
     a { color: var(--accent); text-decoration: none; }
@@ -193,7 +200,8 @@
       font-family: var(--font-display);
       font-size: 28px;
       line-height: 1.5;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.015em;
     }
     .weather-box {
       margin-top: 16px;
@@ -287,7 +295,8 @@
       font-family: var(--font-display);
       font-size: 24px;
       line-height: 1.5;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.015em;
     }
     .callout {
       background: var(--surface-alt);
@@ -347,7 +356,7 @@
       border-radius: 999px;
     }
     .ai-agents { font-size: 14px; color: var(--text-muted); }
-    .ai-prose { margin: 0; font-size: 17px; line-height: 1.5; }
+    .ai-prose { margin: 0; font-family: var(--font-serif); font-weight: 470; font-size: 17px; line-height: 1.5; }
     .ai-links {
       margin-top: 10px;
       padding-top: 8px;
@@ -603,7 +612,7 @@
       margin-bottom: 12px;
     }
     .passage-title { font-size: 18px; font-weight: 800; }
-    .passage-en { font-size: 18px; line-height: 1.5; }
+    .passage-en { font-family: var(--font-serif); font-size: 18.5px; line-height: 1.5; }
     .passage-line { margin: 0 0 10px 0; }
     .vocab-hit {
       color: var(--hit-fg);
@@ -619,6 +628,8 @@
       margin-top: 12px;
       padding-top: 12px;
       border-top: 1px dashed var(--border);
+      font-family: var(--font-serif);
+      font-weight: 460;
       font-size: 16.5px;
       color: var(--text-muted);
       line-height: 1.5;
