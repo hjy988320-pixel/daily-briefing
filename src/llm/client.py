@@ -33,7 +33,10 @@ class GeminiClient:
         call_interval_seconds: float = 2.0,
         max_output_tokens: int = 8192,
     ) -> None:
-        self.client = genai.Client(api_key=api_key)
+        self.client = genai.Client(
+            api_key=api_key,
+            http_options=types.HttpOptions(timeout=180_000),
+        )
         self.models = [primary_model] + [
             m for m in (fallback_models or []) if m != primary_model
         ]
@@ -59,7 +62,8 @@ class GeminiClient:
         last_error: Exception | None = None
         retry_delays = (5, 15)
 
-        for model_name in self.models:
+        for model_idx, model_name in enumerate(self.models):
+            has_more_fallbacks = model_idx < len(self.models) - 1
             for attempt in range(len(retry_delays) + 1):
                 self._throttle()
                 try:
@@ -83,6 +87,18 @@ class GeminiClient:
                     self._last_call_ts = time.monotonic()
                     last_error = exc
                     msg = str(exc).lower()
+                    is_overloaded = any(
+                        token in msg
+                        for token in ("503", "unavailable", "high demand")
+                    )
+                    if is_overloaded and has_more_fallbacks:
+                        logger.warning(
+                            "Gemini model %s is overloaded (%s); switching immediately to next fallback.",
+                            model_name,
+                            exc,
+                        )
+                        break
+
                     is_transient = any(
                         token in msg
                         for token in ("429", "quota", "rate", "500", "502", "503", "504", "timeout")
