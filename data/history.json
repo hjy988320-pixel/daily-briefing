@@ -884,6 +884,91 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmgzcVhzaVBqTWE0SjlvbmVydnhwSlBmbkxGRElFMmFJUDIyeENlR3VBNGpXZWRiT0hYVjRFNHc1bXhJaDhJdmhMOUhtdEZTSGhVUWpSQ3g3SC01RUFFUlRERjhtc3BUaVB0bzBSNXVWMHd4VWxSSnZxRXZsbU81dlh4UnZGRVJtdmk5NUh3?oc=5",
       "fp": "习近平会见法国总统马克龙",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QM2dNdGh4NUQwMDI2cmFDdDVlNWduNVltcFFDMmRqMzVWT0RnSTRPSUIyYlVGdk1seFJfamozRU8xRWhXdXhmSmNaeGxybjUzajR5eDRkeTFoMlpOeEE?oc=5",
+      "fp": "anthropic为claudecode新增语音对话功能",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54X01ydjYzR0tadHJPS3lWNmVvVHZ3V3pFZFlaWmF3aF9sMzVzMVBwRTM0dVc0aG11aW1LVHhwd3lkRFpCWV8yYXlyVDZFaFYxWXFma1pZZUZwR1prRG9n?oc=5",
+      "fp": "claudecode免登录接入国产模型deepseek等api配置全指南",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rWnU1V2E2ZFZpVTZjRndBcDBvUTN0WklleDNMb29VVkZNY2ZVVjIxYzd6alRlbG5uMWFLZmFMLVZudXllT3duSmxTMHM?oc=5",
+      "fp": "谷歌发布首款全双工ai模型geminiliveduplex1可同时看听说",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jOFRydzRrdTNNM2pfdHhmNzh4eXVpSC1PeG8zTzJ1WXZVNXRrZ1A1OXU4Z21tNy13WVBUVFRLVjFSYVdVaFV5VTFuM2wtaHkwR1VPM0VxX3A5QWtmNWw4UQ?oc=5",
+      "fp": "google发布geminititanium迄今最强ai网络安全模型",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "fp": "howmeesholetsaiclearlowriskpullrequests",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "fp": "dynamicweirdmachineprogramming",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZNWhpTFB5WWF5a0hkWFJDc0c5aGtITHlBbzJaSWE2bDZxdXhIVWpYQ19sci1JWVkzZFUtMnhYdkFoYzR5WlpGNw?oc=5",
+      "fp": "豆包大模型日均tokens超400万亿火山引擎成企业首选ai服务商",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzR0tuUmFGRnB0X2FnenRYSGVKU3dvVmhWZTBJZGUxYkhkOXgzX3pEVzdzeFMtUDVHYlZmTlFITkIzS3pKQkdvMmRJbmxudw?oc=5",
+      "fp": "字节跳动加码车载ai豆包智舱助手双擎版首搭aivame7",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HU0VEYU9WMUtqSk9OaWhQX0VkWGRvRjkyOEIxVWRzV0l3TzN4aVdPVmFnZDZiVGxvbVRvQlFVcm5ScFd5ZktpeFlEc3Y?oc=5",
+      "fp": "deepseek模型上新能力加强还要用国产卡做rsi",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55RWFoT3B4T1A3UjBWZlpDbFlxVEFENFByNHoyUk1TemRJZEZoTi1YUnhrTHJnVDVvVmppeW1BYWpHOHlvcFlOWTB5a094dVE?oc=5",
+      "fp": "国模双雄联手minimax自部署deepseek打响ai协同战",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlvTEpvb2c4M3NrZVpqUXBYdkFUMkVRWGlSZmZMR0hCMno1eWFyNTVGOUR0R1Z3aGFfbF9HdzNGeV9DZ1NEcGl5ZWp2bE5HQlFzclFsakt1cTg5YW9NRGxMR3ZuR2RkaUhsdjFLcnhTU0ZQTm50MVd0R0JxOGYxaEpaZVZyWk9xN0pfTTRvVUNocE9k?oc=5",
+      "fp": "minimaxm4成国产ai新顶流论文自曝核心机密全架构突破算力显存限制",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aUVZ0bHljakJKWTVETEV1dVB0eDBJU3lYSW1Oa2JlYUs5VFY0WVU5anFPVEMtM3ZOam1CTlE4empjRHVQTlZ4QmU5RXhla0VSTnVMVkpMUWd4SFNrNGZDbg?oc=5",
+      "fp": "信通院方升测试minimaxm4入前十昇腾芯片跑出1589词元吞吐",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EeDJqcjB4NTRJUWlhWUlFWHVta0E0T2dURk5qM3R4Tm5Pcnl2NWhvQTVTdTZ2NEMyWFJHN3k2ZGpzMlZwVExDZW9oV2tIOHBsTGwxcHotbUk5Ukd5VWRn?oc=5",
+      "fp": "阿里开源qwenagent让大模型真正学会调用工具和写代码",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzZUMwWlItOV9Ham5GLVdhejB0dUhQN0Z5Ul90dHRIYzN2TlRyY0c4Z19Wcjh1M1hPOUNzYUZma1R6ZWRuQWh5dzdSTXZNUzd0cld0RVFHX0RSc2pQMzd0Q3hNUnhoQXBGWE1SRzh1Q2hpYzR6LUVnU2dNUnlBZw?oc=5",
+      "fp": "中共中央政治局召开会议分析研究2027年经济工作",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkRzNBR3ZwTEgzeE92dmVOajdXaE5UeG5jUWVTejluT1ZPSnJIaGxwdU1HTFRQdGV4MTYxcFRDa0wzeV9KQjZkajc3eGhyV1Z0WDVQeW1VckV4US1GbExwT0V0TTIwLWI4?oc=5",
+      "fp": "运筹帷幄谋大势自信从容显担当中共中央政治局委员外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yblU0YW5RNGxWMnA2VGw2Q1JybFZMVUpFdVhqdkxkOVlSdnZ6endwWkI1XzJERHd4blpoazRsQUYzVlRIcV9JRk5BdEJZYkFYaEg2SjN0aTZ2ajJOa2tTcHd6LUY2T0VSVWtxMlNBYlhKRnFJNVE?oc=5",
+      "fp": "习近平会见巴西总统卢拉",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4Ukc0VHNTX18yM2tqdkNiZmJkWDQ5UjRLcm5TeEdEcGxIeVdQcU5JTktRT0JHWldBLUN3NUxpbTg1YXc5VEZMRlh2bzFmRjB6U2lNQzdzOA?oc=5",
+      "fp": "外交部中方将建设新兴技术治理联合研究中心",
+      "date": "2026-12-17"
     }
   ],
   "learned_vocab": [
@@ -1181,6 +1266,36 @@
     "departure from nucleate boiling",
     "containment vessel",
     "cladding oxidation",
-    "neutron moderator"
+    "neutron moderator",
+    "harmonize",
+    "in a bid to",
+    "dispel",
+    "impair",
+    "entail",
+    "rigorous",
+    "anomaly",
+    "thwart",
+    "run the risk of",
+    "slump",
+    "accentuate",
+    "wholesome",
+    "take precedence over",
+    "unearth",
+    "integral",
+    "prune",
+    "detract from",
+    "heterogeneous",
+    "dub",
+    "transcend",
+    "thermal cascade utilization",
+    "mechanical vapor recompression",
+    "transcritical carbon dioxide cycle",
+    "pinch analysis",
+    "exergy efficiency",
+    "vapor compression system",
+    "ejector refrigeration",
+    "expansion valve",
+    "thermoelectric cooler",
+    "evaporative cooling"
   ]
 }
