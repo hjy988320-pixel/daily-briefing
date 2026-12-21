@@ -148,8 +148,6 @@ def build_ai_fallback(raw_data: dict[str, Any], degraded_reason: str = "") -> di
     ]
 
     summary = "今日 AI 前沿动态已按有实质进展的模型阵营整理。"
-    if degraded_reason:
-        summary = f"当前为原始链接汇集版（{degraded_reason}）。"
 
     return {
         "degraded": bool(degraded_reason),
