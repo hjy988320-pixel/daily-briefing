@@ -171,6 +171,9 @@ def fetch_github_trending(
             language = lang_tag.get_text(strip=True) if lang_tag else "Unknown"
             stars_tag = row.select_one("span.d-inline-block.float-sm-right")
             stars_info = stars_tag.get_text(" ", strip=True) if stars_tag else ""
+            combined_low = f"{repo_name} {desc}".lower()
+            if any(bad in combined_low for bad in ("hentai", "nsfw", "porn", "xxx", "erotic")):
+                continue
             if href:
                 repos.append(
                     {
