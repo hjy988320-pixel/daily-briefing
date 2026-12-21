@@ -184,7 +184,7 @@ def run_pipeline(
             primary_model=llm_cfg.get("primary_model", "gemini-3.5-flash"),
             fallback_models=llm_cfg.get(
                 "fallback_models",
-                ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash"],
+                ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.1-flash-lite"],
             ),
             call_interval_seconds=float(llm_cfg.get("call_interval_seconds", 2.0)),
             max_output_tokens=int(llm_cfg.get("max_output_tokens", 16384)),
