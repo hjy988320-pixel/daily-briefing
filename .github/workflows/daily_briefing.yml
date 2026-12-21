@@ -17,6 +17,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-briefing-main
+  cancel-in-progress: false
+
 jobs:
   send-briefing:
     runs-on: ubuntu-latest
@@ -29,7 +33,11 @@ jobs:
         id: check_done
         run: |
           TODAY_BJ=$(TZ=Asia/Shanghai date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/reports/${TODAY_BJ}.html" ]; then
+          HOUR_BJ=$(TZ=Asia/Shanghai date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$HOUR_BJ" -lt 6 ]; then
+            echo "already_sent=true" >> "$GITHUB_OUTPUT"
+            echo "Delayed previous-day schedule woke up at 0${HOUR_BJ}:xx BJT (< 06:00). Skipping so 06:39 trigger runs cleanly."
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/reports/${TODAY_BJ}.html" ]; then
             echo "already_sent=true" >> "$GITHUB_OUTPUT"
             echo "Briefing for ${TODAY_BJ} already published. Skipping backup cron slot."
           else
