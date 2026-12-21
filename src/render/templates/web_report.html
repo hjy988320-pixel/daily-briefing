@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex,nofollow" />
   <title>{{ date_display }} · 每日专属晨报</title>
-  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" media="print" onload="this.media='all'" />
   <script>
     (function () {
       try {
@@ -76,8 +76,8 @@
       color: var(--text);
       font-family: var(--font-body);
       font-size: 17px;
-      font-weight: 450;
-      line-height: 1.5;
+      font-weight: 400;
+      line-height: 1.85;
       letter-spacing: 0.012em;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
@@ -236,16 +236,16 @@
       padding: 3px 10px;
       border-radius: 999px;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 400;
     }
     .weather-advice {
-      margin-top: 9px;
-      padding: 6px 10px;
+      margin-top: 10px;
+      padding: 8px 12px;
       border-left: 3px solid var(--hero-accent);
       background: rgba(255, 255, 255, 0.12);
       border-radius: 6px;
       font-size: 15.5px;
-      line-height: 1.5;
+      line-height: 1.85;
     }
 
     .countdown-area {
@@ -259,9 +259,9 @@
       border-radius: 10px;
       padding: 10px 14px;
       margin-bottom: 14px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 16px;
-      line-height: 1.5;
+      line-height: 1.85;
     }
     .countdown-grid {
       display: grid;
@@ -280,13 +280,13 @@
     }
     .cd-card.kaoyan { border-left: 4px solid var(--accent); }
     .cd-card.festival { border-left: 4px solid var(--accent-2); }
-    .cd-kind { font-size: 13px; font-weight: 700; color: var(--text-muted); }
-    .cd-label { font-size: 18px; font-weight: 800; margin-top: 2px; }
+    .cd-kind { font-size: 13px; font-weight: 500; color: var(--text-muted); }
+    .cd-label { font-size: 18px; font-weight: 600; margin-top: 2px; }
     .cd-date { font-size: 14px; color: var(--text-muted); margin-top: 2px; }
     .cd-days { text-align: right; white-space: nowrap; }
-    .cd-num { font-size: 31px; font-weight: 800; color: var(--accent); line-height: 1.5; }
+    .cd-num { font-size: 31px; font-weight: 700; color: var(--accent); line-height: 1.4; }
     .cd-card.festival .cd-num { color: var(--accent-2); }
-    .cd-unit { font-size: 14px; color: var(--text-muted); font-weight: 600; }
+    .cd-unit { font-size: 14px; color: var(--text-muted); font-weight: 500; }
 
     /* Section Headers & Content */
     .sec-pad { padding: 24px 26px; }
@@ -302,11 +302,11 @@
       background: var(--surface-alt);
       border-left: 4px solid var(--accent);
       border-radius: 8px;
-      padding: 11px 14px;
+      padding: 12px 16px;
       font-size: 16.5px;
-      line-height: 1.5;
+      line-height: 1.85;
       color: var(--text-muted);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .chip-row {
@@ -337,35 +337,35 @@
       border: 1px solid var(--border);
       border-left: 4px solid var(--accent);
       border-radius: 12px;
-      padding: 16px 18px;
-      margin-bottom: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
     }
     .ai-card-head {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
     .ai-badge {
       background: var(--accent);
       color: #ffffff;
       font-size: 14.5px;
-      font-weight: 800;
+      font-weight: 600;
       padding: 2px 10px;
       border-radius: 999px;
     }
     .ai-agents { font-size: 14px; color: var(--text-muted); }
-    .ai-prose { margin: 0; font-family: var(--font-serif); font-weight: 470; font-size: 17px; line-height: 1.5; }
+    .ai-prose { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 17px; line-height: 2.0; }
     .ai-links {
-      margin-top: 10px;
-      padding-top: 8px;
+      margin-top: 12px;
+      padding-top: 10px;
       border-top: 1px dashed var(--border);
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 8px;
       font-size: 14.5px;
-      line-height: 1.5;
+      line-height: 1.85;
     }
 
     /* GitHub grid */
@@ -382,7 +382,7 @@
       border-radius: 12px;
       padding: 14px 16px;
     }
-    .gh-title { font-size: 17px; font-weight: 800; word-break: break-word; line-height: 1.5; }
+    .gh-title { font-size: 17px; font-weight: 600; word-break: break-word; line-height: 1.6; }
     .gh-meta {
       display: flex;
       flex-wrap: wrap;
@@ -445,13 +445,13 @@
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 10px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
     }
     .pol-tag {
       display: inline-block;
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 600;
       padding: 2px 7px;
       border-radius: 4px;
       margin-right: 6px;
@@ -463,12 +463,12 @@
       color: var(--accent-2);
     }
     .pol-angle {
-      margin-top: 7px;
+      margin-top: 10px;
       font-size: 15px;
-      line-height: 1.5;
+      line-height: 1.85;
       color: var(--text-muted);
       background: var(--surface);
-      padding: 6px 10px;
+      padding: 8px 12px;
       border-radius: 7px;
       border: 1px solid var(--border);
     }
@@ -513,12 +513,12 @@
 
     .vocab-group-title {
       font-size: 17px;
-      font-weight: 800;
+      font-weight: 600;
       padding: 8px 12px;
       border-left: 4px solid var(--accent);
       background: var(--accent-soft);
       border-radius: 6px;
-      margin: 16px 0 12px 0;
+      margin: 18px 0 12px 0;
     }
     .vocab-group-title.energy {
       border-left-color: var(--accent-2);
@@ -527,16 +527,16 @@
     .vocab-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+      gap: 14px;
     }
     .vocab-card {
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 13px 14px;
+      padding: 16px 18px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 10px;
     }
     .vocab-card.mastered { opacity: 0.72; border-color: var(--accent-2); }
     .vocab-card-top {
@@ -550,11 +550,11 @@
       background: var(--accent);
       color: #ffffff;
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 600;
       padding: 1px 6px;
       border-radius: 4px;
     }
-    .vocab-term { font-size: 18px; font-weight: 800; }
+    .vocab-term { font-size: 18px; font-weight: 700; }
     .vocab-ipa {
       font-family: var(--font-body);
       font-size: 14.5px;
@@ -579,17 +579,19 @@
       justify-content: center;
     }
     .icon-btn.on { background: var(--accent); color: #ffffff; border-color: var(--accent); }
-    .vocab-meanings { font-size: 16px; line-height: 1.5; cursor: pointer; }
+    .vocab-meanings { font-size: 16px; line-height: 1.85; cursor: pointer; }
+    .vocab-meanings > div { margin-bottom: 4px; }
+    .meta-label { font-weight: 500; color: var(--text-muted); }
     .vocab-ctx {
       display: inline-block;
       background: var(--hit-bg);
       color: var(--hit-fg);
-      font-weight: 700;
+      font-weight: 500;
       padding: 1px 6px;
       border-radius: 4px;
-      margin-top: 2px;
+      margin-top: 4px;
     }
-    .vocab-meta { font-size: 14.5px; color: var(--text-muted); line-height: 1.5; }
+    .vocab-meta { font-size: 14.5px; color: var(--text-muted); line-height: 1.85; }
     body.quiz-mode .vocab-card:not(.revealed) .vocab-meanings {
       filter: blur(6px);
       user-select: none;
@@ -611,28 +613,28 @@
       gap: 10px;
       margin-bottom: 12px;
     }
-    .passage-title { font-size: 18px; font-weight: 800; }
-    .passage-en { font-family: var(--font-serif); font-size: 18.5px; line-height: 1.5; }
-    .passage-line { margin: 0 0 10px 0; }
+    .passage-title { font-size: 18px; font-weight: 600; }
+    .passage-en { font-family: var(--font-serif); font-size: 18.5px; line-height: 2.0; }
+    .passage-line { margin: 0 0 14px 0; }
     .vocab-hit {
       color: var(--hit-fg);
       background-color: var(--hit-bg);
       border-bottom: 2px solid var(--hit-border);
-      padding: 1px 6px;
+      padding: 2px 6px;
       border-radius: 4px;
       font-weight: 700;
       font-style: italic;
       cursor: pointer;
     }
     .passage-zh {
-      margin-top: 12px;
-      padding-top: 12px;
+      margin-top: 14px;
+      padding-top: 14px;
       border-top: 1px dashed var(--border);
       font-family: var(--font-serif);
-      font-weight: 460;
+      font-weight: 400;
       font-size: 16.5px;
       color: var(--text-muted);
-      line-height: 1.5;
+      line-height: 2.0;
     }
     .hidden { display: none !important; }
 
@@ -801,9 +803,9 @@
             <span class="pill-tag">{{ repo.language }}</span>
             {% if repo.stars_info %}<span class="pill-tag">★ {{ repo.stars_info }}</span>{% endif %}
           </div>
-          <div style="font-size:16px;line-height:1.5;">
+          <div style="font-size:16px;line-height:1.85;">
             {{ repo.summary_zh }}
-            {% if repo.why_notable %}<span style="color:var(--accent-2);font-weight:600;">{{ repo.why_notable }}</span>{% endif %}
+            {% if repo.why_notable %}<span style="color:var(--accent-2);">{{ repo.why_notable }}</span>{% endif %}
           </div>
         </div>
         {% endfor %}
@@ -815,7 +817,7 @@
     <section class="section-card sec-pad" id="sec-math">
       <h2 class="sec-title">📐 考研数学一 · 武忠祥每日一题</h2>
       <div class="math-box" style="margin-bottom:0;">
-        <div style="font-size:16.5px;line-height:1.5;">{{ kaoyan_math.reminder }}</div>
+        <div style="font-size:16.5px;line-height:1.85;">{{ kaoyan_math.reminder }}</div>
         <div class="math-actions">
           {% for lnk in kaoyan_math.links %}
           <a class="cta-btn" href="{{ lnk.url }}" target="_blank" rel="noopener">{{ lnk.title }} →</a>
@@ -835,22 +837,22 @@
       </div>
 
       {% if politics.rmrb_picks %}
-      <div style="font-size:15.5px;font-weight:800;color:var(--accent);margin:8px 0;">《人民日报》精选</div>
+      <div style="font-size:15.5px;font-weight:600;color:var(--accent);margin:8px 0;">《人民日报》精选</div>
       {% for pick in politics.rmrb_picks %}
       <div class="pol-card">
-        <div style="font-size:17px;line-height:1.5;font-weight:700;">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
           <span class="pol-tag">0{{ loop.index }}</span>
           <a href="{{ pick.url }}" target="_blank" rel="noopener">{{ pick.title }}</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">{{ pick.core_summary }}</div>
-        <div class="pol-angle">🎯 <strong>考研视角：</strong>{{ pick.kaoyan_angle }}</div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">{{ pick.core_summary }}</div>
+        <div class="pol-angle">🎯 <span class="meta-label">考研视角：</span>{{ pick.kaoyan_angle }}</div>
       </div>
       {% endfor %}
       {% endif %}
 
       {% if politics.current_affairs %}
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 10px 0;">
-        <div style="font-size:15.5px;font-weight:800;color:var(--accent);">国内外时政要闻</div>
+        <div style="font-size:15.5px;font-weight:600;color:var(--accent);">国内外时政要闻</div>
         <div class="chip-row" style="margin:0;" id="pol-filter-row">
           <button class="chip-btn active" data-pol-filter="all" type="button">全部</button>
           <button class="chip-btn" data-pol-filter="国内" type="button">国内</button>
@@ -859,12 +861,12 @@
       </div>
       {% for item in politics.current_affairs %}
       <div class="pol-card" data-pol-region="{{ item.region }}">
-        <div style="font-size:17px;line-height:1.5;font-weight:700;">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
           <span class="pol-tag {% if '国际' in item.region %}intl{% endif %}">{{ item.region }}</span>
           <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
         </div>
-        <div style="font-size:16.5px;line-height:1.5;margin-top:5px;">{{ item.summary }}</div>
-        <div class="pol-angle">💡 <strong>考研视角：</strong>{{ item.kaoyan_angle }}</div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">{{ item.summary }}</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>{{ item.kaoyan_angle }}</div>
       </div>
       {% endfor %}
       {% endif %}
@@ -904,12 +906,12 @@
           <div style="font-size:13.5px;color:var(--text-muted);">文中词形：{{ w.used_form }}</div>
           {% endif %}
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>{{ w.common_meaning }}</div>
+            <div><span class="meta-label">常用：</span>{{ w.common_meaning }}</div>
             <div><span class="vocab-ctx">文中：{{ w.context_meaning }}</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>{{ w.etymology }}<br />
-            <strong>词根词缀：</strong>{{ w.morphology }}
+            <span class="meta-label">词源：</span>{{ w.etymology }}<br />
+            <span class="meta-label">词根词缀：</span>{{ w.morphology }}
           </div>
         </article>
         {% endfor %}
@@ -935,12 +937,12 @@
           <div style="font-size:13.5px;color:var(--text-muted);">文中词形：{{ w.used_form }}</div>
           {% endif %}
           <div class="vocab-meanings">
-            <div><strong>常用：</strong>{{ w.common_meaning }}</div>
+            <div><span class="meta-label">常用：</span>{{ w.common_meaning }}</div>
             <div><span class="vocab-ctx">文中：{{ w.context_meaning }}</span></div>
           </div>
           <div class="vocab-meta">
-            <strong>词源：</strong>{{ w.etymology }}<br />
-            <strong>词根词缀：</strong>{{ w.morphology }}
+            <span class="meta-label">词源：</span>{{ w.etymology }}<br />
+            <span class="meta-label">词根词缀：</span>{{ w.morphology }}
           </div>
         </article>
         {% endfor %}
@@ -976,7 +978,7 @@
         <button id="pop-close" class="pop-close" type="button">✕</button>
       </div>
     </div>
-    <div id="pop-body" style="font-size:16px;line-height:1.5;"></div>
+    <div id="pop-body" style="font-size:16px;line-height:1.85;"></div>
   </div>
 
   <script>
