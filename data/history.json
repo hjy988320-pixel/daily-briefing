@@ -1,91 +1,6 @@
 {
   "seen_news": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DekEweGhDR09rMG1kS2xKNEYtVm45VjNJdy1OSEJvWHdRWENHU0hSUk1MdUg3eEsxSHhERG1Gc3l4ekhtcDlPc3B6b3Jxckt4OFRUR3lMN2hoQzdoMUE?oc=5",
-      "fp": "anthropic推出claudeship将ai辅助开发延伸至拉取请求审批",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtMnBMS0VHM0NieDBoVlEta18zc2Z0blFnRkhGekVwbHp4S3FOTTdyQS1mY3lyV3hFbXJMa1RadllUYVpTbFliNlJHVXRXSjZPcFhrNm5IZGpKYzlFN3dPRmZPd0lyeEE?oc=5",
-      "fp": "anthropicclaude四项服务故障已全部解决影响持续53分钟",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "fp": "openaiandanthropicjointstatementonrecentadvancesincryptography",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVNDeS1URlhYTmJNUmtBMW5qRXd5NDItUUFkYzhBcGVfeWNneEt5ck4ybnMxWTJKODhOMjVfa3ByZzZ3cF9SVGdYYzlyeHhYdHREZF95ZlNHdTV6cWFyeGY4Wi0xRXRQblNDVWdNYTNtcjQtTXZfN2FQMy1vQ1djRi1TSDJCcEZtM29CcHhMTU5PR2RkSmN1eVpXV0dFOGJFdFI4elVTc215RjJHRVZ3bVFLRGxkN2U4dXQ1cW5rN0VuYmhyWkdEOVNyT2ZFNmU1eE1LcWFUY3cwZ2ZWRWphTk40UlQ?oc=5",
-      "fp": "googlecutgeminineonscostto445from1129perbillioninputtokens",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16U3hqUlNXRDM4UWpLd0JBLU1ISnNOT0dlcHlhX01sak9Kby1ZTkhrN3M5OE5DUk5zRlFsNERqV3loWFVVR1JHWnlmSkd5dGx5XzljVWRB?oc=5",
-      "fp": "谷歌antigravity周活破500万全员重置gemini额度",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "fp": "expandingaiaccessforcaliforniaspublicservants",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nbnBDTWJKaHZfR2RLVDVGRDY0VUtScHZDVGdyR2EycTgxOEsxZU5BUXcxVWdaSHdENjdMR0Z6MF9TSjAzcFFzVDdGTkRwc01pTUI0X0FYdUpvektwOGMyUg?oc=5",
-      "fp": "openai将在首尔开设韩国首家chatgpt快闪店展示ai代理dots",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02S2ZfM1Z1SXFlYWRUcXBxZGhueWc0R01SZzl3YmtzQTNpTU5RN18waE5vTHdXQzhBaU1SYmgwZnJRN1NpUWlhMWdzWjk?oc=5",
-      "fp": "grokbot接入苹果健康数据可回答步数睡眠与锻炼问题",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
-      "fp": "grokbot用户吐槽额度提前耗尽马斯克坦言ai算力太烧钱",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hSzBuYXFIOTNWNUR5N0VwQmU3WnhJekt2NnZnb1JhaVhiaTZOcGpJZzNVbFFLaVFuQ1V0Z0hqQXdTcXhYQmloOV9RU3pVR3hKMkF5Q1I3NEs?oc=5",
-      "fp": "旗舰大模型还得熬着deepseek否认v4250版即将发布",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
-      "fp": "v4全系列模型上线后deepseekharness开发者预览版开放测试",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5eMEF4TEw1dmp0OVIxYmhyYjJ4ZUl1Mm5jWVpBOGNtcDFUd2d6V2F4LUs0aXE3NmhGRFRJYXp5NUlXMnNac25TNw?oc=5",
-      "fp": "deepseek悄悄投了一家机器人新公司",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://mistral.ai/products/vibe/",
-      "fp": "mistralvibethecodingagentforchonkycodebases",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FbTk3UXI3WVFtOUpkME0wQ3RpcG45cGNYaGRzY3VKNHg0cFJyMXVIQnZrM0NQTmF4VUlhTmdFcVh2bEhON3dEQ0VaMDYzOHRORzBUa01ZUXZVSkRKaThQbU5fQkk5T3hsLVVQd1FDNDFzSUVMTjNZ?oc=5",
-      "fp": "新华社消息丨中共中央政治局召开会议分析研究2027年经济工作研究部署党风廉政建设和反腐败工作中共中央总书记习近平主持会议新华网",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OWx5bHZDal9TQVFCdmI1MklRRGU4bUN1bG9pZkIzUFlsekY1cTM0cWpTaUdiWjdONzZtbzdSY054T2lqV1ZpWWRKZnpYTUFRel9YNE5GdVJsc24xTUJxVVBWT2hFRU9uTW1WTHR3TktvNjVyQXpZT3FR?oc=5",
-      "fp": "中共中央召开党外人士座谈会习近平主持并发表重要讲话国务院港澳事务办公室",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TOWQzUF9UTTBybzRuNHlIOHJNSDNsRlA2WVdvbTN0RkhMenNZRE9ueHpWa2NNR0JENGpFczJnYzVjRDVUMVF2d3A0djhTeE15aFlOVkxNTkxYaFpHYU0zU2JLQVhwa0JO?oc=5",
-      "fp": "法国外交部长巴罗将访华中方介绍此访期待中国新闻网",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XVEJ3OENvRTZnNGhjeDdENHR6YklKeDZtcFlaLU5mclVwMXlqWWpwZEFZNUZ0dGVYTEM3TGFvd19SQ1FZM01nRWZLWU9RYzk4a2gwTWFIamNLQkVtZTZKSWczOEdhW3R3b1lzN2IwNFJ4WVNsRlE?oc=5",
-      "fp": "从长征精神中汲取现代化建设力量习近平外交思想和新时代中国外交",
-      "date": "2026-12-07"
-    },
-    {
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "fp": "claudenowburnsyourowntokenspreparingbugreportsforanthropic",
       "date": "2026-12-08"
@@ -1359,6 +1274,106 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xV3RmWWU3T0Q0UW94dzVtdkhSZHFTck5kNWlHVFlhYWtfV2lGcWFVQzlwZ3R3VGRfRXd2WHA1MHkweElkODFaTEM4UTEzQQ?oc=5",
       "fp": "外交部谈日本决定大幅提升防卫费国际社会应高度警惕",
       "date": "2026-12-21"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NS1pSNHBQeFI5VUdROHZWcmk5WFNQaW05TVdENnVCeVh1eFczV2lsSVVIOVpHMEw5bkFQcGpRZmF2WmxXM2VXMg?oc=5",
+      "fp": "anthropic发布claudeopus56与sonnet56编程与视觉能力提升基准测试超gpt63astra凤凰网",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUkNTSEJzVFNNQkI1b2hrUlFTMXg2RVpCVmFtV3hCMXdaNU5aU2ZEOWZXelNpekQxaGNBNENlS1AyajRkODJuQQ?oc=5",
+      "fp": "anthropic更新claude行为准则新新增多智能体协作规范并明确自主边界财联社",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oRW1iQ2hVbUNDY09jY3dhNWM0WkpCeV81LVVmNmFVSTJNdWJzb2xIamQ2RWEzNXhuWS1iOHJaTXdnOG5BRm5rMTdodjhONXluQ3NUS200bi13ZTlOblNGeA?oc=5",
+      "fp": "anthropic发布claudeopus56与sonnet56新增3d建模功能ai人工智能cnbetacom",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mNmlwTWl2UEVUU2pPbEVlU2lVM20zZVB1WDVlZG9JYWtHTjNDc3NUME8yVUFLWHFWWTQyUHkzLVZCQlpwekFRYTQxUFd1WUMwQm9vSHRVR3M1c1EzMWpOWE9lZkUyUm5S?oc=5",
+      "fp": "谷歌近日发布geminihelium定位轻量级模型三易生活",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QVDBNQWVfbUh0Rndjajk1S0dvbWlDZzUzZHFuMmp2cWtobUhXRlBYSDRfM2pLRkRrVmdmYlFuSHVXS2kxU29pSHpMalNOQjBOUGlCdDVLUUxscVN6Q244WVh0SlZTay0ySUFyOVdGdWJtV1lyVUFSdXpLbw?oc=5",
+      "fp": "geminiheliumpelicanqa演示25个子代理4个缺陷orcarouter",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "fp": "gptadahelpsphysicistsmakeprogressondecadesoldproblems",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "fp": "introducinggpt62cyberandcybercriticalmodelsindaybreak",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zX2llSUwtLVpFU3pGUXlibnFncDRKTnhraVRZWjZNWTBKdHFWTUxLT1o0OXZBa29ua3RIMHZIcWZSS1k?oc=5",
+      "fp": "深夜炸场openai发布下一代模型gptada超强但我们都用不上爱范儿",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQdV82V1daVWhsVloxWUkwdjVKWjZvdW9LYjRHU0M5TU5qUktNaWMzS0FLM1d0WWJ3TUt3cTNvdUNFM0stZF9xcGQyS3ZVRzlMbXRjTGFOaVZ6MzBTVHNxLVp0aHVRUFdpOHprOWNtRXhGLVFBcmhIeUNfSzZick9vVzE1UEYyenhrMGdpQWsxN0lpbGd3RlBlWk9mWkJYbXNsV1JhTTlJWERPY1NXMkNreGxnSnVxcWhoNE1SSXdVN0lMMFB4alNzNG94STViMGdxZEl6V0hpUzdPMXNfcnR2MkZIWlFfU1ZyRTA0bEYyTHMyUnFvdkZyVnBhRDN4Y3pHTzlJam5mbTBVWWRVUllHY1lVY2JtY21NVnJQNUoyeS0zbENBZ0RkYW9BSUpEcnRzME93bQ?oc=5",
+      "fp": "usaxaifacesconsolidatedfederallawsuitsinarkansasovergrokgeneratedsexuallyexplicitdeepfakesofchildrenandadultsbusinessand",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GZ2kxbFhEeEZ6cGZyMW5Gdk5pYmFyb2JGZ2FjdXEwb1JERFlPQzFoalo0Si1fS1NFQi1aSkNHdVRURFNCWEhPQjV3RXZfdVd2cHRYbGl0N00tVkswWmZad2s5blZhNmhpcGJDb0pWcU84ck9ldnhiaUoxd3k4VEU?oc=5",
+      "fp": "世界首富也经不住被薅羊毛马斯克施压用户用隐私换免费额度新浪财经",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUdHVml1NkU5UWdhdVl4SDVoaDh3VXkyalBUVlYtT3lDOWVXejM2RzREb0hHT19yelpDSjk5djlCWTdRbUZlS09kUTFJSFJKSkczY1pFTTl0OWUxMUwwRkt5bkxESDBZa1BKS0x4d2lCeEpBYWRJUE56eGlfVWRXN1RrR1M1Z0lESTFGV01tVUxCVGZvV1pFalcxSDRtMjhnUnAzX1N3?oc=5",
+      "fp": "robinhood允许grok跳过交易审批加密货币交易量下降48cryptopolitan",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ucnAzWHl4azQ2OEFCOTJpbFVRUU5LbFk1ai1HT2dqMDJPR2VBbEpHX1hMNmZtNWZNS004ZHliVkZvaEl0SGdnX21oMU1fbVprcjM3X1B4RDk4RDY3TTgyZFA2OA?oc=5",
+      "fp": "胖哥汽车频道超话赛豆科技首款车型ai汽车aivame7预订开启预售价2535万元定位纯电轿跑suv据称与问界m7同线生产主打搭载字节豆包大模型车身尺寸方面车长4999mm轴距3050mm配21英寸轮圈275mm宽胎全车设十处风道风阻系数0手",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53RlY1YzhFMkFPRnZCMFhrVzJsbTZ3M0UyeEZmdlRuUkFwb2Y3U1NIMTljWGJEUVZDYTZtWEJzQnBpZ1lOSC1NSWpVcGhFcHpWQ04zaGJn?oc=5",
+      "fp": "火山引擎总裁谭待ai比拼回归真实价值腾讯新闻",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TRnExR1hUQTNMWVd2Qkw5eWFQcDh2bWVmREdDam1uajFrcTFXalBwZjRtUDhjWGViT1ZxVnBmbVI5ZnRPUVBnYmFXTElnZVE?oc=5",
+      "fp": "豆包日均400万亿token谁是背后的赢家雷达财经",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2QmVKbjc4YWlYYms4eXc2S2Z5RElaZTNMOGJHQ3VXMVZHaUxCN3hTSHd5VVA2bXlpeThjaldnRTFob1hvUEkxVmlLR0xWblFQYmUw?oc=5",
+      "fp": "中国大模型调用量连续34周霸榜deepseek新模型上线首周登顶第一财经",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tLUJpZWt0d1VlUW5OZWpFX21ITFR4ZlZoZ1hRdGVra1JmbUhBUFdVdzlUUlhMejMtT1o0TmZNSWI2YXRvSlV6ZEdrQXY?oc=5",
+      "fp": "deepseek包揽全球ai大模型周调用榜前三新版本上线首周吃掉百万亿token凤凰网科技",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CNzNXWDgtZkxNY2JDWWdqWjZCclFoNU9BT290Ym1wdjZ3X1BBWV9UZ3RXQ1JCM1l0dFc0dTlvRFRvYzdFa2ZaSEdiSW9VMV9LYmtQRjR5TmNJY19jbTJESXV0VXBnQWtISWg2WDlRWjRoTkZZM1VfQ1Zhbl93dw?oc=5",
+      "fp": "deepseek为什么缓存保留72小时梁文锋打工人也要过周末新浪网",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752594.shtml",
+      "fp": "中国中亚外长举行第七次会晤",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752536.shtml",
+      "fp": "习近平听取岑浩辉述职报告",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kRzJmMmRFOUhDaklJSkRMRDhWem9UcXVmSHppU3FBRmdtQTRYbENHZkMzMlg2RU5pYVgtbFhXNkRTRmhEUDlmeVd4Nm14bU92a2RnYnM0M0VUdEltZTlnNQ?oc=5",
+      "fp": "美国以协助伊朗石油贸易为由制裁中企外交部坚决反对",
+      "date": "2026-12-22"
     }
   ],
   "learned_vocab": [
@@ -1806,6 +1821,35 @@
     "load shedding",
     "flexible AC transmission system",
     "phase shifter",
-    "black start capability"
+    "black start capability",
+    "strategic",
+    "deployment",
+    "capacity",
+    "fluctuation",
+    "implementation",
+    "transform",
+    "reliable",
+    "alternative",
+    "flexible",
+    "sustain",
+    "accelerate",
+    "adequate",
+    "promising",
+    "contribute",
+    "innovative",
+    "stability",
+    "transmission",
+    "efficiency",
+    "comprehensive",
+    "battery energy storage system",
+    "emergency power cutoff",
+    "unified power flow controller",
+    "distributed energy aggregator",
+    "primary frequency control",
+    "interstate power transmission corridor",
+    "dynamic reactive power compensation",
+    "automatic generation control",
+    "blackout restoration mechanism",
+    "voltage source converter"
   ]
 }
