@@ -1,91 +1,6 @@
 {
   "seen_news": [
     {
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "fp": "claudenowburnsyourowntokenspreparingbugreportsforanthropic",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nT0s2X0t2aHVhTlBDdHpxanFMQXhFT2QxZkVIT0R1WXFlQng5bjBWRDhFNGhMNXZyaW9KZE1PeWFKQjdHbEhKbEctQ19lX1BhOUdzT1h3?oc=5",
-      "fp": "anthropic与openai封堵蒸馏",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVFRbWY3QmVHdHQ1bGFNOEtZV2liT0lOa2dqYlNqSjlCQndNSXZjckZRZFRIdFVodTc5WkVOLXQ2MVpiUVVpY2dhOWR3NElkLWRPYkt4ODBrc18zMDJ3WXc3VXBWNnBpQ0REdGhEUTJaMDNtUVVzcnlvQl9JdkNFRDMzS1JFMFNIemlka3pMZ0dRMlpNZ1hNZzFCS1ROWFpnS1E?oc=5",
-      "fp": "geminibots或登陆antigravitygoogle常驻智能体泄露",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43M1FOZTZEd19meWx1NjQzTlBuM25sZ2RmY1k2bEFMOFYtNjRvY053UnlhXzZrMmxPRUp6em50S2JuRi1HYUxzc1N0aVg5TXVKam9wbXVJTE5qTjJZTHZ3SjZLckpMWXlabFE?oc=5",
-      "fp": "gemini负责人noamshazeer跳槽openai",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGswSGVYQzlKLS12SVl2SnNXX3BwSllGRnBqQ0Q3SHd1ZmRWa2k4QW14VDA1UjNpRlkySktDTVVaYm9zS24wV1lRcTZWVWx4VUdTTUtiU0RWWnpleExtc1F1UXNobXpmc1BacTdCYkFoMUFLN1IwcUllTVNHZ2FJRkZJckNHbmRqSmpYanV4aVJXNnNsek84?oc=5",
-      "fp": "openai将常驻智能体dots推广至chatgptplus及欧洲地区",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEhNRkxRRU5wUkxpdlV2NGgyVkpvZGdyckdFSy0tSUNDaFZqd195dG02bnBKVU11X0ctQXIxMC13b19qRzZjSkE5UERuWlA1QWdPZW1mWWRVS0xudkFiQ0tiOHRFUDBvdFE3aU1lVXZZbmdFQVZmdmFWR3EydEhKTU0yRWk3cC1Bak12YlZqbV9KOEh0QXhJY2QwTkgxWXc3c3BWaWdGMUZzNhibition?oc=5",
-      "fp": "openai调整chatgpt移动端优化work和dots入口",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wa1dHNWVTZE1CVDhjRmxVd2x5SFU1ODJwbGVpS3d0eTZyOEVmTk10cVZObTlXcTVCeEVVbVJ6NnlXa090SklmT05zTnRQWXExcFJQekxRQkJWRERQcFRBYno1QUE?oc=5",
-      "fp": "字节ai开发平台扣子官宣更名trae轻量版",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHNSUEFheGYwUzhIVTFkUHJVVFktOVhGdG9uZ0VqUmNWWUIyUWFWUjd2Q0AwOGpkb0tMaUVSRU5WeHMyZkJyMmZRMlZlVEw1aURPR1VDUU5hLXFUaTFRQVY2TzB0RU9mQThvdC1ycGdDS01IR1hqVGItWVlfcjREWlZ3?oc=5",
-      "fp": "deepseek放大招国产gpu生态突破华为昇腾性能暴涨17倍",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VVWM1RjBfR05EN1FWNTR2WG8xQWtaZ1lOQnB2em5mZWNXSVMxbUFNcU80ZHFpTWhERmJ3OC1mQ0kyRlVNaVhuaWRn?oc=5",
-      "fp": "深度求索参股温宇瓦力deepseek投资连续指向具身",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81N0UzRTJIU2dBLXhPcGhRb0UzMTBKVE85bG9BUmlLb3gxQ0Zrb2dDQ09HNFhvWW55RkRsb2hlTlVwWHBtc2RmTVg5R0k?oc=5",
-      "fp": "27t参数minimaxm4刷新开源模型纪录",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kQXpNT3IzbjliM0xxbHk0dUkwd2F4VzJIdXFBSUlsbFFJT1FRbFhTcUd5MGdweDFaemVOVG5GZy0tT09CYmZJcldrbzhoaTRhTmoyZV9GdWc?oc=5",
-      "fp": "仅06成本绕过hbm卡脖子国产大模型minimax开源mflashkv优化技术",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUHc4MDlJMzM2LThOVXFFWk44R1I4bTdKQnlOTG9WdnhlR1dDVC11MDJJUmVaMTF5aEU5VGt0SWlIM2RsS2xOeGlJNFpSc2c2ZDJ2TGV1T2lwWTExeS1RdE5UTnFXcDJoUjZvaEVOTkdicENTUHNNbUtxWE4zdDA?oc=5",
-      "fp": "中共中央召开党外人士座谈会人民日报",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuNnVnaFhEVVFVQUhNMVEtUUM3OUNLRFd2aldHNXFzRlhHUlRBZko5dzdfQ0ZnLS1iZ2hCM0RaNFJiM3FpM1lGQldzNG4xYjR3VzFlV285Q1hyVFJPUExLZ2wyT1l5UQ?oc=5",
-      "fp": "中共中央政治局召开会议分析研究2027年经济工作东方财富网",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtWDg4Uk5iV2FVNWRoSlJiQ0RGMGRLOVZVVEROU3BicTd1OEEwQTl1Y2dEQmxhVFBKajZyVl9kVzNDMm9PTnIzV2dFSV9IVXBJa0Qza2ppTEoydmo0bkxkMGR3?oc=5",
-      "fp": "财经早知道政治局会议定调2027稳楼市稳股市财新",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWt5M0M5VVFJMm5CSXpSZS1PZEF5OHlieEs5QmlEMHpXOHpTbFFrdmEtZF9WYjJqVGMyY2NuVjJTTThfZFEwRV9WRGVwRFVZWHlnaTRVa1EyRksyZDlvWjg4UGpGUkN2TnBxM3dHQVJreUVBVmZXc3hXS0FYRDlUNy1vYUE?oc=5",
-      "fp": "外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆中华人民共和国外交部中华人民共和国外交部",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zZ2tQRl92QUZCakc3eHhkMEV4Mmd3X2JpNmJhNDlsaEk3bFVTam01ckRDTW5BSl9NRnQ5UWNUbFlVRHY0MGxRU3YzYW9pQTQ4MHQ0LWd3cTA5NHcx?oc=5",
-      "fp": "习近平外交思想与中国特色大国外交学术研讨会召开人大新闻网",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVN5YWR5S0hiR1lvUlItQi1pVHp1VEZCUTBOT2xIN3lsNGMtVnJFX3doRGtwQkswZk1BT3ZjMFBRRTdUYUx0Q1R0WnNYLXA3NFAtNTl6dUZkLTdEX3l2Z2EyVUoxV3pOTzkxTU15eWIwWDg0aldualg2dnBIbFN4OG9Ibw?oc=5",
-      "fp": "中德举行第九轮外交与安全战略对话中华人民共和国外交部",
-      "date": "2026-12-08"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWR21ZOHoxSHJnV3JFUC03QUVyUnN3ZUlrOFVSZE0zNzRScENKV3UwbGZIOG8xVGpzcEZwSXVpdXlleUMxU2I3bU8wQU5ZMXQtU2EzRjUtMzg?oc=5",
       "fp": "ai数学能力太强anthropic全面封禁claude破解主流密码",
       "date": "2026-12-09"
@@ -1374,6 +1289,96 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kRzJmMmRFOUhDaklJSkRMRDhWem9UcXVmSHppU3FBRmdtQTRYbENHZkMzMlg2RU5pYVgtbFhXNkRTRmhEUDlmeVd4Nm14bU92a2RnYnM0M0VUdEltZTlnNQ?oc=5",
       "fp": "美国以协助伊朗石油贸易为由制裁中企外交部坚决反对",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tdkxEY2RvOGhmUnJEVEJ2ZnM3MXdqZW91QklwTS1kal9kUXVVM0pVMnRQeDA1ZE92UnJZbnlhQXlNZmhIWW9yU2xTVjFtaGtIa1V6NVgxN19mb3FoWlVrdzd3eHVkUDRBQ3NaVEJzMUpyMEJSNnFKTEx2ZlBGR3M?oc=5",
+      "fp": "claude56深夜登场能力越来越强禁区越来越多",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdlBQcGhuRm5NRWRNWlc3TE5nUXZrVUpWTUNJTE9xeWpTYmtzOFNndWJqRWZTbkNRVnc2c1hYc05iaDh3ZVd4Q2VQOVJzMWZvM3ljdXVxRHlHS3RpRjZDUVp2bDFJMDhBSVg3LWlIdy1td3BiQUlOSHVoVGNtZXVub0UxQWN1WXN2UWRrODNDbnJIQTA?oc=5",
+      "fp": "anthropic在claude应用中测试跨项目消息功能",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbGg5dXlfX3V1WEFzdDJGZ1FKVTl0YXJneU5xLW92ZkQ3czMxWHlzZ3c4VVRWNlJhLXctRURONTBXMW9KTGptalZDVzg0anVfSUxnZjlDRGhSMFFkRk9POHBtS3pNdnVONWZSc0NjMW4weGg1WTJrVk4xM2k4QkRkSmVXZWM2a1k3YXFSX2loWWVLUWxKSFpZQg?oc=5",
+      "fp": "谷歌推出geminiheliumai模型降低30的编程成本",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xOEdjN0VTa19MTkpnaHpaTGdHR1hjSkdvTUptSXd5anZwVHZtaEd5UnhMZWZHUVh0d0RLUkcydENZV2ZEaFI3ODZrMjJCblgtQXFVYXVrWVgyT0N3Yk9CZXJNRzFvZ1pMY3c?oc=5",
+      "fp": "googlegemini网页端合并聊天与任务模式用户无需手动切换",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xbDlMM0lPMXlQeE96SG1WakxsVGVXaHppZTQ3eW9saTZxTzVjVHBMYkUtdWdJUENSdk5XWC1oQ3ZjUnZVRmdFZG0tbUU?oc=5",
+      "fp": "谷歌gemini提高闲时可用额度对应北京时间4时至14时",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xVTJRd0lEaDZmcWRiMVlMaDhVbE5rWDgyeFFPSm4yVDc1bks2dlNiUE90dEZmaTJ6ei04VXZwX0NvQ2lCZ1JxTnVB?oc=5",
+      "fp": "openai金融版chatgpt全新升级成本骤降70能扒财报脚注还能电话会音文同步",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "fp": "introducingopenaivoyager",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BY3lCeXpWb1BIQThuQWstM3NpYm52NXdjbVp3SXRTQXdaSTNVMWluQV91ajR5Xzl0b0s2STZkVjVCdUJvSmxPQkpmZ3k?oc=5",
+      "fp": "grok机器人助手登陆imessage群聊里可它订餐厅定方案",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQaURraTdHSGRrVHVvakRCeWtHSFpUdk9BenBxZHkxNmVQQTBUOGxrTENpMlZlUUdVeDhISGtHUXVHcjNHTFh6bTEtTXA4dHpkLXNqb0JLd3VvblFvSlNOeGJMU1BrZXFPUmFMTzhaSHJia3JfRU1N?oc=5",
+      "fp": "xaicolossus排放达许可19倍ai数据中心环境监管警报",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aaVBmN09rT05mRWlWdVIzaDZWUW5yMHNKcEF2bHBnSUFQbExqa1g1akJ6N0g2N1RXRUFZcWpTYUpVZVctN0s1b29pOA?oc=5",
+      "fp": "deepseek包揽全球大模型周调用榜前三v41flash登顶",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04VV80aG5NLWYyUDAtQTRYSC0tOWltbFk4ejhITF82RmRzVDlTa2hfVmloZDZVTTVHQWEzbzRNSTZYYng0RGlueVN5NVZJYjdvT0habUxqQnhQZWNKdFlrYw?oc=5",
+      "fp": "deepseek拟推付费功能为何不走包月订阅的路",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUjk3UUgzWk12YjdtMmNZczZXTFRKQnBTMTZFSUZ1QmNsdkh5Z2FjQW9jRERYZXpKSUVmTEdjZ2FqLTB2OHVDZG11QWI1d09Hd1AxVg?oc=5",
+      "fp": "月之暗面发布kimik32flash与deepseekv41flash四轮实测对比",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01UEEyWGd4em1qZElmLVo3aVZwZ3FyT2xoXzVfWEpHYi1HN2QyX1JMd056VUlBR1ZHSl9DQkFjR2RsNUJWMEM5ZXR2MTlUbG4xaUp6MG1oanc?oc=5",
+      "fp": "豆包工作最新接入kimik32flash大模型",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkZHMzMzcjNfQ2VzTHJyQVA4RjdmOGxTcG1NQlJCcTktQ090dUwzSzFxcTlYRzVSUmkxa2NuX2VxeDhsUENNMWlYdWpuRmRCRDN2ejE1ZlUyZWlEd2F6ODJ0NDM2TkZCdE05T1V5SFpQeF92bm1JX3EtRkNiTnVQRUIzUHFybTJHZ2wtWQ?oc=5",
+      "fp": "重磅国产大模型企业minimax宣布与华大九天概伦电子鸿芯微纳芯和半导体四家eda企业合作研发芯片设计智能体",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DMjc1Nmk3clAtbVZUT2Q0RktzakZsaU9SMVZRX0lwSThLVlptLUpoeEhER3F4VlNtbV90VU14a2VnVF9SZ3c0VEZYWnNBN3Y0UUFhNFc2UUhKclNJMUdEWHVyR2txMmg4aElySmxjWDBWUUZHMXExMA?oc=5",
+      "fp": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议央视网",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CRTF6SFpTNXZkMWxWaWtKZ0dUckViQWNpWG95UUE3Qm9ObHlPRmJCcDJFN2Ewb01rTXhHRnE1YVA0TmR0QlZnWmlObw?oc=5",
+      "fp": "中共中央政治局常委中国全国政协主席王沪宁对越南进行正式友好访问会见越南多位领导人东盟头条",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hb042M1owUW9JTEJXQXVkOFJLNUNUcl85SFV1ODk4M1VtM1RuWjB1RVd2dE9uRlptRGNtR3kyRnlRZ0xOYWhCa0NVLUR4azNtTTI3dDEwNXBXVHNZa3BiVjY1U25VT0hO?oc=5",
+      "fp": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话中国新闻网",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnZTFWOXpsVkh4T0cyXzVPekJiVXF1Tm9zQmlidmZBbE82dWIxZm5nOTdzZVFmRkdpSVVyMGhhSHdoOHl3aExqeGFaeW1wNlZiTl9lSnpvUnd2T3FXeGVJRVp1cVVmU3JIeU1GdGNaREVWWk9wZlpKVjhtZDUxcjg?oc=5",
+      "fp": "外交部中俄双边贸易额预计再创历史新高新华网",
+      "date": "2026-12-23"
     }
   ],
   "learned_vocab": [
@@ -1850,6 +1855,36 @@
     "dynamic reactive power compensation",
     "automatic generation control",
     "blackout restoration mechanism",
-    "voltage source converter"
+    "voltage source converter",
+    "intransigent",
+    "quagmire",
+    "perspicacious",
+    "cogent",
+    "disingenuous",
+    "obfuscate",
+    "fastidious",
+    "expedient",
+    "indefatigable",
+    "inimical",
+    "salubrious",
+    "tacit",
+    "recondite",
+    "alacrity",
+    "invidious",
+    "mercurial",
+    "compunction",
+    "covert",
+    "surreptitious",
+    "vicarious",
+    "calcium looping",
+    "caprock integrity",
+    "pressure swing adsorption",
+    "ionic liquid",
+    "co-firing",
+    "supercritical water gasification",
+    "pore throat",
+    "carbon mineralization",
+    "breakthrough curve",
+    "oxy-steam combustion"
   ]
 }
