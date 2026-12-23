@@ -1,86 +1,6 @@
 {
   "seen_news": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWR21ZOHoxSHJnV3JFUC03QUVyUnN3ZUlrOFVSZE0zNzRScENKV3UwbGZIOG8xVGpzcEZwSXVpdXlleUMxU2I3bU8wQU5ZMXQtU2EzRjUtMzg?oc=5",
-      "fp": "ai数学能力太强anthropic全面封禁claude破解主流密码",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFSXB1d1hLaVM4cUY0a3RyaDhDQ2FNUXlxcmpmTTBjMG9tX0pXNWF0TmJZSjJqYjByRXhsTlRaZ0Q2TFloLVhDQw?oc=5",
-      "fp": "anthropic官宣即日起禁止所有用户使用claude破解加密技术",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "fp": "createandeditimagesinsearchwithnanobanana3ourbestimagemodelyet",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LMXA3ekp5WFRybERrTzhySUFWQjhYdFFXbTMtV2U0ZDVMc2xManBMWllpczl0MFJHT3hhVlBScHZBY19UODBEUVVpQ0ROQQ?oc=5",
-      "fp": "谷歌发布图像模型nanobanana3支持图层拆解与分层svg导出",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fM2NHREJFYkhMdllzenNQZXQ4TDRNXzl4Z3hjWk9NZHdOSHlrdlM5T1hGZDVCZU9DRU1tSUxHOEpqRzNCYVZHQl9tX01adw?oc=5",
-      "fp": "openaidots专属邮箱上线pro及以上套餐用户今日可用",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zeWgzNi1faWJJX1ZKbzFuMFNhclJjYUx3NmNlLUJrOExwWkJOTUtvQVB2T05LWnlEZksxZUtXTVY3SE02cU1kSWpvTUo?oc=5",
-      "fp": "openai承认矫枉过正修复chatgpt不愿主动称呼用户姓名的问题",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YLVgwcE1jamdUa2RHSmVQSXZIdEMzSkpsNzBqWjE1bUxFRVZXbnQ3T1o5V0dIcWRLWWxUVlU3TUFNLTI5SFVVeU4zZ2ZSU2hHV0NBNy0xWFpMRG44dmp1N01tZ1c?oc=5",
-      "fp": "马斯克ai已进入递归自我改进阶段grok是唯一用x数据训练的模型",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXBjSkQ1ZlM4NlRYd3IwTVlDQ1N0VDM0MzJ1Ny1panVGaUwtekpiRTNSVDdvdzBCWVJ3NzVqeE9qZzlLbERDbk9xbTdLUFdXLV9kYm5JWE04dWNaR243ZXJ6VnlfRXdGcTFMWDRyb0JwS0ttQmhwd3J1LWhBSFBKTm1DMktWVUhRZVh1TA?oc=5",
-      "fp": "纽约时报就grok版权问题起诉spacexsi",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NamJGdFdNM2hKTFFoWG1vYlhyZGtQVVRhSldpZmw5MDVmdFhjUXVubl9JdGRJMXhwdVN6YUpQUTZGRVhMTlNjRlFZejhXS00?oc=5",
-      "fp": "三个月三次出手deepseek再投一家具身智能公司",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TY3BiMWlybGk0eEJZeERCTjNKWktpN21tc1N2MTRBYmJicnBuQ3hZQjdybE5sMkhiMlE3OXZWanZYam5kMGRUMA?oc=5",
-      "fp": "minimax发布minimaxcode并开源自测成本不到claudecode的一半",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jNFM2cXR4RjJ2SC14SlM1ODZuaUFxd3c1MWZSNXhPcmx5SVAyS3JlWnFoS0NRc290UXdQNzJjZllSd09TTGN6dDlVQU00RDFhRy1GZk9PSUg?oc=5",
-      "fp": "minimax开源mflashkv用国产ssd将kvcache成本降低约99",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/516091.html",
-      "fp": "千问创作上线happywan首次生成限时免费",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14bjZqT1Z2NEFkanpZeFpMdzlZZUxoc1BwcGxqODliekV3VkdzMGR5OEpVNE8ybjhCQVlWeW8wN3B6cC1kN2U1RUc1NHZQNS1xeEo1MTQtang5VUFiYkNSY2Vna1ZBMVYxdkpn?oc=5",
-      "fp": "中共中央召开党外人士座谈会",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41YkN6T0NTMmVPWGV0SzlQb0pDYVNtY2I0Z21zeV9ZZlpVTUlXZ1NrcWpPdWs3WDAyalkwY1NDMUJFQ1dpUlJtRmFfNHQ2NmpkR3ZxSEl1S1RLaXNsbnBnTFE2UzdEbmIwaXV0SjVvaHRPdEZ0X1RXbldB?oc=5",
-      "fp": "中共中央政治局召开会议分析研究2027年经济工作研究部署党风廉政建设和反腐败工作中共中央总书记习近平主持会议",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVEZfaUloSU5fa25fVU9ObDRkdkNVWTAzc2ZDZGc0czlvNFN5Z1JHWmptczBxQUpxM004QzdaZDg0c3JkbWFBY0NwOW9IMVktb1RoMFRhNUZzdTRyR3h0T1BWc1VKN2ptMkRNMDhObW1XaXJNSVE?oc=5",
-      "fp": "外交部中方愿继续为建立无核武器世界作出不懈努力习近平外交思想和新时代中国外交",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13c1NlU1ZMVHBVc0x0b2tTUTU4T2EwWXpFWW1kSm5ZcnNGcVBMUTJINlcydXFKZEJMMlpaTDBlR05yRFgyUHZPRFZ2ODBjbDBEdHlpQW84Q0pIdGRCQ2NpLVhmMkVLOGZtRDQtSlFn?oc=5",
-      "fp": "赵乐际会见波兰总理图斯克中华人民共和国外交部",
-      "date": "2026-12-09"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcVJoZHl4OUEtak1Ec2RkWE1YVTJ1X0xMb0h6NzIzd3lRbUExV04tNFpwN2x0cV9ONVdwMzJoMW1ZLUl4SUFYdmxHLUpHYnRVdlZuRFdTM05USWwwd1E?oc=5",
       "fp": "anthropic推出explore页面可将别人做好的ai工具直接拿来改donews",
       "date": "2026-12-10"
@@ -1379,6 +1299,86 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnZTFWOXpsVkh4T0cyXzVPekJiVXF1Tm9zQmlidmZBbE82dWIxZm5nOTdzZVFmRkdpSVVyMGhhSHdoOHl3aExqeGFaeW1wNlZiTl9lSnpvUnd2T3FXeGVJRVp1cVVmU3JIeU1GdGNaREVWWk9wZlpKVjhtZDUxcjg?oc=5",
       "fp": "外交部中俄双边贸易额预计再创历史新高新华网",
       "date": "2026-12-23"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfbzlwbWlQZk11VGZJM3hXQmJPa3RDR2JCUzBKUjk2WVhxa19TYTBNQXFmOXJTZFd2N1hBWWV6b1lwb2hETXc0SWpJbWczTUk2WXkyMkFWSnJEeFdiWmFMYjZPQ2NWWDB5UlBqRXkzWnZoTDBhYXFJZmR0d0xIOW8?oc=5",
+      "fp": "claudecode开发者称软件奇点已到来anthropic几乎全部代码已由ai生成新浪网",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GdmRvdUtBU3htVmg0aThUbkNFM3JKTm1hRFRoTi1XV3pNMjJ4TTZwdnFLel9RRHh6WjBCM0Jwc1c4QjBtbF80SHhlYkhIUFFXSmkwODBRRHVxRThvT0RILW4tN3VmQ3BGNS1kWU1WaHVlQl9SUThr?oc=5",
+      "fp": "anthropicclaudeopus56被曝大范围拒答科研问题遭数学家集体吐槽手机新浪网",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93N1hQelBzeWRJUUpPTmUxanlyRVpQcHR2d2N3cWhzRE84VGhJVm9mN1drelA1S3I1XzRndHBZbWZfRkw3LTJBS05Xdk5VNGIxMVY0WHlBeGlxNUJ5QlJz?oc=5",
+      "fp": "谷歌antigravitygemini37flash让ai从聊天变成自动化执行csdn",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Jc3VrQnhhNmNNekZvUHQ4NnZibWs1bHBnVGJqNG9sUTRCWnlqRkE3V3dtakdHMjlfYnJQd3RWUHBMRndRUjFTczMyaGpUc2xwb2QyVHJ5VQ?oc=5",
+      "fp": "谷歌开放gemini4订阅额度试点支持openclaw等第三方工具产业链光通信pro",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "fp": "thenewchatgptforfinancialservicesgetssmarterwithgpt63astra",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE87SzhENllzaXg4a2pHVnB1ZlItbldKZ2pFTkxsSUhVbjNKam41V3YzNWM2cnJ6OFg2RFpvZ0UtWkNaVVBXMDMzUkdVVVc?oc=5",
+      "fp": "openai为开源维护者提供6个月chatgptpro凤凰网科技",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xclIxZVZVVERqalk3bDZub1RMODZjWGRsMVpkWHJ1V3dLMDlHYWlFSzNOSy1pbk5CeHhGWWN3YWNURElCQ1ZleUVkWTN1WVhJUW9LVjBEaFh0NHZXNTgtTmY5Vktzdw?oc=5",
+      "fp": "stripe为xai的grokbuild推出官方插件集成11项开发技能及支付服务tradingview",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KaXJ5X1NYRG1JQkluV1YwRmdlSE83WFR4dXZiQlRHWVNEaUlWLWkxNXFYdHRGQkF5bUFmVnpucElueTN0ZXlkN0JDUGxBUVVKTGpXRGRvTnJ4RzQ2ZFZiZy1fQ0tkdw?oc=5",
+      "fp": "grokbot正式接入appleimessage提供群聊助手功能techritual",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MaTJ0SGxqMFBPTHlhNmlNa0FaX1NUU2pkRktyMUVJTU51U1pXZXZIa0pDU0NNbzZMUmh6c1B4dnVTVlNzVDBTYTdzQnJTd3FlLU54Wm9R?oc=5",
+      "fp": "字节火山引擎发布seedance26豆包大模型词元调用量增600微博",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE88Wnd4SGJNR2JTUTViQXNubUp4eUIzUU5ocjlkSlYwbTRqYU1hZ2NOUEhJVzduOXpIMWEtdU1XWWFyQnRtZUZmb21nWGhHb21nOGtneg?oc=5",
+      "fp": "deepseek拟首次向普通用户按量收费免费额度用完后可选付费继续使用虎嗅网",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ILWF0NjhYMXphZXhhdmlEYk1tZjYzcnNsOXNaTlFTZjZFdkRSODlmdkhlNElOV1ZvckRLWWNSU05tS3RGX1dpalI4ZHhmVHlmTGl1SVpORHRKZFNnSmIw?oc=5",
+      "fp": "deepseekv4flash与豆包深度对比大模型api选型与接入指南csdn",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42Y1Z2T0c2RkNXTjN1X0M3NE0wellRUlA3VFNReFBlMVd0UFNka19EODU3MWltd2lGcnI4Rlp0dVFmQUw2WkR6bA?oc=5",
+      "fp": "kimi第一个flash模型来了能力定价对齐deepseek最适合干活的模型智源社区",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lVG4tSTQ5SkIxcVd0X3J0dVpIeWhOcHl5MTZ2Q1VCdE9pYlhoWUkxQTJrZTdRWkg0WlRwbTd1b0xENGFGbmRSQXdRdVhibzlINEkzR0QxT01sRjV3UUcwdTQyaW15c0FaUHRCRUhjQ281bXk1bGJZYkpIOUswdw?oc=5",
+      "fp": "中共中央政治局常务委员会召开会议中共中央总书记习近平主持会议",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tTDI2b2FSS21PcFFFYkFieUxnZXp5NTRBNUtVRElNZ3FYRm1JdklLR2RSOHBDTUtTcXZVamlYNV9BQXpyMzdKVFREZE4xNXdvX205bkR1cVVFeGZjOUtLVjdn?oc=5",
+      "fp": "习近平对全国老干部工作作出重要指示",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3Z0bjVlbFgtOEhVMzZyUVNoYkxxZjREYTcyd0NqdjB3aWdEUE9MOEVnTXByNnlhUXloVV9zTmVoN0cxay04eDFzdmpsWDNUMkxGbU5OMWk3TVRsa1Uzemw2Q3NxTkk1VHUweDRUNGg2Y0lKS1JJcFdYTF9ITlM2SmVKalk0Y1VqZ3U2YU1PWmo?oc=5",
+      "fp": "外交部发言人介绍澜沧江湄公河合作第五次领导人会议有关安排中华人民共和国外交部",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSjdFT1pYRzE5NTlWdlAtTjlzYnVvUXRoMFcxeS1jS0syQmRUMmNCUVB1czVrNm9aeGJXWjJKMDZINVJIQkx6Q0poSWc0WHl6U1JScXZPWW81U1RhNkp3R05uZ21JLWxqMk5BODFfUFpZRzJJRFduUkZmTFl5RTY2Tw?oc=5",
+      "fp": "携手推进中埃命运共同体建设大使随笔大国外交2026年度回眸人民日报",
+      "date": "2026-12-24"
     }
   ],
   "learned_vocab": [
@@ -1885,6 +1885,36 @@
     "pore throat",
     "carbon mineralization",
     "breakthrough curve",
-    "oxy-steam combustion"
+    "oxy-steam combustion",
+    "in the vanguard of",
+    "intractable",
+    "stymie",
+    "enact",
+    "at the behest of",
+    "lose sight of",
+    "dissect",
+    "tendentious",
+    "run afoul of",
+    "in deference to",
+    "derogate",
+    "plaudits",
+    "insinuate",
+    "give vent to",
+    "expeditious",
+    "intensify",
+    "venerable",
+    "bear the brunt of",
+    "perseverance",
+    "leave no stone unturned",
+    "pressurized water reactor",
+    "reactor core",
+    "spent fuel pool",
+    "passive residual heat removal system",
+    "thermal-hydraulic performance",
+    "coolant channel",
+    "control rod assembly",
+    "neutron flux",
+    "subcooled boiling",
+    "void fraction"
   ]
 }
