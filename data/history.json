@@ -1,81 +1,6 @@
 {
   "seen_news": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcVJoZHl4OUEtak1Ec2RkWE1YVTJ1X0xMb0h6NzIzd3lRbUExV04tNFpwN2x0cV9ONVdwMzJoMW1ZLUl4SUFYdmxHLUpHYnRVdlZuRFdTM05USWwwd1E?oc=5",
-      "fp": "anthropic推出explore页面可将别人做好的ai工具直接拿来改donews",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TQmI4dFp2Wl9qQmo2R25VaVpIbjdaQWFfd1d6d080LUVaNjc3clAtQnZ4ZTFWV3pkMEpQMDFvdDZxdm5oTDlVSQ?oc=5",
-      "fp": "太炸裂anthropic二季度营收达逾115亿美元同比实现14倍暴涨财联社",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWRCeFpWVDVuY3pLV3V2TzgwQzVOMGFhVllmWmxQU2FQTGstUl8zMVI4S3NFLXp0Z2ZkWFNJVnh3dXZ4azYyRXJMTnQ2ejBQVTR6cE1kRXZsV1owWjhuRDB4eUhXb05OWm50SENZUVBkZ3NHSUpOX3RCM3k5TGZPX0Z0bnJCd1l6U0ZqM250dEdEaGFaVWI1TlZrRXdETFF2ZG1kbHFneV9kUjY2V1ZLXzhXdFRtdHcyY0N6WnZvQWNleHM?oc=5",
-      "fp": "google面向全球推出geminiagent支持接入openai和anthropicclaude디지털투데이",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9keV9QZ2ptd2p6cjAzaHNiT0U3d2VtYkdIclBSWTZ0UDRRWDc2S0txdUMwQzM4dVQxZjN0dklEaWJ2ZkF5ZmZSTUJ6VTdJMzRvdTBCc0tBSGJud2JLYV9fWVRvdW84Zw?oc=5",
-      "fp": "谷歌aiultra推出试点计划允许用户通过第三方工具访问gemini4东方财富网",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TMlI0RnhJVnJVdDBEeEhtZ2NvcDdwOHpGaVBXUHJvWExlVmJlMXhiX3FyYjR4TG1NOERxc2diU1c5anlZV051bA?oc=5",
-      "fp": "openai公布研究数据一次chatgpt请求耗电033瓦时耗水0002毫升凤凰网",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "fp": "howmazdaandopenaiarerethinkingautomotivedesignwithastra",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82ZTNOaEM5NG5VbjRWQXY2Q2FxS2RvMlQxcXFaUmZYLVAyMEV0WlNwdjR1eER2MWhMeGFNbGZIQ2o0RmVxTlVOX1JfM3kyblpnb19PbHhYVGlRNENRREVWRnhUN3lTUQ?oc=5",
-      "fp": "马斯克ai已进入递归自我改进阶段grok是唯一用x数据训练的模型tradingview",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ydjhwZ1RhVzlrMFJQYWpVeFRfTVJYZjVHX2R0UTVMUDhfbWYxNEl0NEVDT2MxUlVObWpjdW5jNTJ6dHFyNDh6NEJZZ2p4SzZ2bkJpeElR?oc=5",
-      "fp": "字节扣子12月11日更名trae轻量版会员积分双端通用旧域名明年1月停用blockbeats",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA8bGJIZWpxa0pXc2s4YTVBNG9LdHZOVVplVW94RFJ3cWhpb2hNNUhPd3dDUXZxQlE5Y2RBMk1Sd2xLY3BuRnJZWWJHNGVjQQ?oc=5",
-      "fp": "年内三笔投资deepseek凑齐本体大脑运动控制36kr",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wbVdXMy1mQ1BIMG5PR2o2WE99dnRtdGxGbVl4ZTctT3hLa2JWRlN6d3pSSHZaNkR1VXUzT0N1SjdxVy1BRHdxY1c5VkljcDFJdXZ6dEQ4NkJOUFFkZ1ow?oc=5",
-      "fp": "deepseekharness上手指南从零配置到日常使用csdn",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LMXZ5QUpkbHBwUDRIeExTM3g2RVZLUHIxd0ZpcG5BdnVZNzdHSUNXQWJVR1JSTk8tRGdfZXpwc0pZMnlCZDVJMlBUZWZFZWFZeUN4c1NsZTV4X2pZeFlwVEZBbmtXdw?oc=5",
-      "fp": "中国信通院全球大模型测试结果公布minimaxm4是前10中唯一的国产大模型wwwmrjjxwcom",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745937.shtml",
-      "fp": "世界最大直径高铁盾构机领航号贯通穿越长江隧道",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TVTc1MFNKd3IybngtQTRfc1RFcGkwVkFFdWlzZllJVlJaNlY4VzF2cXBSQ2NZRFAyT1MyQlBsQkZMQVhYNFotVG9YQXZrMncxUjNLT3drak1HRDZOTFdIc2tVS1NzUTVvTEM4Qmc5Y2hVOHFKT3c?oc=5",
-      "fp": "视频国务院新闻办举行新征程上的奋斗者中外记者见面会",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WMGVYOVpWS3h6RlJ0ZWNZMW01dEdfMHFnTFBzVXc4YVdaeGJZeTYyZ0xBMS1LOTFKUVFheG9ROTljMmdKV1FSbFJkUzIwb2k1RXVJQmdYTFNvV2tIeE1GOUJVcVFGLVJEOGlJ?oc=5",
-      "fp": "外交部愿延续和扩大中非人文交流年积极效应",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1laXd6dkVGc1BTU0NHYk92eWVwLU1GNTdvTFFoRzcxMURsSXhJOWY5clZXeDEwS0tZcmRYUnZJb1pBN1VGOFVjRzNqaktSTlo1ckFBZXJEc181bVpYQWxRQXFfYkUzTFJsZERTUEtSeTRPckJXRlE?oc=5",
-      "fp": "外交部发言人就2026年人类发展报告答记者问",
-      "date": "2026-12-10"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90XzBLQTJSa0FYWUVyZ0F0SXBjZzJTQ2twZTI2MGZyaDNXVUZ3ak8yWDhjT0xVamlLcVVCWnZYdklwejZhcGt1ZzJGOFo?oc=5",
       "fp": "anthropic个人工作智能体claudeduet取消候补覆盖150多个国家和地区凤凰网科技",
       "date": "2026-12-11"
@@ -1379,6 +1304,91 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSjdFT1pYRzE5NTlWdlAtTjlzYnVvUXRoMFcxeS1jS0syQmRUMmNCUVB1czVrNm9aeGJXWjJKMDZINVJIQkx6Q0poSWc0WHl6U1JScXZPWW81U1RhNkp3R05uZ21JLWxqMk5BODFfUFpZRzJJRFduUkZmTFl5RTY2Tw?oc=5",
       "fp": "携手推进中埃命运共同体建设大使随笔大国外交2026年度回眸人民日报",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mZ2I2ZGJMRXI0aUdNcU93S0g1cEl4LVhTclNxc0dWY2RVZTFUYnZxQmw4M1E4bkoxNnRVd1NGQ2lGSHl6U3cyZktTWG0?oc=5",
+      "fp": "anthropic为claudecode加入跨项目通信支持用户不用再当ai的传话筒",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqRDgxVEZxR0JFYjRrQ2NjWXpvdnVTMWdwU3l6SkhzcEZtM0RPNkJHOHNvcGpRQzR6NXdqUWVNNnB5Nng3N1VPQg?oc=5",
+      "fp": "claudecode之父宣告软件奇点到来anthropic近100的代码由claude编写",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDhpWEw5UDZaWFJaYTVVUnhVcTktSm1pSjBidkd3XzBNVzA1bnFIV3c0ZVVjNzF0ZGZOdDJqWVVVb1RkRjVjR1lsX1lBQ1ozMGp2U0RaUElCbktUWWdwcGhiaEFKSENUYUhkTWFac1NZdXdfdllnWU55Mm1FRXAwd1huMXhGdzd2QVB1Qi03emVGNG1H?oc=5",
+      "fp": "google承认gemini3掉队用一年把agent编程能力追了回来",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OOXFIVmZrOXM2czBNaVA2cVBEYU1oM1dlaWxzckdTREQyVHhhemwxbkhiTE5KRGhCYTBMOEZWRThiQ2ZlTzRWRHJpSTdMbkhkTlhRQ3ZITnEwZk9pWWZWRHJ2bHZWT1VNUnhuQTNqUUw?oc=5",
+      "fp": "通用汽车携手谷歌云与gemini打造下一代onstarai助手",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oUFhpY1lVVTcxVlV2bHhYMk1pcXFKSFB0NGF1T1Btbzg3UW5LY3NvUEVDY210ZGNZcmEtZ0thdU5xNzQzZGphcGNMdmVyLV8zR09lb3d4MjZfWnkwNUlTcFF4cWpuQQ?oc=5",
+      "fp": "openai升级chatgpt与codex声音生成能力支持高保真立体声向所有付费用户开放",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tS2ttRURJVnhUNHhjQnVGOWloSWJaMzZ0UkxDUFlZbTJwUWVkal9aQ2c1dWgxT3JHMEh4eVJWaUFQMjZVTXRKa0FsWUg?oc=5",
+      "fp": "openai欲让chatgptdot成为安卓手机默认助手长按电源键即可唤醒",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXFxUWYweTdpUENwZTJrY0d3M1M2UUNsNDY1aEktQS1IQ3Vva19XR2hmWFloakJrSXIzMmRlbEhEcUduZEM1R3N1UUllRnV0end5bU4xb2F6ZnhSV0x1R2hTVW5TQzhWdVJnVmFHOFpsT0ptdkU0aF9DRVdrYlpNTExiNnpyclpuYXRRNE9HcUtUU054ZWhLWHhjdWJFejlOX3duS0JFT3NNUQ?oc=5",
+      "fp": "grokbot接入imessage可加入群聊协助定地点安排行程",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
+      "fp": "grokbot用户吐槽额度提前耗尽马斯克坦言ai算力太烧钱扛不住",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jUnhFRFJfYTFFTXNRYnp3UXNEYUx2Uk0wLWZRMDhoOFUybTE0WlozYmZfZEFrM3htYVNrZWJSWl8tNUY1ejdBM01jY3lRYzBBdldONg?oc=5",
+      "fp": "字节跳动大模型业务arr突破500亿元豆包大模型日均token调用量达400万亿",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fb0FYUm9MY21KQ09MNnpMRmc0Wk85Rlp4T0M3bHlTTzVYSkRNR1kxcXpGZTVkVk0xdm94Mmtmc094VDlPZTBkdUgxVjA0Yzdna1VwbUR3cXl4VndvZTk1LVU2VDRwY1dPY09fTHVkeFA?oc=5",
+      "fp": "deepseek包揽全球大模型调用榜前三新版本大幅提升能力",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TbjFnTVZXRTZhcVU4eE81Z2d6VHIzTW1JTk5rYUM0M3plaGxwM2dHRmEtOFZ3cmN5bGtaRzhnQW1vR1dYOFo2YVpGSFZYeGhpYllCYXBHN24?oc=5",
+      "fp": "为v41pro铺路deepseekharness新版优化多模型协作性能省钱兼顾",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3c2dXUHNuUlVJcVlEekNUa1RCNWVjYXJQajVPdXNWWVkzeFBGU3NGdTVucGZnM2FXYzBxMVAzQ19tVGlXZ1RieW9qMkpld3c0WVVZMi1vTk52WF9ZMC1PNGlma0I?oc=5",
+      "fp": "kimi发布首个flash模型较旗舰模型价格下降超85",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xUWZ3MUdBMU1vd3hMejFRblU2eDVROFkzcGg2R00tMURXQ0JJU2tiSlpIa0NrZ3pzNXFTRlRSWm0tTk5sUmVUSFVVeVIxdEo5RlFTU2RR?oc=5",
+      "fp": "迈向芯片设计智能化minimax与四家eda龙头企业达成战略合作",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmVDS2pkdEVzY1k0RllGNGtDVDBOTjBKbF9UWERfS1Z4OV9QdUlDOEFRYnFYRkw0RUxnTlhpTU82RldHT1pRVlpiZkkycHI0WDBER09faXNuYUl2ZDdHU0YtZ2h4eUgwSVpsS05KUkcwY3lkSHNkeEw3b3RDZTlQdmx5bw?oc=5",
+      "fp": "受权发布中共中央办公厅国务院办公厅印发关于做好2027年元旦春节期间有关工作的通知",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmMHMyWmM4cnJSLWtWSTdHSjJybkh2WlFNWmVSUXlzOFg4TEptVzBmbGZ1c3VtZkpqMVdPUXNSdVpJTjRKVFV6YkEyUHAxeVhjMGk0eVZKOXRmTHkyRTV0WWdJQzEtcU9KS0pGaDRpdGZ1QQ?oc=5",
+      "fp": "新华社央企资产总额首次突破百万亿元",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
+      "fp": "全球媒体聚焦外媒关注中国人工智能加速普及创新成果惠及更多民众",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+      "fp": "特朗普称将在几周内决定是否对古巴采取军事行动",
+      "date": "2026-12-25"
     }
   ],
   "learned_vocab": [
@@ -1915,6 +1925,36 @@
     "control rod assembly",
     "neutron flux",
     "subcooled boiling",
-    "void fraction"
+    "void fraction",
+    "juxtapose",
+    "take issue with",
+    "dichotomy",
+    "unassailable",
+    "inscrutable",
+    "circuitous",
+    "amplify",
+    "trenchant",
+    "quandary",
+    "prognosticate",
+    "sporadic",
+    "unobtrusive",
+    "transgress",
+    "relegate",
+    "vociferous",
+    "pertinacious",
+    "conundrum",
+    "inundate",
+    "give credence to",
+    "lose ground to",
+    "cascaded heat recovery",
+    "absorption heat pump",
+    "ground-source heat pump",
+    "vapor injection cycle",
+    "refrigerant glide",
+    "combined cooling, heating, and power",
+    "thermal vapor recompression",
+    "organic fluid expander",
+    "thermoelectric generator",
+    "pinch temperature difference"
   ]
 }
