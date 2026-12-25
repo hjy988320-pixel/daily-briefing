@@ -1,96 +1,6 @@
 {
   "seen_news": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90XzBLQTJSa0FYWUVyZ0F0SXBjZzJTQ2twZTI2MGZyaDNXVUZ3ak8yWDhjT0xVamlLcVVCWnZYdklwejZhcGt1ZzJGOFo?oc=5",
-      "fp": "anthropic个人工作智能体claudeduet取消候补覆盖150多个国家和地区凤凰网科技",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sSnBMS3VOUXZLV3VVbXBRc2s5Q2tNUmdWbzBWUlYxQ2M4T2NJTEZvZm1iSFBGOG1ZY3FGcHRnUlRQN0dkeUg1bg?oc=5",
-      "fp": "anthropic上线claudeexplore页面支持企业内共享与复用ai作品品玩",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tOVR4NHlxb2p3bWxWenRIeE5iNEp1X2hicFVhSmdxaFNWTmZReGVxQmF5RUNkMDFSZXdoc0phOVV4eUlnWTJObQ?oc=5",
-      "fp": "anthropic下令全面封禁claude破解密码智东西",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0EzbnNDWmc5UmJoZU54bTN3cDZaZXlfMHZqRk9aTnE2bF8zVWxvM09fMUJQb0pCODBWYnFWd2hiLUUtbTNpdHdySmpvekVpNmJ0ZnUxUHh6SGZ6eE91aFlQd2JWYWV3NzJRMUhTcm4wY1VmZWd3OFZGcWItRVBRYVo3VGJOdy1GbEwtZm1WMTJvMTdoSVotZw?oc=5",
-      "fp": "google推出geminitranscribe模型支持实时音频和批量音频处理uniteai",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXbEVYQXBqWGZGcjBjR0tTZ29IQlFqa053M1gwZWpLbXhVMmFDNVZBeFlVYXpMRGt4VUVNaEphNko5VXFkbnMwaXVOaTlUZjlHaWc?oc=5",
-      "fp": "谷歌面向职场推出geminiai智能体人工智能",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "fp": "tryyourgoogleaiultraplanineligiblecodingagents",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "fp": "reconstructingmolecularstructureswithai",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "fp": "openaiandmoonshotpartnertointroduceearlierinterventionstohelppreventviolencerelatedharm",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2g4QkNENl92QTlCVF9HX3ctVlgwQUxWQlloTnpndXh1VGdPdV9ISnRWRzJTMzRmTFM0Q2pPX1dQcmhPazdndlQ2QzB0QmdZVzd4R3E2T2tmSDJhSkhIT0plQl9QNHNUelBoa05VSFA2c2p0YmlHWnFCZ0JZaktJaENQWVVMTnVCaHBXRW0xajdnU01DODlJaVNB?oc=5",
-      "fp": "ai应用霸榜苹果appstorechatgpt蝉联免费榜冠军gemini跃升第二富途牛牛",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9reEVoYXNpZ2ZkVU9MemxoSUtHTTA0alhYSGdSa3dnTHRKVzU2Zm40akEwQWh4RU11S0tlWE5IN25GUDBVU3lrODlaVjBobk9JUzRQWm1OSm1kY0ZiR2w3OC1vWFYtQQ?oc=5",
-      "fp": "xai推出无代码语音智能体平台voiceagentbuildertradingview",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEg3RXphQ0NJTFRpa2N4cWFJdkdZVlFNcVk3SGFJMlU3ZzRoa1lQcUsxUHF4R2RLMlcxd0h0QWhyb0VzZGlNam5EQVByVUp1Q1RYcmZqeERiT0JxWVZBMjRMcU4ydE1jOWdZU2Qwb2ZLOWlCUzNtdEdkRk5CWU1NYWpsSzM0MzNT?oc=5",
-      "fp": "中国大模型调用量连续32周霸榜deepseek拿下两项第一sohu",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UmY5dXQ5SEptRjNDdkJQbFFpaWFaVDVKMkNkNklzeTNQekUzdDZNaS1nZlZLeFB1Sldtb3ZDQnEyakprMnRJTGF6eGs3QTc4eEE?oc=5",
-      "fp": "deepseek们下场大模型公司为何竞逐具身智能大河财立方",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "fp": "kimik31properformscomparablytoclaudemythos5onournewcyberranges",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U0hXbm9pS01UYkVrdzN5dUVId1BBR3hYbktFTzRlRHBUNEhWYjlqUHZCSW8tOHRNZ3hPTnVtNlozX3E5cXppR3QzMlVSZDhPbmVjZl9EVkU?oc=5",
-      "fp": "便宜好用的国产ai又上新kimi要推flash大模型支持国产ai芯片驱动之家",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13RnZFZnN6eVZzT1NoeG5VSGVwV0HAaVTQ1V1ZJaWp3WURQUWVURWZtOUlzbWV0eldGbEVIY0FQUmkxVlFJOUtDc2ZVWWNibzNhX3RIOHZuVGhR?oc=5",
-      "fp": "中央政治局会议推动消费扩容提质促进投资止跌回稳中国经营网",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zUjc0djVnYVl0VGxnR0Z3bmNTdjBWSnkwdm4tNDJYbkNqYldZSnpjTF9VN3RWMkYwc0dOaDRoMXo2aVowQ1o3MVpORjhGSmR4U0ZuQ2g3UVRlN3c3MG9taW05OVc0TnVqaE56a3NTZ2dOdw?oc=5",
-      "fp": "国务院释放重要信号城乡居民养老金有可能会持续上调新浪网",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsWmJ5Zk9sZlZOc3d0eDk0TWxhdFNDSmQ1LUtDMm5BVTVfdG9ILUNTOGphaUVMQ2RIZFZHZk02YWMyZm5rTmI2UVVXTUg0RDJNQUthN2VRWlVmcEV1X2d4VGJvOEtaS2Zu?oc=5",
-      "fp": "普京发展对华关系是俄罗斯外交优先方向中国新闻网",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OT0c3STg1VlRTbF9qTHBzWUZBRGJtT01ITmk5bjYwdzBQZ0VwTHVxMkg1S2Ytb2xrZTBGWDBZWnJRUVhHdklCN2pWU1psamZ5OTdDOHZaQjhnUQ?oc=5",
-      "fp": "外交部中国坚持人民幸福生活是最大的人权上观新闻",
-      "date": "2026-12-11"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fSTRldDh5S1F6T004TVFJbUJDZi1IUVJuZWtZb2g5cm0tblg4Mi1TMFVZY1JQb0pYNXN2OEdxcWNsTDNEelFsZWh4Yw?oc=5",
       "fp": "anthropic结束claudeduet研究预览向150多个国家的付费用户开放",
       "date": "2026-12-12"
@@ -1389,6 +1299,66 @@
       "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
       "fp": "特朗普称将在几周内决定是否对古巴采取军事行动",
       "date": "2026-12-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jYjgtb0xLbS1kNUN2dWVuUDItLVJsSEtlUUVPTU1yZDRaendvUFdjQXItVWdBalBwUVFYbDNscFdjOTVDVmYwU2Z3eEZfMTV6S1F4OUQ0NlRPVEV1THV1ekl2SnBQcjVzVE5EVjhIMVY2UDQ?oc=5",
+      "fp": "magpie教程让claudecode和codex接入deepseekkimi等第三方大模型api",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "fp": "claudeopus56writesasynthwavedemoforthreejsc64286andatariste",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94eWtGUUhWVnc4UnJQY3hWLURXVTZsTXAyWVlweGNhVUxIa3V2TkIzcGw1LWlSVVV0cjVUNWFKT2RobjFwQktoNTJWM1Fzdw?oc=5",
+      "fp": "谷歌在圣诞前夜重置antigravity中gemini配额每周刷新时间保持不变",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lZXQ5dmVSQWUzakFJSjQ0UWpvNFRvZnFKdHN6OGRxbkJLZmljc1p2UGdaUUtvYXk2dG4tNDYyeXZfUWFqbmMwUQ?oc=5",
+      "fp": "ai端侧布局再进一步曝openai联手三星正开发语音唤醒功能",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcDhPTWdyc0ZfRzBTVlZrcUExZC04UFZFbFo4NVBPMERfZnM4ZGdka1BDYVd6QlNJN1U5c1duaXM0LUlzYlN1MkFvRG1DQV9nX0xwNFJLN1dsS3hGOWRuWGhKRkp2RlNWN1VyOGV5UlVPaHYxOUtVUXRCUHBrcFQ3ZUIzRUNOZXdWYVNnRA?oc=5",
+      "fp": "马斯克grok48将采用18t循环模型圣诞节后推出测试版",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1weTA4bHRxS0NscFNtNk02WlpOZXd6SUctbGtJOVkyaU1JY2hmQmNNZ3ZNSkk5dl9HNGdQZmxrbHRyeC1JaVBFc3RGR3lwLWVrNXdnMzBITnRBSEVaeDQ0?oc=5",
+      "fp": "deepseek新模型深度解析高性价比大模型的工程实践指南",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wdXkxT1YwaGFCWHk1dFFfdXJUb2RSa3ZCTkE2TS1tZ3hhdDY3VnE2U0NJOUw0Y3ZiZ2Z1V1hEZFN6RE1ESXYyRDhSSXN5eGNvdXBoOTd2S0RGeGEtZlEzSw?oc=5",
+      "fp": "deepseek修同一缺陷费用差44倍闭源模型溢价承压",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdmFWWU1sVVZQOVdQRmptX1Z4X2RySUJpeWZBa1VTYzhzMTlQNGpaZFZacTQyc0JCV3FCVU5ZLUpfY0lxbEVtT000MXNKSTlLRWlITE5iOC0wUTQ?oc=5",
+      "fp": "实测kimiflash定价与deepseek拉平补齐小模型缺口",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVU3NmVsb1pQZlFUeFZOeGJaeHNUNlVaTEF3c2Z0OWZMckZNXzJlX2xrQ2cwMmdzWS1xeVM0T0ZzOG1SRGJJOUZLUXZTbXpDc3puM3hCMzJIbHhxVllDd245TUc5NTMwbnBBRlRtVG1PVk5ZR2NfSFFNa20zWVZxMlEydlB1UnhjX0VQc0VB?oc=5",
+      "fp": "中共中央政治局召开民主生活会习近平主持会议并发表重要讲话新华网",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhWHlSTlJXSV9vZk5oazgyUk1jTlFLaVRUVWpZTkF2YVcwdzZJMGpJTkJrUlJVdkpfN0MwcUhzeVI1cmF6cUJValVGNDVQaW9GZFFaLTU2VkVmV0dOdW13VlBXQVpPaVhVYVVGSzF1NEpqQWlpYURTWg?oc=5",
+      "fp": "中共中央组织部下发通知要求在元旦春节期间开展走访慰问生活困难党员老党员老干部活动央视网",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqa0R5RUxaSWVGRjZwT0szNzRRbDlsc3pBMnBObWxlaGRRc2g1YjZrdjN4Mm9yOEhrRnVFYWd0RE1XS1dMV0FSZ3hCMkRNc3Z1bmFmWmhfTGhWVGNRNTZpUmhvalMtR25GTEV1bjJ6QjhBSi15?oc=5",
+      "fp": "元首外交引领中美建设性战略稳定关系新进程谢锋大使在人民日报发表署名文章中华人民共和国驻美利坚合众国大使馆",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUF94YkNVRnlsS2xNSmozUFN2ZzFNUzBKajFLSVYxS250eGxfVnBMUW5XeFk0MW51WVBPSE01TzZIVHpUTGg3U2oxYlJFc0JESGRmQ3hZcTd5R1MwbVowa1g1Zl9qSzR1RUg4bnlMNWtDXzlFZ0ZOYWR1d1l0bkk?oc=5",
+      "fp": "外交部美方应立即停止对古巴的武力威胁新华网",
+      "date": "2026-12-26"
     }
   ],
   "learned_vocab": [
@@ -1955,6 +1925,36 @@
     "thermal vapor recompression",
     "organic fluid expander",
     "thermoelectric generator",
-    "pinch temperature difference"
+    "pinch temperature difference",
+    "predisposition",
+    "inefficacy",
+    "disillusionment",
+    "understate",
+    "precipitous",
+    "indictment",
+    "admonish",
+    "impassioned",
+    "polarization",
+    "confluence",
+    "reproach",
+    "surmise",
+    "unyielding",
+    "make light of",
+    "take a back seat",
+    "by analogy with",
+    "cast aspersions on",
+    "vindicate",
+    "clandestine",
+    "disavow",
+    "boiler blowdown",
+    "thermal topping cycle",
+    "deaerator",
+    "steam reheater",
+    "district heating pipeline",
+    "process steam",
+    "extraction-condensing turbine",
+    "power-to-heat ratio",
+    "steam separator",
+    "boiler thermal efficiency"
   ]
 }
