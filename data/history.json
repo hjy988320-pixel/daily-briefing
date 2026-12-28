@@ -1,81 +1,6 @@
 {
   "seen_news": [
     {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YLW5tci1RaEQtS056MWluSW5BS2pXM3VfekNqSXVBaVN6aTVPdDcxY2NWenh5THl1cV9GVHhQaDJvLVE4eE5UVDRNNUVWWWF4bjVCbGVrMU05QWZwcVJ2VXF6cXZFZjJORGdMbURQdWhXZw?oc=5",
-      "fp": "anthropic宣布开放ai工作智能体claudeduet手机新浪网",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTV9LWDdpY3JFamxndnctRHVqRUJqRG9DeEg4SjMxMk9ZRzRGQ2JGdmRDM3JRT3BnQVpISXhqZlFGUGlkRFljaGJYQmZJMDh1bXlMSjBrMU9ydzVpX3Ew?oc=5",
-      "fp": "raven多智能体协作编排工具让claudecode与codex高效协同csdn",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkl5ZncxMjdORnlLZFZTeF9KTklFYXpWQkdyTzlmMTFPNEpuZDAtWXhQQU1hTFkwLUhyc1RzaERtVXUySHh0djcxcjFOR3BhcE9WQlBzdmpDNkpCT3dfZFY0cGoxNm1kOUFjcmMtSUFUZXhFLTVJN1l5dF8yXzJlY1I0cUgwYnVvOWhIRQ?oc=5",
-      "fp": "桌面版chrome迎来gemini更新支持引用文件与自动化技能创建sohu",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfZDJNYS1teVR5OWZYZ05RcWk3RTgwb25IOWFDMDV0SURMdEQzU3ExS0ZadDdiQzJOR1dsZEgtbDRXM1ViT2thbW5xX3dyVVA3NkE?oc=5",
-      "fp": "谷歌开放gemini4订阅额度试点支持openclaw等第三方工具sohu",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMS0xWRHR2YlhxVWF0Qi1TZ21oVmxDelI4UFZQc0FTRWg0ZFF1NVB2RkZFNnYtTDZUaTZDZ2VmOExRR3Z6S0h3ZGxhQk9XbWI4SktIME1UWFk0SnZ6NFI2Yw?oc=5",
-      "fp": "openai发布gpt63astraapi定价与前代持平滚动新闻财经证券之星",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRElZQTB2cWpyUXVHbDBHQTUyQXNSSldJUTl5dFExQW8yT3Z0TkpYZzV2UFhNd212THBKVVFTYjRUQ1U0ejNjTGxLVWpSalFncUJtcFN1ZUpBQTBNNHNJb0JUS2RQLXpSVkhyQlo4X2ZRcF9zRnlyTDJSV1pHUzF1cGVnVDd0R2hja0lNcw?oc=5",
-      "fp": "chatgpt开发商openai在华成立首家子公司落子上海自贸区sohu",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV_yeUxPTnE0aFFyYzc0dW1sYl84QTdKcW82c3Fvb1Bya3hyVGlpX1M5SDF1Y25HaGRkVFpqZDdKbVNxZVRrQ0hPWU1yWU1nSlFneHNxcUhjb1NIeW9TX1J3YTRDenE4c1ZuTXVXM3EzY0pGWnlsSGpqLWFwdTRHcVp6UlNCNkJfcnVMRmU3X3J4bVpfZHZUMTlJVXdsTVdCcEEwdUNEa0UxV0EtZTlTWGxhb3FXNU16OUVodw?oc=5",
-      "fp": "musktoutsgrokbuildasamdcutsamonthofworktoaweektikrcom",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRFd2b2NMSW9uMDA0dVJaRXZ5OU56NnVlOUMyV0M5Y0stRW83cWdKdUxZVTJwLTJVYXVWU0NEcDlKcnJoUmZ3VDl0dTk2X2lyaFh6OTZuRm1kNE5LVGJDVGtn?oc=5",
-      "fp": "ai办公三国杀千问办公登顶workbuddy退守豆包工作狂飙潮起网",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qNEUzOUw1TTZTbDZxaG1KVkYzd1V5YndQWjJQaFQyNFNzSUtrY0hZUkQ0VUJkV2FkTjl1cWR4OFNNX1d0eF9QWVI1M0tzRzVtVjhaTW9LcGNxcVpWbFpz?oc=5",
-      "fp": "deepseekharness从模型到可编排多agent系统的开发框架csdn",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95aEtud3JBM2dmUnhDSjlUNTRIYkxFU1JCaFo2N3h3dVJkWkFGejF4QXhQZHJ2WVd2c3AxNzV6Um5hcGRycjFiUkxWOFlSZnM4VVZ2RzN3dEktN196THFv?oc=5",
-      "fp": "deepseekv41flash在workbuddy中的架构升级与能力落地csdn",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KbjMzN1Zia1liMHRMcnd3RE91RGhxTDFsakJSRUE2RjdOcTh6OVJtdy1FcFB4OHpta21JMkpkMFNUWUgtUzMzUXQ5dkhtU2kxNExGaU15WFZEOFVOT2dB?oc=5",
-      "fp": "kimik31pro面向生产环境的工程化大模型csdn",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hQ1FoQTlTTXF0TDAyekVtM2tzVnVwUE5BaE9KQW9iZmVJMi01TzB6YzExVmt3cXN1T0tBS01hSXFpVDVLVDhiTTk2MVdjT1ZKUHBsdWFLazlBNkRSR2N5bDlqdUl4SVZnSWp2bTl1VjBqS1NuaEE?oc=5",
-      "fp": "视频中共中央国务院在南京举行2026年南京大屠杀死难者国家公祭仪式cctv节目官网",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oanFjTER1RlYtVWhvemw3QW55RlRBWmZfUkxNdVVnVmROT2pqWFZDVlBveExRR2RXZGo0ZmJNS3daUS1Dd2I2VXFCOFd1dDhmb0o2cjBuSVFuWXl3UHBTczBCUEkzR2o5TWtKSU5La3BYU2dXOGg3NXdwX1NKajQ?oc=5",
-      "fp": "李强主持召开国务院常务会议人民日报",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03LVBnTGZ3dnRFZ2lzTU0xaU1lNlRGS0VhZ0JRN25NUmt0SXJxTVRycEpjQjFBcW5iMHIwTzNjZjhwSVN6U0ZrM3dhd0RZcDhCbDMySy1oUDFyXzNKUzVN?oc=5",
-      "fp": "习近平将赴美国出席二十国集团领导人峰会习近平系列重要讲话数据库",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0RJN1hYeDhYTVFLb3BmRnB1bTRIRWI5MjdmN1dLTXgxLUViUG1GVmtEZGVsWS1xeDZnNUNJMmJ1WjVEaU5sLVVFMlgybnkzWmZvOU1OLWtfR0R6YTYyZzU0VE1kc0o4dk5CcXpkOW93MlFGckFuVG1FbzdfX0YtaGxpLVBKWmdjSU1sSjZqTDZaeWdsLWExMlhfZUpWN3M?oc=5",
-      "fp": "外交部和平来之不易战争不能重演tdm",
-      "date": "2026-12-14"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kODlHa3l6YU9jcHpyS3ZDbkVmR0hhTjV5aXBJMGVXbkV6dTFCbUpSWUt1YjM0eWF2eGFkTlkwWHBBQjhWU0lFRURZTy10Q3Z3a3k2NFVqd3I?oc=5",
       "fp": "anthropicceo谈ai新突破以前药厂几个月的工作现在claude几天就能完成驱动之家",
       "date": "2026-12-15"
@@ -1299,6 +1224,86 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlNmYmJfVHpBVTNmdHRsWm81NU0wVFhIRmU3XzJja3F0RVBPMEpTd2tPNFpyZzZKN05VTlI5RTdGemF1Wl9ERGpzQzc5NzlfNGNuUW51MnRodWtRNGNacm4yT2xvQkFuWjd1MUkwMWJJcS1BbGJUVk5iRzk5SmV5S3Vrc0sydWN4?oc=5",
       "fp": "主播说联播丨2026年大国外交高光时刻搜狐网",
       "date": "2026-12-28"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhNWc0NGZJNGs3b1NKMmpLVzY0UkNHc0NyZHJLeENjUkpyLWhJMnlKN3h2S2hYQWdSRHlDcEtZSEdyYVh2Q3VsWA?oc=5",
+      "fp": "12条技巧让claude干大活anthropic工程师亲授独门诀窍智东西",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QY3NmOGdIWkxjQjZNbVpLSGpvcFZfejBMMWRMemRmXzczSlVlcFBNbS1YVk9pVGtLckVjSWJKSzhqY04zZEZYQQ?oc=5",
+      "fp": "暴论claudecode之父多agent没涌现rag不如纯文本好框架都在狂删harness智源社区",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uSW9EWTdudmJCOUJMajdpZkFsQkR6SVJDQW5QYTR1OTNiRzdqb0dYTHNheEQ1R3hlN2p2UVFsMU92bDN3RFJrMWw1aG9BUEcyQmFhUnMtVDBCSzIzUG5TWWdiWWxpZw?oc=5",
+      "fp": "anthropic回应claudedesktop设备检测争议系为打击账号倒卖的测试已关闭tradingview",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTl3V3AwZ0RxS0hiNXhqa1hRQUJGVDZ0V0VIckJORVRQaWtyLUhyWDNLUGhlcFV5NFhrR0pGcndQTXlZTXlzM29aVVNiMWcxREJWYW5UT3IzVGc1YnlRMVpTTlEtWDhnU1p5QmxqUUVnWUtpNmhkbGNMTm1vWUVkZnVSOTBLeEY4VHFoakcwYVMzTGhCZUNnRnltYTlBX1ctd3B4VDlhMU9GbENPTHFkQ0o4SzRFakczTnEzRENwUlQ?oc=5",
+      "fp": "谷歌增加gemini安全防护措施以防止ai辅助的密码攻击moomoo",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CTzJpVnlaMXNFXy1NQThvd0dLWHk1Nm5VNno2TkZNYnU2U0xZZG03SHhnbk85NzFrVS0xV3VGN3FrclVfVWMybllVS2Nrc3V0WThnR0UteUdtbjdXX2tj?oc=5",
+      "fp": "claibereducesrenderingcostsfordesignprofessionalsby99withgeminimodelsgooglecloud",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hSDF2Vjd5QnpRcUZmbXRsVUFXVGFZX0twU0t6Y2d4eFNfTHZSQ2JwRU9rY1JEYkRJR2dOSlE3RjdFc2wzSk5FXzhYUENuQm92UkEtOXQxTzM?oc=5",
+      "fp": "xcode都不用装了chatgpt可直接开发iphone应用原型驱动之家",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qVnB5b21hQ21MV3c5M2oxMjVHYThOVDkxSjdFOGlSX3c3c0NDZWdOY2N4Z2txRXNXVFB0ZHR1MGEyaEpnQzM5UDlHc1dFTzV2b3hmenEtVlMtM3lURmFtSDBCamJLbWZSX0RwLUtlMXB3Q3ZZcDQtVzNEUE1SZ28?oc=5",
+      "fp": "openai圣诞福利继续codex明天将迎第三轮额度重置新浪财经",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RQjMtLXlzMzNNcDRFMklkY0w1R1VQRzBydll6TWctMEV1R1pVT2FDTHVEYWd3LUYwRlZBQjVCc2tnaVd2ejFxQm5TYVpEblU4YmlzNUtHbnctdw?oc=5",
+      "fp": "马斯克称grok18t芯片设计能力超过所有公开前沿模型太平洋电脑",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkNEZW1LeEpORlp0RVpkRXhXdFNtVFM1UUJpU1BaYVRMVVlaLVRIZUc1SzZybnVsVlpuREJVbjdkdG4zQjdhNURhbkU4RTlhRThxUS1VNWpKa18xVXd1d3ZQVXoyQ3RNYlRySjd4Vm12aEZtMkd6eDRqbnJObGpwSDBxa1R1amtKU1ljNlFSSGNvOXViSFRFQlZQUmdTRXFpYXNVZl81bkNUdVQwUlJzcUlyeS1raE5KN0lHLXJ3?oc=5",
+      "fp": "musk称grok48部分测试成绩超过gemini相关数据仍待独立验证디지털투데이",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA8VEhKTWRxeXhlR1hFQW9RY3BtTThYMThGc1FLU3habEFaV1Z5N2hFU29sb21kTVpQLTJ1YnZJQWZWbVJheTEyUlNEZHZReXdx?oc=5",
+      "fp": "中国大模型调用量连续35周霸榜deepseek一家占比超56第一财经",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE09YVoyZHZTN1NUUGtLX3FZQWF4bzhXdzh6QXc1cl81M2RZZGY0c2s1Q0kxV3FYaXgwRzdpRlRMbnZZVUtWREdSOHhXV1ZNV0xRX0NhdzcwZEc?oc=5",
+      "fp": "9小时连发3版本deepseekharness疯狂更新大的真快了驱动之家",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMDNmVnFacW9sSTZySGtYRmNZM2dlWG8tdnZ3QWV6T250NHlhbzlTWFBPME5HMDFTNFp2c0syRTZMVHVZRURRR2RTb3k?oc=5",
+      "fp": "minimax新一代ai大模型在路上算力够用到8万亿大模型但不会急推凤凰网",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TZ1VZcDFoM1RZZGwtcWVjRWl4YmY1SGtSNVFrRTc1aGRmb2NxV3VTd21jSXlTc3JXdXZWZWJSNmNBN05EWnZCcmtEU0FRT2p4SlA5am5YTVlFZVJfUVFqZGtPZHc1Y2ctZmt4b2hYRUpzQ1VBd3Rsc29hMGJtZw?oc=5",
+      "fp": "中共中央办公厅印发国家哲学社会科学发展十五五规划新华网",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm1yb0p0QmVXSlpnZGlZLUJ1SnJZcEdNR0dYSG9pcThXd05wRzhicG5tZlo2ckNsdzRCMHhsY3BOZXdWTU53RVB3TDI2bHBPOFpteGYyOUJxWDVWMHFNOXFSS3JsNGliWVZUalZ0djBFaVJqRGp3YkFEaWJ4b0hRZm5BcXg2RmotTjFuQzJhWHpOTU96R01mZTI0TnlwdmhaS3JwWVI1S1BsWHozUVE?oc=5",
+      "fp": "国务院办公厅印发全民科学素质行动规划纲要实施方案北京日报",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aNFo4R2h1NU1IYmhMRDl6MkxFY092ZWNidF9CbXMtYWVXQzFkTXUxZE1TQWVhNWxFNUpoSXdoLU1udjYtSkJGSlptZFdidzRoTFhBMW0ydDViM1BWdnM2azU3VEFDTWdlN29VdFJaWkZ6MExualh3?oc=5",
+      "fp": "外交部敦促美方停止将经贸和科技问题政治化武器化新华网",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3prMnE3UGdESENIbGt3Rk8wWTZiTzMzWGViWExaVkJtVmlBWTBlVXZLX09qTkM0WFRqMWhDWVZwY1NBR056MjlUWXg5Y1FRbm9IYV90UEFfUzlpNnNpMTNTZHlyYlJCQ0w0ZTMzYlhoTXBOUU5ONE13OXJYQ3NfeHozaC1SY3M1R0RiX29DVHN1UGdVdjNaUlp3?oc=5",
+      "fp": "新华社消息丨外交部发言人就美国对古巴发动打击答记者问新华网客户端",
+      "date": "2026-12-29"
     }
   ],
   "learned_vocab": [
@@ -1955,6 +1960,34 @@
     "vorticity",
     "swirl burner",
     "combustion stability",
-    "incidence angle"
+    "incidence angle",
+    "staggering",
+    "intermittent",
+    "widespread",
+    "recalibrate",
+    "equitable",
+    "primarily",
+    "strict",
+    "reconfiguration",
+    "unpredictable",
+    "contingency",
+    "pragmatic",
+    "expeditiously",
+    "vital",
+    "trigger",
+    "substantive",
+    "in response to",
+    "play a key role in",
+    "lead to",
+    "curtailment rate",
+    "synchronous condenser",
+    "harmonic distortion",
+    "ramp rate",
+    "wide-area measurement system",
+    "point-to-point transmission",
+    "line loss",
+    "demand response",
+    "flexible load",
+    "power-to-gas"
   ]
 }
