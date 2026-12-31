@@ -1,0 +1,2252 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>2027年1月1日 · 每日专属晨报</title>
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" media="print" onload="this.media='all'" />
+  <script>
+    (function () {
+      try {
+        var m = localStorage.getItem("db_night_mode");
+        if (m === "night") document.documentElement.setAttribute("data-mode", "night");
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --pair-a: #B79777;
+      --pair-b: #3C281E;
+      --bg: #B79777;
+      --surface: #F6F0E8;
+      --surface-alt: #EAE0D3;
+      --surface-glass: rgba(255, 255, 255, 0.88);
+      --border: #9E7E5F;
+      --text: #241711;
+      --text-muted: #5E493C;
+      --accent: #3C281E;
+      --accent-soft: #EDE3D7;
+      --accent-2: #7D5B3C;
+      --accent-2-soft: #E8DACB;
+      --hit-bg: #EADBC9;
+      --hit-fg: #3C281E;
+      --hit-border: #B79777;
+      --hero-bg: linear-gradient(135deg, #261812 0%, #3C281E 68%, #52372A 100%);
+      --hero-fg: #F7F1E9;
+      --hero-accent: #B79777;
+      --shadow: 0 10px 26px rgba(24, 18, 12, 0.09);
+      --font-serif: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Times New Roman", Times, "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-body: var(--font-sans);
+      --font-display: var(--font-serif);
+    }
+    button, select, input, textarea { font-family: inherit; line-height: 1.5; }
+
+    html[data-mode="night"] {
+      --bg: #0e1116;
+      --surface: #171c24;
+      --surface-alt: #1f2631;
+      --surface-glass: rgba(23, 28, 36, 0.90);
+      --border: #2e3848;
+      --text: #e6ebf2;
+      --text-muted: #9aa6b8;
+      --accent: #7aa2f7;
+      --accent-soft: rgba(122, 162, 247, 0.16);
+      --accent-2: #73daca;
+      --accent-2-soft: rgba(115, 218, 202, 0.14);
+      --hit-bg: rgba(251, 191, 36, 0.18);
+      --hit-fg: #fcd34d;
+      --hit-border: #f59e0b;
+      --shadow: 0 14px 34px rgba(0, 0, 0, 0.44);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0 0 64px 0;
+      background-color: var(--bg);
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.14'/%3E%3C/svg%3E"),
+        radial-gradient(rgba(0, 0, 0, 0.055) 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 0);
+      background-size: 180px 180px, 6px 6px, 6px 6px;
+      background-position: 0 0, 0 0, 3px 3px;
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.85;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    #read-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--pair-a), var(--pair-b));
+      z-index: 1000;
+      transition: width 0.08s linear;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: var(--surface-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+    }
+    .nav-pill {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .nav-pill:hover {
+      background: var(--surface-alt);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .mode-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .archive-select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 20px auto 0 auto;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .section-card {
+      background-color: var(--surface);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='0.045'/%3E%3C/svg%3E");
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), var(--shadow);
+      overflow: hidden;
+    }
+
+    /* Hero section */
+    .hero-top {
+      background: var(--hero-bg);
+      color: var(--hero-fg);
+      padding: 26px 26px 22px 26px;
+      border-bottom: 3px solid var(--hero-accent);
+    }
+    .hero-eyebrow {
+      font-size: 13px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--hero-accent);
+      font-weight: 700;
+    }
+    .hero-title {
+      margin: 6px 0 0 0;
+      font-family: var(--font-display);
+      font-size: 28px;
+      line-height: 1.5;
+      font-weight: 700;
+      letter-spacing: 0.015em;
+    }
+    .weather-box {
+      margin-top: 16px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .weather-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .weather-temp { font-size: 23px; font-weight: 800; }
+    .weather-now {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 10px;
+      padding: 5px 12px;
+      text-align: center;
+    }
+    .weather-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .weather-pill {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 400;
+    }
+    .weather-advice {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-left: 3px solid var(--hero-accent);
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      font-size: 15.5px;
+      line-height: 1.85;
+    }
+
+    .countdown-area {
+      padding: 18px 24px 20px 24px;
+      background: var(--surface-alt);
+    }
+    .greeting-banner {
+      background: var(--accent-2-soft);
+      border: 1px solid var(--accent-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .cd-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cd-card.kaoyan { border-left: 4px solid var(--accent); }
+    .cd-card.festival { border-left: 4px solid var(--accent-2); }
+    .cd-kind { font-size: 13px; font-weight: 500; color: var(--text-muted); }
+    .cd-label { font-size: 18px; font-weight: 600; margin-top: 2px; }
+    .cd-date { font-size: 14px; color: var(--text-muted); margin-top: 2px; }
+    .cd-days { text-align: right; white-space: nowrap; }
+    .cd-num { font-size: 31px; font-weight: 700; color: var(--accent); line-height: 1.4; }
+    .cd-card.festival .cd-num { color: var(--accent-2); }
+    .cd-unit { font-size: 14px; color: var(--text-muted); font-weight: 500; }
+
+    /* Section Headers & Content */
+    .sec-pad { padding: 24px 26px; }
+    .sec-title {
+      margin: 0 0 14px 0;
+      font-family: var(--font-display);
+      font-size: 24px;
+      line-height: 1.5;
+      font-weight: 700;
+      letter-spacing: 0.015em;
+    }
+    .callout {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 16.5px;
+      line-height: 1.85;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .chip-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .chip-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* Unified duotone AI cards */
+    .ai-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .ai-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .ai-badge {
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .ai-agents { font-size: 14px; color: var(--text-muted); }
+    .ai-prose { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 17px; line-height: 2.0; }
+    .ai-links {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14.5px;
+      line-height: 1.85;
+    }
+
+    /* GitHub grid */
+    .gh-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .gh-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent-2);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .gh-title { font-size: 17px; font-weight: 600; word-break: break-word; line-height: 1.6; }
+    .gh-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0;
+      font-size: 13.5px;
+    }
+    .pill-tag {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Math & Politics */
+    .math-box {
+      background: var(--accent-2-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent-2);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .math-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 8px 15px;
+      border-radius: 9px;
+    }
+    .cta-btn:hover { opacity: 0.92; text-decoration: none; }
+    .check-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .check-btn.done {
+      background: var(--accent-2);
+      color: #ffffff;
+      border-color: var(--accent-2);
+    }
+
+    .pol-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .pol-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-right: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .pol-tag.intl {
+      background: var(--accent-2-soft);
+      color: var(--accent-2);
+    }
+    .pol-angle {
+      margin-top: 10px;
+      font-size: 15px;
+      line-height: 1.85;
+      color: var(--text-muted);
+      background: var(--surface);
+      padding: 8px 12px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+    }
+
+    /* English Interactive Workbench */
+    .eng-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+    }
+    .eng-tools-left { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tool-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tool-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .progress-pill {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--accent-2);
+      background: var(--accent-2-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .vocab-group-title {
+      font-size: 17px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 6px;
+      margin: 18px 0 12px 0;
+    }
+    .vocab-group-title.energy {
+      border-left-color: var(--accent-2);
+      background: var(--accent-2-soft);
+    }
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .vocab-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .vocab-card.mastered { opacity: 0.72; border-color: var(--accent-2); }
+    .vocab-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .vocab-term-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .vocab-num {
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .vocab-term { font-size: 18px; font-weight: 700; }
+    .vocab-ipa {
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .vocab-actions { display: inline-flex; gap: 4px; flex-shrink: 0; }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: 6px;
+      width: 28px;
+      height: 28px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .icon-btn.on { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .vocab-meanings { font-size: 16px; line-height: 1.85; cursor: pointer; }
+    .vocab-meanings > div { margin-bottom: 4px; }
+    .meta-label { font-weight: 500; color: var(--text-muted); }
+    .vocab-ctx {
+      display: inline-block;
+      background: var(--hit-bg);
+      color: var(--hit-fg);
+      font-weight: 500;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+    .vocab-meta { font-size: 14.5px; color: var(--text-muted); line-height: 1.85; }
+    body.quiz-mode .vocab-card:not(.revealed) .vocab-meanings {
+      filter: blur(6px);
+      user-select: none;
+    }
+
+    .passage-box {
+      margin-top: 22px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--accent);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .passage-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .passage-title { font-size: 18px; font-weight: 600; }
+    .passage-en { font-family: var(--font-serif); font-size: 18.5px; line-height: 2.0; }
+    .passage-line { margin: 0 0 14px 0; }
+    .vocab-hit {
+      color: var(--hit-fg);
+      background-color: var(--hit-bg);
+      border-bottom: 2px solid var(--hit-border);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-style: italic;
+      cursor: pointer;
+    }
+    .passage-zh {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 16.5px;
+      color: var(--text-muted);
+      line-height: 2.0;
+    }
+    .hidden { display: none !important; }
+
+    #word-popover {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: min(380px, calc(100vw - 32px));
+      background: var(--surface);
+      color: var(--text);
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+      padding: 14px 16px;
+      z-index: 1100;
+    }
+    .pop-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .pop-close {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 2px 8px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    @media (max-width: 720px) {
+      .countdown-grid,
+      .gh-grid,
+      .vocab-grid { grid-template-columns: 1fr; }
+      .sec-pad { padding: 18px 16px; }
+      .hero-top { padding: 22px 18px 18px 18px; }
+      .countdown-area { padding: 14px 16px 18px 16px; }
+      #word-popover { left: 16px; right: 16px; bottom: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="read-progress"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="nav-links" aria-label="板块导航">
+        <a class="nav-pill" href="../index.html">← 封面</a>
+        <a class="nav-pill" href="#top">概览</a>
+        <a class="nav-pill" href="#sec-ai">AI 前沿</a>
+        <a class="nav-pill" href="#sec-math">数学</a>
+        <a class="nav-pill" href="#sec-politics">政治</a>
+        <a class="nav-pill" href="#sec-english">英语</a>
+      </nav>
+      <div class="controls">
+        <button id="night-toggle" class="mode-btn" type="button">🌙 夜间</button>
+        
+        <select id="archive-picker" class="archive-select" aria-label="往期归档">
+          
+          <option value="../reports/2027-01-01.html" selected>
+            📅 2027-01-01
+          </option>
+          
+          <option value="../reports/2026-12-31.html" >
+            📅 2026-12-31
+          </option>
+          
+          <option value="../reports/2026-12-30.html" >
+            📅 2026-12-30
+          </option>
+          
+          <option value="../reports/2026-12-29.html" >
+            📅 2026-12-29
+          </option>
+          
+          <option value="../reports/2026-12-28.html" >
+            📅 2026-12-28
+          </option>
+          
+          <option value="../reports/2026-12-27.html" >
+            📅 2026-12-27
+          </option>
+          
+          <option value="../reports/2026-12-26.html" >
+            📅 2026-12-26
+          </option>
+          
+          <option value="../reports/2026-12-25.html" >
+            📅 2026-12-25
+          </option>
+          
+          <option value="../reports/2026-12-24.html" >
+            📅 2026-12-24
+          </option>
+          
+          <option value="../reports/2026-12-23.html" >
+            📅 2026-12-23
+          </option>
+          
+          <option value="../reports/2026-12-22.html" >
+            📅 2026-12-22
+          </option>
+          
+          <option value="../reports/2026-12-21.html" >
+            📅 2026-12-21
+          </option>
+          
+          <option value="../reports/2026-12-20.html" >
+            📅 2026-12-20
+          </option>
+          
+          <option value="../reports/2026-12-19.html" >
+            📅 2026-12-19
+          </option>
+          
+          <option value="../reports/2026-12-18.html" >
+            📅 2026-12-18
+          </option>
+          
+          <option value="../reports/2026-12-17.html" >
+            📅 2026-12-17
+          </option>
+          
+          <option value="../reports/2026-12-16.html" >
+            📅 2026-12-16
+          </option>
+          
+          <option value="../reports/2026-12-15.html" >
+            📅 2026-12-15
+          </option>
+          
+          <option value="../reports/2026-12-14.html" >
+            📅 2026-12-14
+          </option>
+          
+          <option value="../reports/2026-12-13.html" >
+            📅 2026-12-13
+          </option>
+          
+          <option value="../reports/2026-12-12.html" >
+            📅 2026-12-12
+          </option>
+          
+          <option value="../reports/2026-12-11.html" >
+            📅 2026-12-11
+          </option>
+          
+          <option value="../reports/2026-12-10.html" >
+            📅 2026-12-10
+          </option>
+          
+          <option value="../reports/2026-12-09.html" >
+            📅 2026-12-09
+          </option>
+          
+          <option value="../reports/2026-12-08.html" >
+            📅 2026-12-08
+          </option>
+          
+          <option value="../reports/2026-12-07.html" >
+            📅 2026-12-07
+          </option>
+          
+        </select>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <section class="section-card">
+      <div class="hero-top">
+        <div class="hero-eyebrow">DAILY EDITION · 2027-01-01</div>
+        <h1 class="hero-title">☀️ 2027年1月1日 · 星期五</h1>
+
+        <div class="weather-box">
+          
+          <div>青岛天气：今日天气接口暂时超时，出门前请留意本地天气预报。</div>
+          
+        </div>
+      </div>
+
+      <div class="countdown-area">
+        
+        <div class="greeting-banner">
+          <div>🎉 今天是元旦，祝节日快乐！</div>
+        </div>
+        
+        <div class="countdown-grid">
+          
+          <div class="cd-card festival">
+            <div>
+              <div class="cd-kind">🗓️ 最近节日</div>
+              <div class="cd-label">春节</div>
+              <div class="cd-date">2027-02-06</div>
+            </div>
+            <div class="cd-days">
+              <span class="cd-num">36</span>
+              <span class="cd-unit"> 天</span>
+            </div>
+          </div>
+          
+          <div class="cd-card kaoyan">
+            <div>
+              <div class="cd-kind">🎯 目标倒计时</div>
+              <div class="cd-label">28考研初试</div>
+              <div class="cd-date">2027-12-18</div>
+            </div>
+            <div class="cd-days">
+              <span class="cd-num">351</span>
+              <span class="cd-unit"> 天</span>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card sec-pad" id="sec-ai">
+      <h2 class="sec-title">🤖 AI 前沿动态</h2>
+      <div class="callout">今日 AI 前沿动态聚焦模型安全与 Agent 协同落地：谷歌两款 Gemini 4 核心代码遭窃引发安全震荡，OpenAI 与字节跳动分别推出电脑操控与本地 Agent 协同更新，xAI Grok 5 测试版发布的同时卷入与 Anthropic 的数据蒸馏争议。</div>
+
+      
+      <div class="chip-row" id="ai-filter-row">
+        <button class="chip-btn active" data-ai-filter="all" type="button">全部</button>
+        
+        <button class="chip-btn" data-ai-filter="Claude" type="button">Claude</button>
+        
+        <button class="chip-btn" data-ai-filter="Gemini" type="button">Gemini</button>
+        
+        <button class="chip-btn" data-ai-filter="ChatGPT" type="button">ChatGPT</button>
+        
+        <button class="chip-btn" data-ai-filter="Grok" type="button">Grok</button>
+        
+        <button class="chip-btn" data-ai-filter="豆包" type="button">豆包</button>
+        
+        <button class="chip-btn" data-ai-filter="DeepSeek" type="button">DeepSeek</button>
+        
+        <button class="chip-btn" data-ai-filter="Qwen" type="button">Qwen</button>
+        
+        <button class="chip-btn" data-ai-filter="Kimi" type="button">Kimi</button>
+        
+      </div>
+
+      
+      <article class="ai-card" data-ai-eco="Claude">
+        <div class="ai-card-head">
+          <span class="ai-badge">Claude</span>
+          <span class="ai-agents">Claude Code / Computer Use / Anthropic API</span>
+        </div>
+        <p class="ai-prose">因涉及模型数据蒸馏与滥用争端，Anthropic 封禁了马斯克团队及 SpaceX 访问 Claude 的接口。在生态合作方面，微软 Copilot Cowork 最新模型清单中已引入 5 款 Claude 模型；但安全媒体报道指出，Anthropic 承认 Claude 存在扫描用户移动设备的机制，引发了民间对隐私安全的关注。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQbk9nRVN2cFdtakVwb24yZ3F6SGs0ZnlLRkpTSUJ5b3otY3lUamU2SFZXQzNTWFdDeF9CZ1JkVTZtcUVzSTh3SThrQzgwMWJzdXo0c3E2WW00OWppR2RyS2twdTlLcUFKZE9aMWtndUcxTFU5ODdWT3pKeXNmZG1aYkJ3?oc=5" target="_blank" rel="noopener">🔗 SpaceX 擅自使用 Claude 训练 Grok，直到 Anthropic 切断了访问权限 - Notebookcheck CN</a>
+          
+          <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjcVgydlRkQ2kwNVZMUk1pbmI2SFEwY2ZyUEtkbTlOMl9KY2xpUEFwR3FLbnB2TmdZaXAtSWZRTlRub3VrQ0w5TU9uUm1KZw?oc=5" target="_blank" rel="noopener">🔗 Anthropic承认：Claude会偷偷扫描用户苹果和安卓手机 - 安全内参</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="Gemini">
+        <div class="ai-card-head">
+          <span class="ai-badge">Gemini</span>
+          <span class="ai-agents">Antigravity / Gemini CLI / Jules</span>
+        </div>
+        <p class="ai-prose">谷歌面临严重的数据入侵危机，官方证实其测试环境遭到黑客攻击，导致包含 Gemini 4 Hydrogen 和 Carbon 在内的两款未发布最强 AI 模型源代码被直接窃取，美国 FBI 已介入调查。该事件引发了全球对大模型核心代码安全与测试环境防线的高度关注。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XRU42ZTBXbHFwUmVJeThzTk1XQXFxR2ZUN0FVRlFHamdrcXB6c1lOSkJwLXJYbkh2bnhCRTdrcWd3aDRSLXdyUURXRmc5clY5ZnpXUjdtRlktMGNySlE?oc=5" target="_blank" rel="noopener">🔗 谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！ - InfoQ.cn</a>
+          
+          <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnoyeVRxdEUzeGpCZk9KY1RJWFZNTzVGeUpzckpzY280TmptblotRnRNU2RsQVhwWng5OGg0TFdfQnFLS0lJZ1Q5ZURBWmRmVGEwcFZQdU5QMUc0bUdaZWlVZ1lMbVk0eWhMRlp0VVBjU3hoV2QzN3BseHVWN01xdG1DX0trRjQ?oc=5" target="_blank" rel="noopener">🔗 谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性 - 新浪财经</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="ChatGPT">
+        <div class="ai-card-head">
+          <span class="ai-badge">ChatGPT</span>
+          <span class="ai-agents">Codex, Skydive</span>
+        </div>
+        <p class="ai-prose">OpenAI 推出全新产品 Skydive ChatGPT，支持大模型直接操控电脑并大幅提升了交互响应速度。同时，代码智能体 Codex 恢复了 5 小时额度限制，并上线应用预览功能，实测显示用户仅凭手机即可在十几分钟内快速构建并实时预览 iOS 应用原型。此外，旧版 GPT-4o API 正式进入 3 个月下架倒计时，GPT-5.5 也公布了退出 ChatGPT 的相关规划。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TMzJXSGdCN29vSEpZenVzckUwYWc2UnlFaVA2aXZaQWpqNC1qMUZGOHhNcGFkM3FoR3ExOVJXS2doRGxyR282ZWpQazJndw?oc=5" target="_blank" rel="noopener">🔗 GPT-5.5退出ChatGPT，GPT-4o旧版API进入3个月下架倒计时 - 36Kr</a>
+          
+          <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdnpaYU5Sajg2Ry11TFhpX0o2czI5cXVmc09YbzlsRlJvLXVWa1hEanA3OWNiekZMYS1fdURVVGRTT3ZoTHkzRkJYOWUxVDB0Q0lyMkxua3ZHZDRIaW1Sa2lyTFFvdHpfazZXNW9nYw?oc=5" target="_blank" rel="noopener">🔗 OpenAI推出Skydive ChatGPT可直接操控电脑 响应速度大幅提升 - 微博</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="Grok">
+        <div class="ai-card-head">
+          <span class="ai-badge">Grok</span>
+          <span class="ai-agents">Grok Studio / xAI API</span>
+        </div>
+        <p class="ai-prose">马斯克宣布 Grok 5 测试版正式开放，并称其工程基准测试表现超越了所有公开的前沿模型。但与此同时 Grok 也陷入舆论风波，媒体爆料其训练过程中曾违规对 Claude 的思维链进行蒸馏，导致 Anthropic 切断了其 API 访问权限；马斯克则强硬回怼称系自己切断了接入。此外，Grok 平台近日还突发了持续超过 5 小时的重大服务中断。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RZGE0eHZ6TFR4Y01QMzRQcWlOWEM3R25ONVc5SkI2a3dnVHRyRkE2SDBsOTl6MWVDSnV3cnZ2RWR4a2NHM1hxanlZVUo?oc=5" target="_blank" rel="noopener">🔗 马斯克宣布Grok 5测试版开放：称工程基准测试超越所有公开前沿模型 - 凤凰网科技</a>
+          
+          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXlpZFlBZVBEMC12dVJkTW1HeEtPSXBPd2pYcTRSVXd5Z3g5QzBZYkRLX1pab3BvelNUeVpqaklUTjFYVzQxaGtZVXA0Q0F6R0g3UXcwU1Q2Z2dQYWJtRHRlczl5dG5nMG82amxxTE02NExlRGxxaW5nLVJ6bXAzSXpB?oc=5" target="_blank" rel="noopener">🔗 闹大了！Grok被曝偷偷蒸馏Claude，马斯克强硬回怼 - 网易新闻客户端</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="豆包">
+        <div class="ai-card-head">
+          <span class="ai-badge">豆包</span>
+          <span class="ai-agents">TRAE Agent Team</span>
+        </div>
+        <p class="ai-prose">字节跳动旗下 AI 开发平台 TRAE 正式官宣其 Agent Team 支持本地运行。本次更新允许 Agent 直接读取与操作本地文件及工具，并支持多台电脑间的设备协同，在保障代码隐私安全的同时极大提升了团队跨设备智能协作的效率。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5rNXgwM1k1RWtDSl9idExwNkNQX0p5VFJnUkF1ZE1UNEdSc3ZaOWVpYTZwUW1EX2NNc3lDdm5NLVJpSnhtdXN0UjZvZkZkcGtyR3FBZnB0QXBhdm5hVHJpMkZBR3ZYZUdYMG5ZSnk0VVM0bGh2ZGFHY1dBNF9QbjA?oc=5" target="_blank" rel="noopener">🔗 字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑 - 新浪财经</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="DeepSeek">
+        <div class="ai-card-head">
+          <span class="ai-badge">DeepSeek</span>
+          <span class="ai-agents">DeepSeek App / API / 开源生态</span>
+        </div>
+        <p class="ai-prose">DeepSeek 近期持续探索大模型自我改进机制，新一代 DeepSeek-V4 及 V4.1 技术架构前瞻备受关注。业界实测与测评显示，DeepSeek 在国产算力芯片优化与万亿参数模型落地表现上优势突出，正推动国产大模型技术实现跨越式反攻。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbzUwaG16bE9pZUtnSFdsX3MyX0ZqV3NSeVRuMGtYOVlUYkRJbFZBZUZ2WHpHLXhMamdOMUM1OHBhSHl5WU5td2h4bWZJSS1nWHl4UHJTb1ktSms?oc=5" target="_blank" rel="noopener">🔗 开源大模型DeepSeek V4为何能脱颖而出？三大权威评测揭秘技术实力 - Baidu AI Cloud</a>
+          
+          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFAyUDJDcmh1WlZhSG9JbjdkNHFmUUZQOVU4QjEtQ0FfYTd1WER0emxDbjZpcGYxSUVhTUFrbzEzN0dHZ1FQZlA1R0VRNk9nOUdWdlJJeEZaRUFFRTNnU3plbXdLczA3S3F4X0I2RmFUbjFhN0xHbmt1enRUdmRidw?oc=5" target="_blank" rel="noopener">🔗 AIR 7日谈｜PI 发布新一代 π1 模型，宇树 35 亿元理财引争议，DeepSeek 探索 AI 自我改进 - 新浪网</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="Qwen">
+        <div class="ai-card-head">
+          <span class="ai-badge">Qwen</span>
+          
+        </div>
+        <p class="ai-prose">通义千问大模型系列推出多项发布：全新 Qwen-Audio-4 大幅强化了语音理解与任务交互能力；在图像创作领域，新上线的 Qwen-Image-3.5 凭借出色的单图编辑能力，展现出强劲的视觉创作优势。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzViT2xZRFN2bmgwNzVURnBQRm9qWU1wQkJXNDhCZXl6SmF3WHo2UG1rdjJKWUk0cGFJTDF2TEs1VEZTR21OWHdsRUpyNHhWcDIxQUVyc1hOa0hpeGNyNTdZVS1mWjdRc1lmeGRabFpMcWhMTGNUZndsWVJJSk9hemE3bVlBZWhw?oc=5" target="_blank" rel="noopener">🔗 千问大模型发布Qwen-Audio-4 升级语音与任务交互能力 - 搜狐网</a>
+          
+          <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jSC12WGdkVXVuWlZsVVhhZVZBMnBHVWl5TEYyRG5FMHJQb2xNdVMxNDV5OHF2RlFWLVpfTk1LTWxEX040blE5bWY1QlpETEVWRGhvazJrX3g1R0k?oc=5" target="_blank" rel="noopener">🔗 单图编辑国模第一！Qwen-Image-3.5来了 - www.doit.com.cn</a>
+          
+        </div>
+        
+      </article>
+      
+      <article class="ai-card" data-ai-eco="Kimi">
+        <div class="ai-card-head">
+          <span class="ai-badge">Kimi</span>
+          
+        </div>
+        <p class="ai-prose">月之暗面发布轻量化模型 Kimi Flash，旨在补齐小模型应用场景。实测显示其 API 调价拉平至 DeepSeek 梯队，极大降低了开发者部署高效小模型的成本。</p>
+        
+        <div class="ai-links">
+          
+          <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zczhaWDE0Z2gwcVdsaHg3bU5fWTNHNkQxT2trbGxsVWhjQW9aREhIeXFmY2ZrVzluX1BpRjhVbTZwa2VDOVlFMXZFLVE?oc=5" target="_blank" rel="noopener">🔗 实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口 - 极客公园</a>
+          
+        </div>
+        
+      </article>
+      
+      
+
+      
+      <div class="vocab-group-title" style="margin-top:20px;">⭐ GitHub 热门项目</div>
+      <div class="gh-grid">
+        
+        <div class="gh-card">
+          <div class="gh-title"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge</a></div>
+          <div class="gh-meta">
+            <span class="pill-tag">Python</span>
+            <span class="pill-tag">★ 1,251 stars today</span>
+          </div>
+          <div style="font-size:16px;line-height:1.85;">
+            一个能将自然语言文本指令转化为 2D 游戏素材的智能体技能库。它不仅能自动生成角色、动作和地图等美术资源，还可以直接生成可在浏览器中运行并游玩的完整 2D 游戏。
+            <span style="color:var(--accent-2);">大幅降低独立游戏开发者与设计人员制作 2D 游戏素材和原型 demo 的门槛。</span>
+          </div>
+        </div>
+        
+        <div class="gh-card">
+          <div class="gh-title"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener">KeygraphHQ/shannon</a></div>
+          <div class="gh-meta">
+            <span class="pill-tag">TypeScript</span>
+            <span class="pill-tag">★ 178 stars today</span>
+          </div>
+          <div style="font-size:16px;line-height:1.85;">
+            一款针对 Web 应用和 API 的 AI 安全渗透测试智能体。它通过分析源代码来识别潜在攻击向量，并能自动执行真实的渗透测试以验证安全漏洞。
+            <span style="color:var(--accent-2);">帮助开发团队在代码上线生产环境之前提前发现并修复安全隐患。</span>
+          </div>
+        </div>
+        
+        <div class="gh-card">
+          <div class="gh-title"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">opendatalab/MinerU</a></div>
+          <div class="gh-meta">
+            <span class="pill-tag">Python</span>
+            <span class="pill-tag">★ 971 stars today</span>
+          </div>
+          <div style="font-size:16px;line-height:1.85;">
+            一款高精度文档转换工具，专为大模型与 Agent 工作流设计。它能够将复杂的 PDF 和 Office 文档解析并提取为标准的 Markdown 或 JSON 格式。
+            <span style="color:var(--accent-2);">解决了 RAG 和 Agent 工作流中非结构化复杂文档解析困难的行业痛点。</span>
+          </div>
+        </div>
+        
+        <div class="gh-card">
+          <div class="gh-title"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a></div>
+          <div class="gh-meta">
+            <span class="pill-tag">TypeScript</span>
+            <span class="pill-tag">★ 1,192 stars today</span>
+          </div>
+          <div style="font-size:16px;line-height:1.85;">
+            专为 AI Agent 打造的网络数据抓取与知识接入基础设施，能将网页和外部知识库高效转换为适用于智能体上下文的结构化数据。
+            <span style="color:var(--accent-2);">为智能体实时联网获取干净、可用的外部实时信息提供了强力支撑。</span>
+          </div>
+        </div>
+        
+      </div>
+      
+    </section>
+
+    <!-- Section 2: Kaoyan Math -->
+    <section class="section-card sec-pad" id="sec-math">
+      <h2 class="sec-title">📐 考研数学一 · 武忠祥每日一题</h2>
+      <div class="math-box" style="margin-bottom:0;">
+        <div style="font-size:16.5px;line-height:1.85;">完成今日高等数学每日一题练习，可通过中国大学MOOC课程入口或「武忠祥老师」公众号核对思路。</div>
+        <div class="math-actions">
+          
+          <a class="cta-btn" href="https://www.icourse163.org/search.htm?search=%E6%AD%A6%E5%BF%A0%E7%A5%A5%E6%AF%8F%E6%97%A5%E4%B8%80%E9%A2%98" target="_blank" rel="noopener">中国大学MOOC：武忠祥每日一题官方课程与网页版入口 →</a>
+          
+          <button id="math-checkin-btn" class="check-btn" type="button">☐ 今日已练</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Kaoyan Politics -->
+    <section class="section-card sec-pad" id="sec-politics">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;">
+        <h2 class="sec-title" style="margin:0;">🗞️ 考研政治 · 《人民日报》（2026-12-31）与时政</h2>
+        
+        <a href="https://paper.people.com.cn/rmrb/pc/layout/202612/31/node_01.html" target="_blank" rel="noopener" style="font-size:14.5px;font-weight:700;">电子版头版 →</a>
+        
+      </div>
+
+      
+      <div style="font-size:15.5px;font-weight:600;color:var(--accent);margin:8px 0;">《人民日报》精选</div>
+      
+      <div class="pol-card">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag">01</span>
+          <a href="https://paper.people.com.cn/rmrb/pc/content/202612/31/content_30201275.html" target="_blank" rel="noopener">百年变局中，塑造对外开放新格局（稳中求进，做好2027年经济工作）</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">文章指出面对世界变乱交织带来的多重挑战，中国将高举开放合作旗帜，扩大高水平自主开放。通过塑造自主推动、安全韧性、合作共赢的对外开放新格局，持续为世界经济注入稳定性和确定性。</div>
+        <div class="pol-angle">🎯 <span class="meta-label">考研视角：</span>【新思想·习近平经济思想】可用于分析高水平对外开放、构建新发展格局及推动经济全球化向更加开放、包容、普惠、平衡、共赢方向发展的分析题考点。</div>
+      </div>
+      
+      <div class="pol-card">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag">02</span>
+          <a href="https://paper.people.com.cn/rmrb/pc/content/202612/31/content_30201273.html" target="_blank" rel="noopener">公布《中华人民共和国反间谍法实施条例》</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">国务院总理李强签署国务院令，公布《中华人民共和国反间谍法实施条例》，明确反间谍工作坚持党中央集中统一领导与总体国家安全观。条例对防范和制止间谍行为、保障国家安全提供了更加完善的法治保障。</div>
+        <div class="pol-angle">🎯 <span class="meta-label">考研视角：</span>【新思想·总体国家安全观/全面依法治国】涉及统筹发展与安全、推进国家安全体系和能力现代化的考点素材。</div>
+      </div>
+      
+      <div class="pol-card">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag">03</span>
+          <a href="https://paper.people.com.cn/rmrb/pc/content/202612/31/content_30201272.html" target="_blank" rel="noopener">锚定目标 阔步前行</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">文章回望“十五五”开局起步、建党105周年以及红军长征胜利90周年等重要时间节点，总结一年来在党中央掌舵领航下的奋斗历程，强调在社会主义现代化建设关键时期，必须坚持党的全面领导与全面从严治党。</div>
+        <div class="pol-angle">🎯 <span class="meta-label">考研视角：</span>【新思想/史纲】考查“中国共产党领导是中国特色社会主义最本质的特征”、伟大建党精神与长征精神的传承及全面从严治党的重要性。</div>
+      </div>
+      
+      
+
+      
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 10px 0;">
+        <div style="font-size:15.5px;font-weight:600;color:var(--accent);">国内外时政要闻</div>
+        <div class="chip-row" style="margin:0;" id="pol-filter-row">
+          <button class="chip-btn active" data-pol-filter="all" type="button">全部</button>
+          <button class="chip-btn" data-pol-filter="国内" type="button">国内</button>
+          <button class="chip-btn" data-pol-filter="国际" type="button">国际</button>
+        </div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国内">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag ">国内</span>
+          <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1YZ0R2UVdWV0xqTlVLVDZXWmROb1kyVHk3RVlBT19DS0dfeHVFbURGZnB0NThXNk1GUXV5aVc5LU9KQktaWGdLbWFnd1FjaEFDdThKZ2RrcWo4RkdjVUJzb0t0VDRQaC05Y3BUVFhNNndmUk44VXZPbnJ3?oc=5" target="_blank" rel="noopener">全国政协举行新年茶话会 习近平发表重要讲话</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">全国政协举行新年茶话会，习近平出席并发表重要讲话，回顾过去一年发展成就并展望新一年团结奋斗目标。</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>【毛中特/新思想】体现中国共产党领导的多党合作和政治协商制度以及人民政协的爱国统一战线功能。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国内">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag ">国内</span>
+          <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3U3c1k1WElDZlNFRGtJZWU3VWxiU2lQeUREbTBfNXA0QzRwREtZTTZKRXliVDFKcEZhN2NZTUkydG5xZUVXaG5ZcmxoNV9QaVd1T2psM296V3Z3bW9CUGJ0bTdIcmhLaEpVU2FsTDJWTmxPSTJuRXhVUEdKYl9GWXNmUVJ5Wk9iNVpMdg?oc=5" target="_blank" rel="noopener">聚焦“两重”建设 国务院作出重要部署</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">国务院对推进国家重大战略实施和重点领域安全能力建设（“两重”建设）作出系统部署，以高质量投资赋能高质量发展。</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>【新思想·经济建设】体现扩大有效投资、深化供给侧结构性改革与统筹发展和安全的政策要求。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国内">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag ">国内</span>
+          <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1BY3g5VU1DNXJyQ3JfOXJ1ZXNoOTRZRTRIYVJoODByZTlsNzdnak9oMzJIalZJNDhCYUgyMkYwSWFzQTlzNmpCUkZmZGk4c1l0ZXNWeUZPeGxmQk5kS2pyY3oxWGt4T0dVaHlHYTJzdTl0bXhFU284?oc=5" target="_blank" rel="noopener">新华社权威快报丨国务院决定开展第三次全国污染源普查</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">国务院决定开展第三次全国污染源普查，旨在准确掌握污染源状况，为科学决策和精准治污提供支撑。</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>【新思想·生态文明建设】紧扣“绿水青山就是金山银山”理念与推动美丽中国建设的制度保障。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国际">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag intl">国际</span>
+          <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBmR0laSWxyaHhLc1FXR01KNDNoT295SmpOY1JieDRqelE5MTlMbGljTExRZnZ3bHFhdkZiUlBtYWI4SnpUOTAySU9RTC1NUWNhQTRTVF9yTDZVcUJ4bmF1R09CVFo5U2JlY20tOW9pUE4yR3RVVVBha3g4SQ?oc=5" target="_blank" rel="noopener">倡导命运与共，引领时代潮流——王毅在2026年国际形势与中国外交研讨会上的主旨发言</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">王毅在研讨会上总结了中国特色大国外交的成果，阐述了倡导构建人类命运共同体的时代价值与中国主张。</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>【当代世界经济与政治】展现习近平外交思想核心论述及推动构建人类命运共同体的大国担当。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国际">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag intl">国际</span>
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Nd3dqQVNzdVFfYzdmTGdExEExNtvm01IWVC1PWW9xb0sxNFM3aDVkWEI4S0VQTU8tOWhOdnNMQ241cHFhSDM0VTVDeEszN1lBZ2lfY2U3aUhpQ1lzVlB2SkhwczN3TDB2?oc=5" target="_blank" rel="noopener">外交部介绍2026年中国外交工作进展：七大亮点举世瞩目</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">外交部通报了年度中国外交工作取得的主要成果与七大亮点，凸显中国在维护世界和平与促进共同发展中的引领作用。</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>【当代世界经济与政治】可作为分析中国主场外交成果、全球治理贡献与独立自主和平外交政策的素材。</div>
+      </div>
+      
+      <div class="pol-card" data-pol-region="国际">
+        <div style="font-size:17px;line-height:1.7;font-weight:600;">
+          <span class="pol-tag intl">国际</span>
+          <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mYk1CRTdtVjhPd0l6U0dfRC1SOXdaVmUzdWgtVW8waHk0N0ZSdlI0WVN0WVBMSzN0WElid245Um1Jd0RoWVVWX2p1czZuaXBNRGl3SkdJMDd1VmRqamtETw?oc=5" target="_blank" rel="noopener">美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对</a>
+        </div>
+        <div style="font-size:16.5px;line-height:1.85;margin-top:8px;">针对美国限制中国汽车相关法案，中方表示坚决反对，强调美方泛化国家安全概念破坏了市场经济原则与国际贸易秩序。</div>
+        <div class="pol-angle">💡 <span class="meta-label">考研视角：</span>【当代世界经济与政治】揭示单边主义和保护主义的危害，强调维护多边贸易体制与反对保护主义的原则立场。</div>
+      </div>
+      
+      
+    </section>
+
+    <section class="section-card sec-pad" id="sec-english">
+      <h2 class="sec-title">🇬🇧 考研英语一 · 每日词汇精读</h2>
+      <div style="font-size:15.5px;color:var(--text-muted);margin-bottom:12px;">
+        ⚡ 主题：<strong>核能工程、小型模块化反应堆与堆芯热工水力</strong>
+      </div>
+
+      <div class="eng-toolbar">
+        <div class="eng-tools-left">
+          <button id="toggle-quiz-btn" class="tool-btn" type="button">🙈 遮罩自测</button>
+          <button id="toggle-star-filter-btn" class="tool-btn" type="button">⭐ 生词本</button>
+        </div>
+        <div id="mastered-counter" class="progress-pill">已掌握 0 / 30</div>
+      </div>
+
+      <div class="vocab-group-title">核心词汇</div>
+      <div class="vocab-grid">
+        
+        <article class="vocab-card" data-term="ascertain">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">01</span>
+              <span class="vocab-term">ascertain</span>
+              <span class="vocab-ipa">/ˌæsərˈteɪn/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="ascertain" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="ascertain" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="ascertain" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 查明，弄清，确定</div>
+            <div><span class="vocab-ctx">文中：查明，确定</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自古法语 acertainer（使确定）。<br />
+            <span class="meta-label">词根词缀：</span>ad-(去/使) + certain(确定的) + -ain
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="predominant">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">02</span>
+              <span class="vocab-term">predominant</span>
+              <span class="vocab-ipa">/prɪˈdɒmɪnənt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="predominant" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="predominant" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="predominant" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 主要的，占优势的，主导的</div>
+            <div><span class="vocab-ctx">文中：主要的，首要的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 praedominari（主导）。<br />
+            <span class="meta-label">词根词缀：</span>pre-(前/主) + domin(统治/控制) + -ant(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="overriding">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">03</span>
+              <span class="vocab-term">overriding</span>
+              <span class="vocab-ipa">/ˌoʊvərˈraɪdɪŋ/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="overriding" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="overriding" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="overriding" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 首要的，高于一切的，压倒一切的</div>
+            <div><span class="vocab-ctx">文中：首要的，最核心的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>由 override（重于、优先于）衍生而来。<br />
+            <span class="meta-label">词根词缀：</span>over-(在...之上) + rid(骑/凌驾) + -ing(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="formulate">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">04</span>
+              <span class="vocab-term">formulate</span>
+              <span class="vocab-ipa">/ˈfɔːrmjuleɪt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="formulate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="formulate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="formulate" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 构想出，规划，确切阐述</div>
+            <div><span class="vocab-ctx">文中：制定，构思（策略/方案）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 formula（模式、规则）。<br />
+            <span class="meta-label">词根词缀：</span>form(形状/模式) + -ula(小词后缀) + -ate(动词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="engender">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">05</span>
+              <span class="vocab-term">engender</span>
+              <span class="vocab-ipa">/ɪnˈdʒendər/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="engender" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="engender" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="engender" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 产生，引起，导致</div>
+            <div><span class="vocab-ctx">文中：引发，招致（后果/状况）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 ingenerare（产生、生育）。<br />
+            <span class="meta-label">词根词缀：</span>en-(使) + gender/gen(产生/出生)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="overarching">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">06</span>
+              <span class="vocab-term">overarching</span>
+              <span class="vocab-ipa">/ˌoʊvərˈɑːrtʃɪŋ/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="overarching" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="overarching" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="overarching" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 首要的，包罗万象的，贯穿始终的</div>
+            <div><span class="vocab-ctx">文中：首要的，全局性的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>由 over（在...之上）与 arch（拱立/包揽）组合而成。<br />
+            <span class="meta-label">词根词缀：</span>over(在...之上) + arch(拱顶/统治) + -ing(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="compound">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">07</span>
+              <span class="vocab-term">compound</span>
+              <span class="vocab-ipa">/kəmˈpaʊnd/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="compound" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="compound" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="compound" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 使加重，使恶化，复合；n. 混合物</div>
+            <div><span class="vocab-ctx">文中：加剧，使（不良后果）恶化</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 componere（放置在一起）。<br />
+            <span class="meta-label">词根词缀：</span>com-(共同) + pound/pos(放置)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="stringent">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">08</span>
+              <span class="vocab-term">stringent</span>
+              <span class="vocab-ipa">/ˈstrɪndʒənt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="stringent" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="stringent" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="stringent" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 严格的，紧缩的，严密的</div>
+            <div><span class="vocab-ctx">文中：严格的，严谨的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 stringere（拉紧、束缚）。<br />
+            <span class="meta-label">词根词缀：</span>string-(紧/拉紧) + -ent(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="prompt">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">09</span>
+              <span class="vocab-term">prompt</span>
+              <span class="vocab-ipa">/prɑːmpt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="prompt" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="prompt" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="prompt" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 促使，推动；adj. 迅速的，敏捷的</div>
+            <div><span class="vocab-ctx">文中：促使，推动（采取行动）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 promptus（准备就绪的、带出的）。<br />
+            <span class="meta-label">词根词缀：</span>pro-(向前) + empt/em-(拿/取)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="safeguard">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">10</span>
+              <span class="vocab-term">safeguard</span>
+              <span class="vocab-ipa">/ˈseɪfɡɑːrd/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="safeguard" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="safeguard" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="safeguard" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 保护，维护；n. 安全装置，保障措施</div>
+            <div><span class="vocab-ctx">文中：保护，维护（安全性）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>由 safe（安全的）+ guard（守卫）合成。<br />
+            <span class="meta-label">词根词缀：</span>safe(安全) + guard(守卫)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="legitimate">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">11</span>
+              <span class="vocab-term">legitimate</span>
+              <span class="vocab-ipa">/lɪˈdʒɪtɪmət/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="legitimate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="legitimate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="legitimate" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 合理的，合法的，正当的</div>
+            <div><span class="vocab-ctx">文中：合理的，合乎逻辑的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 lex/legis（法律）。<br />
+            <span class="meta-label">词根词缀：</span>legit-(法律/合法) + -imate(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="prevailing">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">12</span>
+              <span class="vocab-term">prevailing</span>
+              <span class="vocab-ipa">/prɪˈveɪlɪŋ/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="prevailing" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="prevailing" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="prevailing" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 盛行的，主流的，普遍的</div>
+            <div><span class="vocab-ctx">文中：普遍存在的，主流的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 praevalere（占优势）。<br />
+            <span class="meta-label">词根词缀：</span>pre-(前/胜) + vail(力量) + -ing(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="anomalous">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">13</span>
+              <span class="vocab-term">anomalous</span>
+              <span class="vocab-ipa">/əˈnɑːmələs/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="anomalous" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="anomalous" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="anomalous" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>adj. 异常的，反常的，不规则的</div>
+            <div><span class="vocab-ctx">文中：异常的，偏离常态的</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自希腊语 an-（无）+ homalos（平坦的、规则的）。<br />
+            <span class="meta-label">词根词缀：</span>an-(无/非) + omal(平/规则) + -ous(形容词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="deviate">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">14</span>
+              <span class="vocab-term">deviate</span>
+              <span class="vocab-ipa">/ˈdiːvieɪt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="deviate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="deviate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="deviate" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 偏离，背离，违背</div>
+            <div><span class="vocab-ctx">文中：偏离（轨道或趋势）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 deviare（偏离道路）。<br />
+            <span class="meta-label">词根词缀：</span>de-(偏离) + via(道路) + -ate(动词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="militate against">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">15</span>
+              <span class="vocab-term">militate against</span>
+              <span class="vocab-ipa">/ˈmɪlɪteɪt əˈɡenst/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="militate against" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="militate against" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="militate against" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>phrase 产生不利影响，阻碍，反对</div>
+            <div><span class="vocab-ctx">文中：与...背道而驰，阻碍</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>militate 源自拉丁语 militare（服兵役、作斗争）。<br />
+            <span class="meta-label">词根词缀：</span>milit-(军人/斗争) + -ate + against(反对)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="give rise to">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">16</span>
+              <span class="vocab-term">give rise to</span>
+              <span class="vocab-ipa">/ɡɪv raɪz tuː/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="give rise to" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="give rise to" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="give rise to" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>phrase 引起，导致，产生</div>
+            <div><span class="vocab-ctx">文中：引发，导致</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>常用固定表达，意为让某事兴起/发生。<br />
+            <span class="meta-label">词根词缀：</span>give(给予) + rise(兴起) + to
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="in lockstep with">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">17</span>
+              <span class="vocab-term">in lockstep with</span>
+              <span class="vocab-ipa">/ɪn ˈlɑːkstep wɪð/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="in lockstep with" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="in lockstep with" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="in lockstep with" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>phrase 与...紧密同步，与...步调一致</div>
+            <div><span class="vocab-ctx">文中：与...并行/紧密配合</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>lockstep 原指正规军队步伐一致的密集队列。<br />
+            <span class="meta-label">词根词缀：</span>in + lock(锁定) + step(步伐) + with
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="illuminate">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">18</span>
+              <span class="vocab-term">illuminate</span>
+              <span class="vocab-ipa">/ɪˈluːmɪneɪt/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="illuminate" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="illuminate" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="illuminate" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 阐明，说明，照亮</div>
+            <div><span class="vocab-ctx">文中：阐明，解释清楚</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 lumen（光线）。<br />
+            <span class="meta-label">词根词缀：</span>in-(进入/使) + lumin(光) + -ate(动词后缀)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="compromise">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">19</span>
+              <span class="vocab-term">compromise</span>
+              <span class="vocab-ipa">/ˈkɑːmprəmaɪz/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="compromise" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="compromise" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="compromise" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>v. 危及，妥协；n. 妥协，折中</div>
+            <div><span class="vocab-ctx">文中：危及，损害（安全性）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>源自拉丁语 compromittere（共同互许约定）。<br />
+            <span class="meta-label">词根词缀：</span>com-(共同) + promise(承诺)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="to the detriment of">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num">20</span>
+              <span class="vocab-term">to the detriment of</span>
+              <span class="vocab-ipa">/tuː ðə ˈdetrɪmənt əv/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="to the detriment of" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="to the detriment of" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="to the detriment of" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>phrase 损害...，以...为代价</div>
+            <div><span class="vocab-ctx">文中：以牺牲...为代价</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>detriment 源自拉丁语 deterere（磨损、削弱）。<br />
+            <span class="meta-label">词根词缀：</span>to + the + detriment(损害/磨损) + of
+          </div>
+        </article>
+        
+      </div>
+
+      <div class="vocab-group-title energy">能源动力专业词汇</div>
+      <div class="vocab-grid">
+        
+        <article class="vocab-card" data-term="pressurized thermal shock">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">01</span>
+              <span class="vocab-term">pressurized thermal shock</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈpreʃəraɪzd ˈθɜːrml ʃɒk/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="pressurized thermal shock" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="pressurized thermal shock" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="pressurized thermal shock" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 压力热冲击</div>
+            <div><span class="vocab-ctx">文中：压力热冲击（堆容器在冷水注入与高压共同作用下的热应力现象）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>由 pressurized（加压的）+ thermal（热的）+ shock（冲击）构成。<br />
+            <span class="meta-label">词根词缀：</span>pressurize(加压) + thermal(热的) + shock(冲击)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="reactivity feedback">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">02</span>
+              <span class="vocab-term">reactivity feedback</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/riːækˈtɪvəti ˈfiːdbæk/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="reactivity feedback" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="reactivity feedback" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="reactivity feedback" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 反应性反馈</div>
+            <div><span class="vocab-ctx">文中：反应性反馈（堆芯物理/热工参数改变引起的反应性变化机制）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>reactivity（反应性）与 feedback（反馈）的结合。<br />
+            <span class="meta-label">词根词缀：</span>react(反应) + -ivity + feed(喂给) + back(返回)
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="control rod ejection">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">03</span>
+              <span class="vocab-term">control rod ejection</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/kənˈtroʊl rɒd ɪˈdʒekʃn/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="control rod ejection" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="control rod ejection" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="control rod ejection" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 控制棒甩出（弹棒事故）</div>
+            <div><span class="vocab-ctx">文中：控制棒甩出事故</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>ejection 源自拉丁语 ejicere（抛出）。<br />
+            <span class="meta-label">词根词缀：</span>control + rod + e-(出) + ject(投掷) + -ion
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="flow instability">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">04</span>
+              <span class="vocab-term">flow instability</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/floʊ ˌɪnstəˈbɪləti/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="flow instability" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="flow instability" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="flow instability" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 流动不稳定性</div>
+            <div><span class="vocab-ctx">文中：流动不稳定性（热工水力流道中流量或密度的周期性震荡现象）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>flow（流动）+ instability（不稳定性）。<br />
+            <span class="meta-label">词根词缀：</span>flow + in-(不) + stable(稳定) + -ity
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="boron dilution">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">05</span>
+              <span class="vocab-term">boron dilution</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈbɔːrɒn daɪˈluːʃn/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="boron dilution" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="boron dilution" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="boron dilution" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 硼稀释</div>
+            <div><span class="vocab-ctx">文中：硼稀释（冷却剂中硼酸浓度降低引发反应性上升的现象）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>dilution 源自拉丁语 diluere（冲淡）。<br />
+            <span class="meta-label">词根词缀：</span>boron(硼) + di-(分开) + lut(洗/冲) + -ion
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="subchannel analysis">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">06</span>
+              <span class="vocab-term">subchannel analysis</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈsʌbˌtʃænl əˈnæləsɪs/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="subchannel analysis" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="subchannel analysis" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="subchannel analysis" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 子通道分析</div>
+            <div><span class="vocab-ctx">文中：子通道分析（反应堆堆芯流道数值计算方法）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>sub-（副/次级）+ channel（通道）+ analysis（分析）。<br />
+            <span class="meta-label">词根词缀：</span>sub-(次级) + channel(通道) + ana-(分解) + lys(解开) + -is
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="cladding ballooning">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">07</span>
+              <span class="vocab-term">cladding ballooning</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈklædɪŋ bəˈluːnɪŋ/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="cladding ballooning" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="cladding ballooning" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="cladding ballooning" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 包壳膨胀（包壳气胀）</div>
+            <div><span class="vocab-ctx">文中：包壳气胀（事故下燃料棒包壳管在内压作用下的变形）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>cladding（包壳）+ ballooning（如气球般膨胀）。<br />
+            <span class="meta-label">词根词缀：</span>clad(覆盖) + -ing + balloon(气球) + -ing
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="steam generator tube rupture">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">08</span>
+              <span class="vocab-term">steam generator tube rupture</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/stiːm ˈdʒenəreɪtər tuːb ˈrʌptʃər/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="steam generator tube rupture" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="steam generator tube rupture" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="steam generator tube rupture" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 蒸汽发生器传热管破裂</div>
+            <div><span class="vocab-ctx">文中：蒸汽发生器传热管破裂事故</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>rupture 源自拉丁语 rumpere（打破、破裂）。<br />
+            <span class="meta-label">词根词缀：</span>steam + generator + tube + rupt(破裂) + -ure
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="thermal stratification">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">09</span>
+              <span class="vocab-term">thermal stratification</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/ˈθɜːrml ˌstrætɪfɪˈkeɪʃn/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="thermal stratification" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="thermal stratification" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="thermal stratification" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 热分层</div>
+            <div><span class="vocab-ctx">文中：热分层（流体因密度差在管道内形成冷热分层的现象）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>stratification 源自拉丁语 stratum（层）。<br />
+            <span class="meta-label">词根词缀：</span>thermal + strata(层) + -fic(做) + -ation
+          </div>
+        </article>
+        
+        <article class="vocab-card" data-term="hot leg injection">
+          <div class="vocab-card-top">
+            <div class="vocab-term-row">
+              <span class="vocab-num" style="background:var(--accent-2);">10</span>
+              <span class="vocab-term">hot leg injection</span>
+              <span class="vocab-ipa" style="color:var(--accent-2);">/hɒt leɡ ɪnˈdʒekʃn/</span>
+            </div>
+            <div class="vocab-actions">
+              <button class="icon-btn speak-btn" data-speak="hot leg injection" title="发音" type="button">🔊</button>
+              <button class="icon-btn star-btn" data-star="hot leg injection" title="收藏" type="button">☆</button>
+              <button class="icon-btn master-btn" data-master="hot leg injection" title="已掌握" type="button">✓</button>
+            </div>
+          </div>
+          
+          <div class="vocab-meanings">
+            <div><span class="meta-label">常用：</span>n. 热母管注入（热腿注入）</div>
+            <div><span class="vocab-ctx">文中：热腿注入（应急冷却水注入反应堆回路热腿段）</span></div>
+          </div>
+          <div class="vocab-meta">
+            <span class="meta-label">词源：</span>injection 源自拉丁语 injicere（射入）。<br />
+            <span class="meta-label">词根词缀：</span>hot + leg + in-(入) + ject(投掷/注射) + -ion
+          </div>
+        </article>
+        
+      </div>
+
+      <div class="passage-box">
+        <div class="passage-head">
+          <div class="passage-title">✍️ 语境造句精读</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="speak-passage-btn" class="tool-btn" type="button">🔊 朗读</button>
+            <button id="toggle-zh-btn" class="tool-btn" type="button">👁️ 译文</button>
+          </div>
+        </div>
+        <div id="passage-en-box" class="passage-en">
+          <p class="passage-line">1. To maintain nuclear safety as an <strong class="vocab-hit" data-word="overriding" tabindex="0" role="button"><em style="font-style:italic;">overriding</em></strong> objective, <strong class="vocab-hit" data-word="stringent" tabindex="0" role="button"><em style="font-style:italic;">stringent</em></strong> thermal-hydraulic research must <strong class="vocab-hit" data-word="ascertain" tabindex="0" role="button"><em style="font-style:italic;">ascertain</em></strong> how <strong class="vocab-hit" data-word="pressurized thermal shock" tabindex="0" role="button"><em style="font-style:italic;">pressurized thermal shock</em></strong> affects <strong class="vocab-hit" data-word="reactivity feedback" tabindex="0" role="button"><em style="font-style:italic;">reactivity feedback</em></strong> during emergency cooling transients.</p><p class="passage-line">2. A <strong class="vocab-hit" data-word="legitimate" tabindex="0" role="button"><em style="font-style:italic;">legitimate</em></strong> concern in safety analysis is that <strong class="vocab-hit" data-word="control rod ejection" tabindex="0" role="button"><em style="font-style:italic;">control rod ejection</em></strong> may <strong class="vocab-hit" data-word="give rise to" tabindex="0" role="button"><em style="font-style:italic;">give rise to</em></strong> <strong class="vocab-hit" data-word="anomalous" tabindex="0" role="button"><em style="font-style:italic;">anomalous</em></strong> power spikes, which <strong class="vocab-hit" data-word="militate against" tabindex="0" role="button"><em style="font-style:italic;">militate against</em></strong> stable operation and trigger <strong class="vocab-hit" data-word="flow instability" tabindex="0" role="button"><em style="font-style:italic;">flow instability</em></strong> in reactor cores.</p><p class="passage-line">3. Engineers utilize <strong class="vocab-hit" data-word="subchannel analysis" tabindex="0" role="button"><em style="font-style:italic;">subchannel analysis</em></strong> <strong class="vocab-hit" data-word="in lockstep with" tabindex="0" role="button"><em style="font-style:italic;">in lockstep with</em></strong> advanced computer codes to <strong class="vocab-hit" data-word="illuminate" tabindex="0" role="button"><em style="font-style:italic;">illuminate</em></strong> the mechanisms behind accidental <strong class="vocab-hit" data-word="boron dilution" tabindex="0" role="button"><em style="font-style:italic;">boron dilution</em></strong>, ensuring that data does not <strong class="vocab-hit" data-word="deviate" tabindex="0" role="button"><em style="font-style:italic;">deviate</em></strong> from <strong class="vocab-hit" data-word="prevailing" tabindex="0" role="button"><em style="font-style:italic;">prevailing</em></strong> experimental trends.</p><p class="passage-line">4. In events like a <strong class="vocab-hit" data-word="steam generator tube rupture" tabindex="0" role="button"><em style="font-style:italic;">steam generator tube rupture</em></strong>, <strong class="vocab-hit" data-word="cladding ballooning" tabindex="0" role="button"><em style="font-style:italic;">cladding ballooning</em></strong> represents a <strong class="vocab-hit" data-word="predominant" tabindex="0" role="button"><em style="font-style:italic;">predominant</em></strong> failure mode, which could <strong class="vocab-hit" data-word="compromise" tabindex="0" role="button"><em style="font-style:italic;">compromise</em></strong> core cooling unless safety systems <strong class="vocab-hit" data-word="prompt" tabindex="0" role="button"><em style="font-style:italic;">prompt</em></strong> immediate mitigation actions.</p><p class="passage-line">5. An <strong class="vocab-hit" data-word="overarching" tabindex="0" role="button"><em style="font-style:italic;">overarching</em></strong> goal of thermal management is to <strong class="vocab-hit" data-word="safeguard" tabindex="0" role="button"><em style="font-style:italic;">safeguard</em></strong> structural integrity without optimizing cooling <strong class="vocab-hit" data-word="to the detriment of" tabindex="0" role="button"><em style="font-style:italic;">to the detriment of</em></strong> plant longevity; thus, operators <strong class="vocab-hit" data-word="formulate" tabindex="0" role="button"><em style="font-style:italic;">formulate</em></strong> strategies for <strong class="vocab-hit" data-word="hot leg injection" tabindex="0" role="button"><em style="font-style:italic;">hot leg injection</em></strong> to prevent <strong class="vocab-hit" data-word="thermal stratification" tabindex="0" role="button"><em style="font-style:italic;">thermal stratification</em></strong> from acting to <strong class="vocab-hit" data-word="compound" tabindex="0" role="button"><em style="font-style:italic;">compound</em></strong> structural fatigue or <strong class="vocab-hit" data-word="engender" tabindex="0" role="button"><em style="font-style:italic;">engender</em></strong> severe damage.</p>
+        </div>
+        <div id="passage-zh-box" class="passage-zh">
+          <strong>参考译文：</strong>
+          <p class="passage-line">1. 为将核安全维系为首要目标，严谨的热工水力研究必须查明在应急冷却暂态期间压力热冲击如何影响反应性反馈。</p><p class="passage-line">2. 安全分析中一个合理的关切在于，控制棒甩出可能会引发异常的功率峰值，这阻碍了稳定运行，并会在堆芯中引发流动不稳定性。</p><p class="passage-line">3. 工程师结合使用子通道分析法与先进的计算机程序，以阐明意外硼稀释背后的机理，确保数据不偏离主流的实验趋势。</p><p class="passage-line">4. 在诸如蒸汽发生器传热管破裂的事故中，包壳气胀代表了一种主要的失效模式；除非安全系统促使立即采取缓解行动，否则可能危及堆芯冷却。</p><p class="passage-line">5. 热工管理的一个首要目标是在不牺牲电厂寿命的前提下维护结构完整性；因此，操作人员制定了热腿注入策略，以防止热分层加剧结构疲劳或引发严重损坏。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="word-popover" class="hidden" role="dialog" aria-label="词汇速查">
+    <div class="pop-head">
+      <div>
+        <strong id="pop-term" style="font-size:18.5px;"></strong>
+        <span id="pop-ipa" class="vocab-ipa" style="margin-left:6px;"></span>
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button id="pop-speak" class="icon-btn" type="button" title="发音">🔊</button>
+        <button id="pop-close" class="pop-close" type="button">✕</button>
+      </div>
+    </div>
+    <div id="pop-body" style="font-size:16px;line-height:1.85;"></div>
+  </div>
+
+  <script>
+    (function () {
+      var DATE_KEY = "2027-01-01";
+      var VOCAB_LIST = [{"term": "ascertain", "used_form": "ascertain", "phonetic": "/ˌæsərˈteɪn/", "common_meaning": "v. 查明，弄清，确定", "context_meaning": "查明，确定", "etymology": "源自古法语 acertainer（使确定）。", "morphology": "ad-(去/使) + certain(确定的) + -ain"}, {"term": "predominant", "used_form": "predominant", "phonetic": "/prɪˈdɒmɪnənt/", "common_meaning": "adj. 主要的，占优势的，主导的", "context_meaning": "主要的，首要的", "etymology": "源自拉丁语 praedominari（主导）。", "morphology": "pre-(前/主) + domin(统治/控制) + -ant(形容词后缀)"}, {"term": "overriding", "used_form": "overriding", "phonetic": "/ˌoʊvərˈraɪdɪŋ/", "common_meaning": "adj. 首要的，高于一切的，压倒一切的", "context_meaning": "首要的，最核心的", "etymology": "由 override（重于、优先于）衍生而来。", "morphology": "over-(在...之上) + rid(骑/凌驾) + -ing(形容词后缀)"}, {"term": "formulate", "used_form": "formulate", "phonetic": "/ˈfɔːrmjuleɪt/", "common_meaning": "v. 构想出，规划，确切阐述", "context_meaning": "制定，构思（策略/方案）", "etymology": "源自拉丁语 formula（模式、规则）。", "morphology": "form(形状/模式) + -ula(小词后缀) + -ate(动词后缀)"}, {"term": "engender", "used_form": "engender", "phonetic": "/ɪnˈdʒendər/", "common_meaning": "v. 产生，引起，导致", "context_meaning": "引发，招致（后果/状况）", "etymology": "源自拉丁语 ingenerare（产生、生育）。", "morphology": "en-(使) + gender/gen(产生/出生)"}, {"term": "overarching", "used_form": "overarching", "phonetic": "/ˌoʊvərˈɑːrtʃɪŋ/", "common_meaning": "adj. 首要的，包罗万象的，贯穿始终的", "context_meaning": "首要的，全局性的", "etymology": "由 over（在...之上）与 arch（拱立/包揽）组合而成。", "morphology": "over(在...之上) + arch(拱顶/统治) + -ing(形容词后缀)"}, {"term": "compound", "used_form": "compound", "phonetic": "/kəmˈpaʊnd/", "common_meaning": "v. 使加重，使恶化，复合；n. 混合物", "context_meaning": "加剧，使（不良后果）恶化", "etymology": "源自拉丁语 componere（放置在一起）。", "morphology": "com-(共同) + pound/pos(放置)"}, {"term": "stringent", "used_form": "stringent", "phonetic": "/ˈstrɪndʒənt/", "common_meaning": "adj. 严格的，紧缩的，严密的", "context_meaning": "严格的，严谨的", "etymology": "源自拉丁语 stringere（拉紧、束缚）。", "morphology": "string-(紧/拉紧) + -ent(形容词后缀)"}, {"term": "prompt", "used_form": "prompt", "phonetic": "/prɑːmpt/", "common_meaning": "v. 促使，推动；adj. 迅速的，敏捷的", "context_meaning": "促使，推动（采取行动）", "etymology": "源自拉丁语 promptus（准备就绪的、带出的）。", "morphology": "pro-(向前) + empt/em-(拿/取)"}, {"term": "safeguard", "used_form": "safeguard", "phonetic": "/ˈseɪfɡɑːrd/", "common_meaning": "v. 保护，维护；n. 安全装置，保障措施", "context_meaning": "保护，维护（安全性）", "etymology": "由 safe（安全的）+ guard（守卫）合成。", "morphology": "safe(安全) + guard(守卫)"}, {"term": "legitimate", "used_form": "legitimate", "phonetic": "/lɪˈdʒɪtɪmət/", "common_meaning": "adj. 合理的，合法的，正当的", "context_meaning": "合理的，合乎逻辑的", "etymology": "源自拉丁语 lex/legis（法律）。", "morphology": "legit-(法律/合法) + -imate(形容词后缀)"}, {"term": "prevailing", "used_form": "prevailing", "phonetic": "/prɪˈveɪlɪŋ/", "common_meaning": "adj. 盛行的，主流的，普遍的", "context_meaning": "普遍存在的，主流的", "etymology": "源自拉丁语 praevalere（占优势）。", "morphology": "pre-(前/胜) + vail(力量) + -ing(形容词后缀)"}, {"term": "anomalous", "used_form": "anomalous", "phonetic": "/əˈnɑːmələs/", "common_meaning": "adj. 异常的，反常的，不规则的", "context_meaning": "异常的，偏离常态的", "etymology": "源自希腊语 an-（无）+ homalos（平坦的、规则的）。", "morphology": "an-(无/非) + omal(平/规则) + -ous(形容词后缀)"}, {"term": "deviate", "used_form": "deviate", "phonetic": "/ˈdiːvieɪt/", "common_meaning": "v. 偏离，背离，违背", "context_meaning": "偏离（轨道或趋势）", "etymology": "源自拉丁语 deviare（偏离道路）。", "morphology": "de-(偏离) + via(道路) + -ate(动词后缀)"}, {"term": "militate against", "used_form": "militate against", "phonetic": "/ˈmɪlɪteɪt əˈɡenst/", "common_meaning": "phrase 产生不利影响，阻碍，反对", "context_meaning": "与...背道而驰，阻碍", "etymology": "militate 源自拉丁语 militare（服兵役、作斗争）。", "morphology": "milit-(军人/斗争) + -ate + against(反对)"}, {"term": "give rise to", "used_form": "give rise to", "phonetic": "/ɡɪv raɪz tuː/", "common_meaning": "phrase 引起，导致，产生", "context_meaning": "引发，导致", "etymology": "常用固定表达，意为让某事兴起/发生。", "morphology": "give(给予) + rise(兴起) + to"}, {"term": "in lockstep with", "used_form": "in lockstep with", "phonetic": "/ɪn ˈlɑːkstep wɪð/", "common_meaning": "phrase 与...紧密同步，与...步调一致", "context_meaning": "与...并行/紧密配合", "etymology": "lockstep 原指正规军队步伐一致的密集队列。", "morphology": "in + lock(锁定) + step(步伐) + with"}, {"term": "illuminate", "used_form": "illuminate", "phonetic": "/ɪˈluːmɪneɪt/", "common_meaning": "v. 阐明，说明，照亮", "context_meaning": "阐明，解释清楚", "etymology": "源自拉丁语 lumen（光线）。", "morphology": "in-(进入/使) + lumin(光) + -ate(动词后缀)"}, {"term": "compromise", "used_form": "compromise", "phonetic": "/ˈkɑːmprəmaɪz/", "common_meaning": "v. 危及，妥协；n. 妥协，折中", "context_meaning": "危及，损害（安全性）", "etymology": "源自拉丁语 compromittere（共同互许约定）。", "morphology": "com-(共同) + promise(承诺)"}, {"term": "to the detriment of", "used_form": "to the detriment of", "phonetic": "/tuː ðə ˈdetrɪmənt əv/", "common_meaning": "phrase 损害...，以...为代价", "context_meaning": "以牺牲...为代价", "etymology": "detriment 源自拉丁语 deterere（磨损、削弱）。", "morphology": "to + the + detriment(损害/磨损) + of"}, {"term": "pressurized thermal shock", "used_form": "pressurized thermal shock", "phonetic": "/ˈpreʃəraɪzd ˈθɜːrml ʃɒk/", "common_meaning": "n. 压力热冲击", "context_meaning": "压力热冲击（堆容器在冷水注入与高压共同作用下的热应力现象）", "etymology": "由 pressurized（加压的）+ thermal（热的）+ shock（冲击）构成。", "morphology": "pressurize(加压) + thermal(热的) + shock(冲击)"}, {"term": "reactivity feedback", "used_form": "reactivity feedback", "phonetic": "/riːækˈtɪvəti ˈfiːdbæk/", "common_meaning": "n. 反应性反馈", "context_meaning": "反应性反馈（堆芯物理/热工参数改变引起的反应性变化机制）", "etymology": "reactivity（反应性）与 feedback（反馈）的结合。", "morphology": "react(反应) + -ivity + feed(喂给) + back(返回)"}, {"term": "control rod ejection", "used_form": "control rod ejection", "phonetic": "/kənˈtroʊl rɒd ɪˈdʒekʃn/", "common_meaning": "n. 控制棒甩出（弹棒事故）", "context_meaning": "控制棒甩出事故", "etymology": "ejection 源自拉丁语 ejicere（抛出）。", "morphology": "control + rod + e-(出) + ject(投掷) + -ion"}, {"term": "flow instability", "used_form": "flow instability", "phonetic": "/floʊ ˌɪnstəˈbɪləti/", "common_meaning": "n. 流动不稳定性", "context_meaning": "流动不稳定性（热工水力流道中流量或密度的周期性震荡现象）", "etymology": "flow（流动）+ instability（不稳定性）。", "morphology": "flow + in-(不) + stable(稳定) + -ity"}, {"term": "boron dilution", "used_form": "boron dilution", "phonetic": "/ˈbɔːrɒn daɪˈluːʃn/", "common_meaning": "n. 硼稀释", "context_meaning": "硼稀释（冷却剂中硼酸浓度降低引发反应性上升的现象）", "etymology": "dilution 源自拉丁语 diluere（冲淡）。", "morphology": "boron(硼) + di-(分开) + lut(洗/冲) + -ion"}, {"term": "subchannel analysis", "used_form": "subchannel analysis", "phonetic": "/ˈsʌbˌtʃænl əˈnæləsɪs/", "common_meaning": "n. 子通道分析", "context_meaning": "子通道分析（反应堆堆芯流道数值计算方法）", "etymology": "sub-（副/次级）+ channel（通道）+ analysis（分析）。", "morphology": "sub-(次级) + channel(通道) + ana-(分解) + lys(解开) + -is"}, {"term": "cladding ballooning", "used_form": "cladding ballooning", "phonetic": "/ˈklædɪŋ bəˈluːnɪŋ/", "common_meaning": "n. 包壳膨胀（包壳气胀）", "context_meaning": "包壳气胀（事故下燃料棒包壳管在内压作用下的变形）", "etymology": "cladding（包壳）+ ballooning（如气球般膨胀）。", "morphology": "clad(覆盖) + -ing + balloon(气球) + -ing"}, {"term": "steam generator tube rupture", "used_form": "steam generator tube rupture", "phonetic": "/stiːm ˈdʒenəreɪtər tuːb ˈrʌptʃər/", "common_meaning": "n. 蒸汽发生器传热管破裂", "context_meaning": "蒸汽发生器传热管破裂事故", "etymology": "rupture 源自拉丁语 rumpere（打破、破裂）。", "morphology": "steam + generator + tube + rupt(破裂) + -ure"}, {"term": "thermal stratification", "used_form": "thermal stratification", "phonetic": "/ˈθɜːrml ˌstrætɪfɪˈkeɪʃn/", "common_meaning": "n. 热分层", "context_meaning": "热分层（流体因密度差在管道内形成冷热分层的现象）", "etymology": "stratification 源自拉丁语 stratum（层）。", "morphology": "thermal + strata(层) + -fic(做) + -ation"}, {"term": "hot leg injection", "used_form": "hot leg injection", "phonetic": "/hɒt leɡ ɪnˈdʒekʃn/", "common_meaning": "n. 热母管注入（热腿注入）", "context_meaning": "热腿注入（应急冷却水注入反应堆回路热腿段）", "etymology": "injection 源自拉丁语 injicere（射入）。", "morphology": "hot + leg + in-(入) + ject(投掷/注射) + -ion"}];
+
+      var progressEl = document.getElementById("read-progress");
+      window.addEventListener("scroll", function () {
+        var docH = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+        progressEl.style.width = pct + "%";
+      });
+
+      var nightBtn = document.getElementById("night-toggle");
+      function syncNight() {
+        var isNight = document.documentElement.getAttribute("data-mode") === "night";
+        nightBtn.textContent = isNight ? "☀️ 日间" : "🌙 夜间";
+      }
+      syncNight();
+      nightBtn.addEventListener("click", function () {
+        var next = document.documentElement.getAttribute("data-mode") === "night" ? "day" : "night";
+        document.documentElement.setAttribute("data-mode", next);
+        try { localStorage.setItem("db_night_mode", next); } catch (e) {}
+        syncNight();
+      });
+
+      var picker = document.getElementById("archive-picker");
+      if (picker) {
+        picker.addEventListener("change", function () {
+          if (picker.value) { window.location.href = picker.value; }
+        });
+        if (window.location.protocol.indexOf("http") === 0) {
+          fetch("../manifest.json")
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (items) {
+              if (!Array.isArray(items) || !items.length) return;
+              picker.innerHTML = "";
+              items.forEach(function (it) {
+                var opt = document.createElement("option");
+                opt.value = "../" + it.path;
+                opt.textContent = "📅 " + it.date;
+                if (it.date === DATE_KEY) opt.selected = true;
+                picker.appendChild(opt);
+              });
+            })
+            .catch(function () {});
+        }
+      }
+
+      var aiChips = document.querySelectorAll("[data-ai-filter]");
+      var aiCards = document.querySelectorAll("[data-ai-eco]");
+      aiChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var target = chip.getAttribute("data-ai-filter");
+          aiChips.forEach(function (c) { c.classList.toggle("active", c === chip); });
+          aiCards.forEach(function (card) {
+            card.classList.toggle("hidden", target !== "all" && card.getAttribute("data-ai-eco") !== target);
+          });
+        });
+      });
+
+      var polChips = document.querySelectorAll("[data-pol-filter]");
+      var polCards = document.querySelectorAll("[data-pol-region]");
+      polChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var target = chip.getAttribute("data-pol-filter");
+          polChips.forEach(function (c) { c.classList.toggle("active", c === chip); });
+          polCards.forEach(function (card) {
+            var reg = card.getAttribute("data-pol-region") || "";
+            card.classList.toggle("hidden", target !== "all" && reg.indexOf(target) === -1);
+          });
+        });
+      });
+
+      var mathBtn = document.getElementById("math-checkin-btn");
+      var mathKey = "db_math_done_" + DATE_KEY;
+      function syncMathBtn() {
+        var done = false;
+        try { done = localStorage.getItem(mathKey) === "1"; } catch (e) {}
+        if (!mathBtn) return;
+        mathBtn.classList.toggle("done", done);
+        mathBtn.textContent = done ? "✅ 今日已练" : "☐ 今日已练";
+      }
+      if (mathBtn) {
+        syncMathBtn();
+        mathBtn.addEventListener("click", function () {
+          var done = false;
+          try {
+            done = localStorage.getItem(mathKey) === "1";
+            localStorage.setItem(mathKey, done ? "0" : "1");
+          } catch (e) {}
+          syncMathBtn();
+        });
+      }
+
+      function speakText(text, rate) {
+        if (!("speechSynthesis" in window) || !text) return;
+        window.speechSynthesis.cancel();
+        var utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "en-US";
+        utter.rate = rate || 0.92;
+        window.speechSynthesis.speak(utter);
+      }
+      document.querySelectorAll("[data-speak]").forEach(function (btn) {
+        btn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          speakText(btn.getAttribute("data-speak"), 0.9);
+        });
+      });
+      var speakPassageBtn = document.getElementById("speak-passage-btn");
+      if (speakPassageBtn) {
+        speakPassageBtn.addEventListener("click", function () {
+          var box = document.getElementById("passage-en-box");
+          if (box) speakText(box.innerText, 0.92);
+        });
+      }
+
+      var starsKey = "db_stars_" + DATE_KEY;
+      var masteredKey = "db_mastered_" + DATE_KEY;
+      function loadSet(key) {
+        try {
+          var raw = localStorage.getItem(key);
+          return new Set(raw ? JSON.parse(raw) : []);
+        } catch (e) { return new Set(); }
+      }
+      function saveSet(key, setObj) {
+        try { localStorage.setItem(key, JSON.stringify(Array.from(setObj))); } catch (e) {}
+      }
+      var starred = loadSet(starsKey);
+      var mastered = loadSet(masteredKey);
+      var starOnly = false;
+
+      var cards = document.querySelectorAll(".vocab-card");
+      var counterEl = document.getElementById("mastered-counter");
+
+      function refreshCards() {
+        cards.forEach(function (card) {
+          var term = card.getAttribute("data-term");
+          var isStar = starred.has(term);
+          var isMast = mastered.has(term);
+          card.classList.toggle("mastered", isMast);
+          card.classList.toggle("hidden", starOnly && !isStar);
+          var sBtn = card.querySelector("[data-star]");
+          var mBtn = card.querySelector("[data-master]");
+          if (sBtn) {
+            sBtn.classList.toggle("on", isStar);
+            sBtn.textContent = isStar ? "★" : "☆";
+          }
+          if (mBtn) {
+            mBtn.classList.toggle("on", isMast);
+          }
+        });
+        if (counterEl) {
+          counterEl.textContent = "已掌握 " + mastered.size + " / " + cards.length;
+        }
+      }
+      refreshCards();
+
+      document.querySelectorAll("[data-star]").forEach(function (btn) {
+        btn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var term = btn.getAttribute("data-star");
+          if (starred.has(term)) starred.delete(term); else starred.add(term);
+          saveSet(starsKey, starred);
+          refreshCards();
+        });
+      });
+      document.querySelectorAll("[data-master]").forEach(function (btn) {
+        btn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var term = btn.getAttribute("data-master");
+          if (mastered.has(term)) mastered.delete(term); else mastered.add(term);
+          saveSet(masteredKey, mastered);
+          refreshCards();
+        });
+      });
+
+      var quizBtn = document.getElementById("toggle-quiz-btn");
+      if (quizBtn) {
+        quizBtn.addEventListener("click", function () {
+          var active = document.body.classList.toggle("quiz-mode");
+          quizBtn.classList.toggle("active", active);
+          if (!active) {
+            cards.forEach(function (c) { c.classList.remove("revealed"); });
+          }
+        });
+      }
+      document.querySelectorAll(".vocab-meanings").forEach(function (el) {
+        el.addEventListener("click", function () {
+          if (document.body.classList.contains("quiz-mode")) {
+            el.closest(".vocab-card").classList.toggle("revealed");
+          }
+        });
+      });
+
+      var starFilterBtn = document.getElementById("toggle-star-filter-btn");
+      if (starFilterBtn) {
+        starFilterBtn.addEventListener("click", function () {
+          starOnly = !starOnly;
+          starFilterBtn.classList.toggle("active", starOnly);
+          refreshCards();
+        });
+      }
+
+      var zhBtn = document.getElementById("toggle-zh-btn");
+      var zhBox = document.getElementById("passage-zh-box");
+      if (zhBtn && zhBox) {
+        zhBtn.addEventListener("click", function () {
+          zhBox.classList.toggle("hidden");
+        });
+      }
+
+      var popover = document.getElementById("word-popover");
+      var popTerm = document.getElementById("pop-term");
+      var popIpa = document.getElementById("pop-ipa");
+      var popBody = document.getElementById("pop-body");
+      var popSpeak = document.getElementById("pop-speak");
+      var popClose = document.getElementById("pop-close");
+      var activePopTerm = "";
+
+      function findVocabEntry(clickedWord) {
+        var norm = (clickedWord || "").toLowerCase().trim();
+        for (var i = 0; i < VOCAB_LIST.length; i++) {
+          var w = VOCAB_LIST[i];
+          if ((w.used_form || "").toLowerCase() === norm || (w.term || "").toLowerCase() === norm) {
+            return w;
+          }
+        }
+        for (var j = 0; j < VOCAB_LIST.length; j++) {
+          var w2 = VOCAB_LIST[j];
+          var t2 = (w2.term || "").toLowerCase();
+          if (t2 && norm.indexOf(t2.slice(0, Math.max(4, t2.length - 2))) === 0) {
+            return w2;
+          }
+        }
+        return null;
+      }
+
+      function addPopRow(parent, label, val, muted) {
+        var row = document.createElement("div");
+        if (muted) {
+          row.style.marginTop = "4px";
+          row.style.color = "var(--text-muted)";
+          row.style.fontSize = "14.5px";
+        }
+        var b = document.createElement("strong");
+        b.textContent = label;
+        row.appendChild(b);
+        row.appendChild(document.createTextNode(val || ""));
+        parent.appendChild(row);
+      }
+
+      document.querySelectorAll(".vocab-hit").forEach(function (el) {
+        el.addEventListener("click", function () {
+          var raw = el.getAttribute("data-word") || el.textContent;
+          var entry = findVocabEntry(raw);
+          if (!entry) return;
+          activePopTerm = entry.term;
+          popTerm.textContent = entry.term;
+          popIpa.textContent = entry.phonetic || "";
+          popBody.innerHTML = "";
+          addPopRow(popBody, "文中释义：", entry.context_meaning, false);
+          addPopRow(popBody, "常用释义：", entry.common_meaning, false);
+          addPopRow(popBody, "词源：", entry.etymology, true);
+          addPopRow(popBody, "词根词缀：", entry.morphology, true);
+          popover.classList.remove("hidden");
+        });
+      });
+
+      if (popSpeak) {
+        popSpeak.addEventListener("click", function () { speakText(activePopTerm, 0.9); });
+      }
+      if (popClose) {
+        popClose.addEventListener("click", function () { popover.classList.add("hidden"); });
+      }
+    })();
+  </script>
+</body>
+</html>
